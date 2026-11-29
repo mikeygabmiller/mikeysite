@@ -111,8 +111,7 @@ M += sec(g, alt=True)
 
 M += area('Where I work', 'Twelve Towns, <em>Same Price</em>', 'I detail interiors at homes and workplaces in all twelve towns I serve.', [
   'Same price in every one of them, no travel fee.',
-  "Somewhere close by that isn't on the list? Text me and ask.",
-  'I wrote these up on their own: <a href="/everett/interior.html">Everett</a>, <a href="/lake-stevens/interior-detail.html">Lake Stevens</a> and <a href="/mill-creek/interior-detail.html">Mill Creek</a> interiors.'])
+  "Somewhere close by that isn't on the list? Text me and ask."])
 
 M += faq([
  ('How much does interior car detailing cost in Snohomish?', 'An Interior Detail is $249 for a sedan, $289 for an SUV or pickup and $329 for a van or 3-row. A car that needs work adds $30 and a war zone adds $60. Pick your size on this page and the calculator gives you the exact number, or see the <a href="/car-detailing-cost-snohomish-county/" style="color:var(--red);">full pricing breakdown</a>.'),

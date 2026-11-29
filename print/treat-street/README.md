@@ -77,8 +77,9 @@ freebies stop adding up to $508 or a review count other than 40 appears.
   stars). Names are shortened to a last initial. Never put a review on the
   board that isn't on Google: two on the site's `/reviews/` page don't match
   any of the 40 (James Bell's isn't there at all, and Pat Job's real review
-  says something different), and neither does the "Matt K." quote. Ask Mikey
-  where those came from before using them anywhere.
+  says something different). The "Matt K." quote isn't on Google either: he's a
+  real customer who told Mikey directly (Mikey, 2026-11-29), so it never goes on
+  a board as a Google review or with stars.
 
 - **Easiest:** print `full-48x36.pdf` as one 36 x 48 poster, cut it at 12 in
   and 36 in (exactly where the colours change), and spray-glue each piece to

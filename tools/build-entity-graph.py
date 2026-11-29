@@ -76,17 +76,10 @@ CORE_SERVICES = [
 # (city or None for county-wide, service name, serviceType, minPrice, maxPrice)
 PAGE_SERVICE = {
     "snohomish/index.html":            ("Snohomish",   "Mobile Car Detailing", "Mobile Car Detailing", 199, 449),
-    "snohomish/paint-correction.html": ("Snohomish",   "Paint Correction",     "Paint Correction",     400, 1200),
     "snohomish/truck-detailing.html":  ("Snohomish",   "Truck Detailing",      "Truck Detailing",      239, 409),
     "everett/index.html":              ("Everett",     "Mobile Car Detailing", "Mobile Car Detailing", 199, 449),
-    "everett/interior.html":           ("Everett",     "Interior Detail",      "Interior Car Detailing", 249, 329),
-    "everett/exterior.html":           ("Everett",     "Exterior Detail",      "Exterior Car Detailing", 199, 279),
     "lake-stevens/index.html":         ("Lake Stevens","Mobile Car Detailing", "Mobile Car Detailing", 199, 449),
-    "lake-stevens/interior-detail.html": ("Lake Stevens","Interior Detail",    "Interior Car Detailing", 249, 399),
-    "lake-stevens/paint-correction-in-lake-stevens.html": ("Lake Stevens","Paint Correction","Paint Correction",400,1200),
     "mill-creek/index.html":           ("Mill Creek",  "Mobile Car Detailing", "Mobile Car Detailing", 199, 449),
-    "mill-creek/interior-detail.html": ("Mill Creek",  "Interior Detail",      "Interior Car Detailing", 249, 399),
-    "mill-creek/paint-correction-in-mill-creek.html": ("Mill Creek","Paint Correction","Paint Correction",400,1200),
     "monroe/index.html":               ("Monroe",      "Mobile Car Detailing", "Mobile Car Detailing", 199, 449),
     "monroe/ceramic-coating.html":     ("Monroe",      "Ceramic Coating",      "Ceramic Coating",      500, None),
     "mill-creek/ceramic-coating.html": ("Mill Creek", "Ceramic Coating", "Ceramic Coating", 500, None),
