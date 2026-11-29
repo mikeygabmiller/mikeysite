@@ -93,6 +93,14 @@ Rules that follow from that:
   winter" is worth more than "showroom shine."
 - **No agency words:** seamless, elevate, unlock, transform, jaw-dropping,
   bumper-to-bumper-perfection. No "it's not just X, it's Y."
+- **No claim nobody checked** (2026-11-29). On that day the site still said
+  "All of Snohomish County", "better availability, faster response" for one
+  town (every town books from the same calendar), "most clients ..." (a tally
+  nobody kept), a text invoice link (it's cash, check, Venmo or Zelle), that
+  polishing handles rock chips (the scratches post says chips are touch-up
+  paint) and "X cars catch hell ... working overtime" on four pages. A line
+  goes up only if the facts table, the price book or Mikey backs it.
+  `UNBACKED` in `check-site.py` fails each of those patterns.
 - **Never an em dash.** Not `&mdash;`, not the character, not in visible copy,
   meta tags, alt text, JSON-LD, code comments or JS strings. Mikey's call: a
   dash used as punctuation is the clearest tell that a machine wrote the
@@ -144,13 +152,16 @@ top the same way. Never shorten one into words they didn't say, add a town
 they didn't name, or put a quote under "Google review" that isn't on Google
 (the FTC's 2024 fake-review rule covers all of that). The one punctuation
 change allowed is the house em dash rule. "Matt K." (homepage, maintenance,
-eight city pages) is still waiting on Mikey to say where it came from.
+seven city pages) is a real customer who told Mikey directly, not a Google
+review (Mikey, 2026-11-29). So it's signed "Matt K., a customer": no stars,
+never under a Google label, never in the JSON-LD review data, one wording.
 On 2026-11-03 five more turned up: a "Real Review" box on the Lake Stevens,
 Mill Creek and Snohomish paint correction pages, Monroe ceramic and
 Snohomish truck, each an invented customer ("Mark R.", "near Cavalero
 Hill"). They now carry real Google reviews, and `check-site.py` fails on any
 testimonial, blockquote or `reviewBody` that isn't on `/reviews/` word for
-word. "Matt K." is its one `PENDING` exception, until Mikey answers.
+word. "Matt K." is its `NOT_GOOGLE` exception, which also fails his quote
+with stars, a Google label, a `reviewBody` or any other wording.
 
 ## Online booking
 
@@ -360,7 +371,9 @@ second visit makes a real deadline look fake. Name the window instead.
 
 ## City pages
 
-Twelve of them, one for every served town, plus service pages nested under some cities. They share process
+Twelve of them, one for every served town, plus three service pages nested
+under a town (Monroe and Mill Creek ceramic coating, Snohomish truck
+detailing). They share process
 steps, FAQ answers, pricing and footers — that's correct and it's what keeps the
 facts consistent. What must be **unique** per city is the intro prose and the
 neighborhood sections.
@@ -369,6 +382,21 @@ The failure mode is mad-libs: taking Snohomish's paragraphs and swapping SR-9 fo
 US-2. Write from something only true of that city — Stevens Pass ski traffic and
 sanding grit on US-2 through Monroe; salt film off Port Gardner and Boeing shift
 schedules in Everett; HOA rules in Mill Creek; gravel roads in Duvall.
+
+**No more town-plus-service pages** (2026-11-29, Mikey's yes, after a video
+on sites sunk by mass-produced AI pages). Seven of them (Lake Stevens and
+Mill Creek interior; Lake Stevens, Mill Creek and Snohomish paint correction;
+Everett exterior and interior) were 53 to 73% the same text once the town
+name was swapped, the pattern Google's scaled-content policy goes after, and
+between them had 29 impressions and no clicks in three months. They now
+forward to `/services/interior.html`, `/services/exterior.html` and
+`/paint-correction-snohomish-county/` (canonical, an instant refresh and a
+script, since GitHub Pages can't send a 301) and are out of the sitemap and
+`PAGE_SERVICE`. Their own lines were the "catch hell ... working overtime"
+template, so nothing moved to the town pages. One strong page per service,
+one per town. `check-site.py` fails any two indexable pages that share more
+than half their 8-word runs once town names are swapped (city pages sit at
+27 to 47%).
 
 Keep city pages **900+ words**. Everett is the biggest market and was the
 shortest page on the site.
@@ -417,12 +445,20 @@ competes with the first in search.
   `reports/2026-10-27-rnd-money-map.md` section 5, so don't lean on it). The
   queue, with why each one, is section 6 of
   `reports/2026-10-27-seo-research.md`; cross each off there as it ships.
+- **Mikey reads every new post before it goes live** (2026-11-29, after a
+  video on a site that never recovered from a penalty for one-shot AI posts).
+  Nothing publishes on the schedule alone. Each draft carries one or two
+  questions about his own work (the worst one he's done, what actually got it
+  out), and his answer goes into the post in his words. That first-hand line
+  is what a machine-written post can't have. `drafts/README.md` lists the
+  questions for each waiting post.
 - **Posts written ahead wait in `drafts/`** (not served, skipped by
   check-site). `drafts/README.md` has the publish order (one a week), the
   steps and the exact lines for the index, `llms.txt`, the sitemap and the
   link back. The RV post went live 2026-11-10, how to pick a detailer
-  2026-11-16. Waiting: detailing before you sell (Nov 24), vomit smell (Dec 1), wax vs
-  sealant vs ceramic (Dec 8).
+  2026-11-16. Waiting for Mikey's read and his answers: detailing before you
+  sell (it missed its Nov 24 slot for that reason), vomit smell, wax vs
+  sealant vs ceramic.
 - **Fixed 2026-10-08 (Mikey's yes):** `blog.mikeysdetailing.com` now 301s
   every old post to its new home (deployed to `mikeysqqc` through the Netlify
   connector), `mikeysquote.netlify.app` 301s to `/#booking`, and MyQqc's
@@ -459,7 +495,8 @@ competes with the first in search.
   Ads had up to then is in `reports/2026-10-15-google-ads.md`. The
   scoreboard has the title test's before-picture, the position 5–15 watch list, and six pages
   live since May with no impressions in three months (near-me, pet hair, vs
-  car wash, two city interior pages, Monroe ceramic). Read URL Inspection's
+  car wash, two city interior pages, Monroe ceramic; the two interior pages were
+  folded into `/services/interior.html` on 2026-11-29). Read URL Inspection's
   status for those before rewriting them. Semrush got the small towns wrong;
   use Search Console for rankings.
 - **The FAQ schema is built from the visible FAQ** (since 2026-10-07, when 23
@@ -881,9 +918,9 @@ phone). It's written for the Lake Stevens edition only (headline; he's based
 in Snohomish, so never "based in"). Its quote is Rose's, a customer who said it
 to Mikey and gave her yes (2026-10-19): not a Google review, so never labeled
 one; check it against her message. The "Matt K. · Google review" quote it had
-before isn't among his 44 Google reviews, and the site still carries it
-unlabeled (homepage, city pages): ask Mikey where it came from before relying
-on it. Never a made-up review (`REVIEW_IS_EXAMPLE` marks a placeholder).
+before isn't among his 44 Google reviews: Matt K. is a real customer who told
+Mikey directly (2026-11-29), so wherever it appears it's "a customer", never
+Google. Never a made-up review (`REVIEW_IS_EXAMPLE` marks a placeholder).
 **The holiday issue carries a magazine-only coupon** (Mikey, 2026-10-21:
 $369 "won't convert" there): $69 off a Full Detail, $300 sedan / $340
 SUV-pickup / $380 van-3-row, booked by Dec 31, 2026, mention Hometown Values
@@ -940,6 +977,11 @@ SendUserFile. Copy-only and schema-only changes don't need one.
 The images are for him to see, **not a gate**: send them, then merge and
 confirm it's live as usual (Mikey, 2026-11-07, after a session held a PR
 for his yes: "I thought I made a rule that you merge all changes instantly").
+
+**The one thing that waits for him is new writing** (2026-11-29): a new blog
+post or a new page goes live only after Mikey has read it and said yes.
+Corrections and fixes to existing pages still merge at once; list every
+sentence you rewrote in the PR and in your report so he can read them.
 
 That only works if the checks below are genuinely run first — merging fast and
 verifying nothing is how a wrong price or a town he doesn't serve ends up in

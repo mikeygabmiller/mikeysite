@@ -278,9 +278,15 @@ else:
 # customers ("Daily Driver, Lake Stevens", "SUV Owner, Monroe") in div.review
 # boxes, which the list above didn't look at.
 PENDING = {
-    # "Matt K.": not one of the Google reviews. Mikey to say where it came from
-    # (asked again 2026-11-03). If it isn't a real customer, it comes off.
-    "mikey showed up on time did exactly what he said",
+}
+# Real customers' words that aren't on Google. Mikey, 2026-11-29: "Matt K." is a
+# real customer who told him this directly; it isn't one of the Google reviews.
+# So it shows as "Matt K., a customer": never under a Google label, never with
+# stars (stars say someone rated him somewhere), never as a JSON-LD reviewBody
+# (that's the review data next to the Google rating), and in one wording only
+# (pages had two, one with an "and" added).
+NOT_GOOGLE = {
+    "mikey showed up on time did exactly what he said charged exactly what he quoted that kind of service is really rare these days": "Matt K.",
 }
 def _qnorm(t):
     t = _html.unescape(t).lower().replace("\u2019", "'")
@@ -302,10 +308,18 @@ for q in served:
     found += [re.sub(r"<[^>]+>", " ", m.group(1)) for m in re.finditer(r"<blockquote[^>]*>(.*?)</blockquote>", txt, re.S)]
     for f in found:
         n = _qnorm(f)
-        if len(n) < 15 or any(n.startswith(k) for k in PENDING):
+        if len(n) < 15 or any(n.startswith(k) for k in PENDING) or n in NOT_GOOGLE:
             continue
         if not any(n in r for r in _real):
             _unreal.append(f"{q.relative_to(ROOT)}: {f.strip()[:70]}")
+    for m in re.finditer(r'"reviewBody":\s*"((?:[^"\\]|\\.)*)"', txt):
+        if _qnorm(json.loads('"' + m.group(1) + '"')) in NOT_GOOGLE:
+            _unreal.append(f"{q.relative_to(ROOT)}: a customer quote that isn't on Google is in the review data: {m.group(1)[:50]}")
+    for k, who in NOT_GOOGLE.items():
+        for m in re.finditer(re.escape(who), txt):
+            tail = txt[m.start():m.start() + 120]
+            if "★" in tail or "Google" in tail:
+                _unreal.append(f"{q.relative_to(ROOT)}: {who} is a customer, not a Google review: no stars or Google label by the name")
 if _unreal:
     fails.append(f"quote that isn't a Google review word for word ({len(_unreal)}), see CLAUDE.md Reviews:")
     fails += [f"    {u}" for u in _unreal[:10]]
@@ -494,6 +508,70 @@ for p in pages:
     # "Book Your Detail Today" that the "Get Your" check let through.
     for m in re.finditer(r"<(?:a|button)\b[^>]*>\s*((?:Get|Book) Your[^<]{0,30})", src):
         fails.append(f"{rel}: button says \"{m.group(1).strip()}\", buttons say \"Get My\" / \"Book My\"")
+
+# --- what Google's scaled-content and accuracy rules punish (2026-11-29) -------
+# Mikey sent a video about sites wiped out by unreviewed AI pages. Two things
+# here were that: seven city-service pages that were 53 to 73% the same text
+# once the town name was swapped (folded into the service pages that day), and
+# lines nobody checked against the facts: "All of Snohomish County" (Lynnwood
+# and Edmonds are in it and he said no), "better availability, faster
+# response" for one town (every town books from the same calendar), "most
+# clients ..." (a tally nobody kept), a text invoice link (it's cash, check,
+# Venmo or Zelle), polishing sold as the fix for rock chips (the scratches post
+# says chips are touch-up paint), and the "X cars catch hell ... working
+# overtime" template. A tag in the middle ("All of <span>Snohomish County")
+# hid the first from the line check above, so these read the copy, not the HTML.
+_tmpl_towns = ["lake stevens", "mill creek", "granite falls", "snohomish", "everett", "monroe",
+               "marysville", "bothell", "duvall", "mukilteo", "woodinville", "arlington"]
+def _shingles(src):
+    s_ = re.sub(r"<head\b.*?</head>", " ", src, flags=re.S | re.I)
+    s_ = re.sub(r"<(script|style|svg|noscript|nav|footer|header|template)\b.*?</\1>", " ", s_, flags=re.S | re.I)
+    s_ = _html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<!--.*?-->", " ", s_, flags=re.S))).lower()
+    for t_ in _tmpl_towns:
+        s_ = s_.replace(t_, " town ")
+    w_ = re.findall(r"[a-z0-9$']+", s_)
+    return {tuple(w_[i:i + 8]) for i in range(len(w_) - 7)}
+# A page more than half the same 8-word runs as another (after swapping town
+# names) is a near copy. City pages share their FAQ, steps and quote box and
+# land at 27 to 47%; the seven folded pages were 53 to 73%. Make the page say
+# something only true of it, or fold it into the other.
+_sh = {}
+for p in pages:
+    src = p.read_text(encoding="utf-8")
+    if re.search(r'<meta name="robots" content="[^"]*noindex', src) or 'http-equiv="refresh"' in src:
+        continue
+    _sh[str(p.relative_to(ROOT))] = _shingles(src)
+_names = sorted(_sh)
+for i_, a_ in enumerate(_names):
+    for b_ in _names[i_ + 1:]:
+        A_, B_ = _sh[a_], _sh[b_]
+        if A_ and B_ and len(A_ & B_) / min(len(A_), len(B_)) > 0.50:
+            fails.append(f"{a_} and {b_} are {len(A_ & B_) / min(len(A_), len(B_)):.0%} the same text "
+                         f"(town names swapped): a near copy is what Google files as scaled content")
+UNBACKED = [
+    (re.compile(r"all of snohomish county|snohomish county, all of it|anywhere in (?:the|snohomish) county|"
+                r"if you'?re in the county|whole county|most of the county", re.I),
+     "wider than the twelve towns (Lynnwood and Edmonds are in the county and he said no)"),
+    (re.compile(r"better availability|faster (?:response|scheduling)|fastest availability|same-week availability", re.I),
+     "an availability promise: every town books from the same calendar"),
+    (re.compile(r"\bmost (?:clients|customers)\b", re.I),
+     "a tally nobody kept: say what happens, not how often"),
+    (re.compile(r"invoice link|card link|pay (?:by|with) card", re.I),
+     "a payment he doesn't take: cash, check, Venmo or Zelle"),
+    (re.compile(r"gravel chip work|chip (?:repair|removal)|(?:remove|fix|polish out)s? (?:rock |stone )?chips(?!\?)", re.I),
+     "polishing sold as a chip fix: a chip is touch-up paint (see the scratches post)"),
+    (re.compile(r"catch(?:es)? hell|working overtime|constantly under attack|factory[- ]fresh|dealer[- ]fresh|trifecta", re.I),
+     "template copy that reads as machine-written"),
+    (re.compile(r"[a-z,] - [a-z]"),
+     "a spaced hyphen used as a dash: same rule as the em dash"),
+]
+for rel, text in copies.items():
+    if rel.startswith(NOT_MIKEY):
+        continue
+    for rx_, why_ in UNBACKED:
+        m_ = rx_.search(text)
+        if m_:
+            fails.append(f"{rel}: \"{text[max(0, m_.start() - 30):m_.end() + 30].strip()}\" is {why_}")
 
 # Meta descriptions over 155 characters get cut by Google.
 for p in pages:

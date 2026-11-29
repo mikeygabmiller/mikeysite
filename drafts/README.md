@@ -11,18 +11,28 @@ written and checked the same way the same night; their meta line says
 Each one only says what the site already says Mikey does. Re-read it against
 the facts table before publishing: a price or a fact may have changed since.
 
+**Mikey reads each one before it goes live** (2026-11-29). Mikey sent a video
+about a site that never recovered from a Google penalty after publishing
+one-shot AI posts; the fix it gives is a person reviewing every post and adding
+their own experience. So the dates below are the earliest a post can go up, not
+a schedule: each waits until he has read it, said yes, and answered its
+questions. His answer goes into the post in his own words, a sentence or two
+where the post already talks about that, and never gets dressed up.
+
 ## The order
 
-| Publish on | Post | Feeds | Why now |
+| Earliest | Post | Feeds | Why now |
 |---|---|---|---|
 | Mon Nov 24 | `detailing-a-car-before-selling-it` (queue #5) | `/services/` (Full Detail) | Marissa J.'s review; no promised dollar figure |
 | Mon Dec 1 | `how-to-get-vomit-smell-out-of-car` (queue #4) | `/services/interior.html` | Teresa H.'s review; high-intent search; no new price |
 | Mon Dec 8 | `wax-vs-sealant-vs-ceramic-coating` (queue #10) | ceramic page | rainy season; only the ceramic page's own tiers and years; read the ceramic page's Search Console numbers before adding the link back |
 
-## Publishing one (about two minutes)
+## Publishing one (about two minutes, once Mikey has said yes)
 
 Replace `SLUG` with the folder name, then:
 
+0. Mikey has read it and said yes, and his answers to its questions are in
+   it, in his words. If he hasn't, stop here and send him the questions.
 1. `git mv drafts/blog/SLUG blog/SLUG`
 2. In `blog/SLUG/index.html`, set `datePublished` and `dateModified` to the
    day it goes live (they say 2026-11-03 from when they were built). If it
@@ -46,6 +56,10 @@ The RV post went live 2026-11-10, how to pick a detailer 2026-11-16.
 - `llms.txt`: `- [Detailing a car before you sell it](https://mikeysdetailing.com/blog/detailing-a-car-before-selling-it/): worth it for a private sale, usually not for a trade-in, what buyers notice, Full Detail $369 to $449.`
 - `sitemap.xml`: same shape as above.
 - Link back: from the Full Detail part of `/services/`: `<a href="/blog/detailing-a-car-before-selling-it/">Selling the car? Read this first.</a>`
+- Questions for Mikey: (1) When you've detailed a car someone was about to
+  sell, what did you spend the most time on, and did they tell you how the
+  sale went? (2) What's the one thing a seller should do themselves before you
+  show up?
 
 ### how-to-get-vomit-smell-out-of-car
 
@@ -54,6 +68,9 @@ The RV post went live 2026-11-10, how to pick a detailer 2026-11-16.
 - `sitemap.xml`: same shape as above.
 - Link back: on `/services/interior.html`, wherever it talks about odor or extraction: `<a href="/blog/how-to-get-vomit-smell-out-of-car/">Someone got sick in the car? Start here.</a>` If that's a visible FAQ answer, step 5 rewrites the schema.
 - Read before publishing: the car seat paragraph says most manuals say not to soak or use strong cleaners on harness straps. That's general advice, not a claim about one brand; keep it that way.
+- Questions for Mikey: (1) What's the worst one you've done, and what actually
+  got the smell out? (2) Has one ever come back after you did it, and what did
+  you do then?
 
 ### wax-vs-sealant-vs-ceramic-coating
 
@@ -62,3 +79,6 @@ The RV post went live 2026-11-10, how to pick a detailer 2026-11-16.
 - `sitemap.xml`: same shape as above.
 - Link back: in the ceramic page's "Why Ceramic Coating in the PNW?" section, after "waxing every 3 months barely keeps up.": ` <a href="/blog/wax-vs-sealant-vs-ceramic-coating/" style="color:var(--red);">Wax, sealant or coating: which one I'd pick.</a>`
 - Read before publishing: it restates the ceramic tiers (Standard $500 2 to 3 yr, Pro $850 3 to 5 yr, Elite $1,300 5 to 7 yr) and the exterior prices. If either changed, change it here.
+- Questions for Mikey: (1) What goes on the paint at the end of your Exterior
+  Detail, wax or a sealant, and why that one? (2) What do you put on your own
+  car, and how long does it last on it?

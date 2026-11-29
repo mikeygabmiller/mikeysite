@@ -26,8 +26,11 @@ const PHONE = '(425) 600-7897';
 const SITE = 'mikeysdetailing.com';
 const REVIEWS = 39;
 const QR_URL = 'https://mikeysdetailing.com/?utm_source=hometownvalues&utm_medium=mail#booking';
-const REVIEW = 'Mikey showed up on time, did exactly what he said, and charged exactly what he quoted. That kind of service is really rare these days.';
-const REVIEW_BY = 'Matt K.';
+// Matt K. is a real customer who told Mikey this directly; it isn't one of his
+// Google reviews (Mikey, 2026-11-29). So it's signed "a customer", never
+// "Google review", with no stars, in the site's one wording.
+const REVIEW = 'Mikey showed up on time, did exactly what he said, charged exactly what he quoted. That kind of service is really rare these days.';
+const REVIEW_BY = 'Matt K., a customer';
 const COUPON_TERMS = 'on any Full Detail booked by Dec 31, 2026. Mention Hometown Values.';
 const W = 4.0625, H = 4.75, SAFE = 0.14, MIN_PT = 6.5;
 
@@ -100,7 +103,7 @@ const v1 = qr => ({
   <div class="free">3 EXTRAS FREE</div>
   <div class="what">Ceramic wax, RainX and anti-fog<small>Free ${COUPON_TERMS} Full Detail from $369, Interior from $249, Exterior from $199.</small></div>
   <div class="mid"><div class="ph"><img src="${BEFORE}"><span class="chip">Before</span></div><div class="ph"><img src="${AFTER}"><span class="chip r">After</span></div>
-    <div class="q">"${REVIEW}"<span>${stars(5)} ${REVIEW_BY}, Google review</span></div></div>
+    <div class="q">"${REVIEW}"<span>${REVIEW_BY}</span></div></div>
   <div class="bot"><div class="qr">${qr}</div><div class="t"><div class="c">Call or text Mikey</div><div class="p">${PHONE}</div>
     <div class="s">Or scan for your exact price in 60 seconds. I'm in Lake Stevens most weeks, no travel fee. You provide a spigot and outlet: that's how I keep prices down.</div></div></div>
 </div></section>`,
@@ -191,7 +194,7 @@ h1 span{display:block;color:#fff;font-size:14pt;font-weight:700;margin-top:2pt}
   <div class="row"><div class="ph"><img src="${BEFORE}"><span class="chip">Before</span></div><div class="ph"><img src="${AFTER}"><span class="chip r">After</span></div>
     <div class="pr"><div><span>Full detail</span><b>$369</b></div><div><span>Interior</span><b>$249</b></div><div><span>Exterior</span><b>$199</b></div><small>Starting prices for a sedan. Exact price before I start.</small></div></div>
   <div class="cp"><b>3 extras free</b><span>Ceramic wax, RainX and anti-fog ${COUPON_TERMS}</span></div>
-  <div class="q">"${REVIEW}" <span>${REVIEW_BY}, Google</span></div>
+  <div class="q">"${REVIEW}" <span>${REVIEW_BY}</span></div>
   <div class="bot"><div class="qr">${qr}</div><div><div class="c">Call or text Mikey</div><div class="p">${PHONE}</div>
     <div class="s">Or scan for your exact price in 60 seconds. In Lake Stevens most weeks, no travel fee. You provide a spigot and outlet: that's how I keep prices down.</div></div></div>
 </div></section>`,
@@ -238,7 +241,7 @@ const v4 = qr => ({
       <div><b>Exterior</b><i>$199</i><small>Hand wash, wheel deep clean, glass, spray sealant. About 1 to 2 hours.</small></div>
     </div>
     <div class="cp"><b>Free ceramic wax, RainX and anti-fog</b>${COUPON_TERMS.replace(/^on/, 'On')}</div>
-    <div class="q"><div class="ph"><img src="${BEFORE}" style="object-position:50% 65%"><span class="chip">Before</span></div><p>"${REVIEW}" <span>${REVIEW_BY}, Google review</span></p></div>
+    <div class="q"><div class="ph"><img src="${BEFORE}" style="object-position:50% 65%"><span class="chip">Before</span></div><p>"${REVIEW}" <span>${REVIEW_BY}</span></p></div>
     <div class="bot"><div class="qr" style="border:1pt solid var(--ink)">${qr}</div><div>${logo(false)}<div class="p">${PHONE}</div>
       <div class="s">Call, text, or scan for your exact price in 60 seconds. No travel fee. You provide a spigot and outlet: that's how I keep prices down.</div></div></div>
   </div>
@@ -281,7 +284,7 @@ const v5 = qr => ({
   <div class="pics"><div class="ph"><img src="${BEFORE}"><span class="chip">Before</span></div><div class="ph"><img src="${AFTER}"><span class="chip r">After</span></div>
     <div class="pr"><div class="f"><span>Full detail from</span><b>$369</b></div><div><span>Interior from</span><b>$249</b></div><div><span>Exterior from</span><b>$199</b></div><div><span>Travel fee</span><b>none</b></div></div></div>
   <div class="cp"><b>3 extras free:</b> ceramic wax, RainX and anti-fog ${COUPON_TERMS}</div>
-  <div class="q">"${REVIEW}" ${stars(5)} ${REVIEW_BY}</div>
+  <div class="q">"${REVIEW}" ${REVIEW_BY}</div>
   <div class="bot"><div class="qr" style="border:1pt solid var(--ink)">${qr}</div><div><div class="sig">Mikey</div><div class="p">${PHONE}</div>
     <div class="s">Call or text me, or scan for your exact price in 60 seconds. I'm in Lake Stevens most weeks.</div></div></div>
 </div></section>`,
