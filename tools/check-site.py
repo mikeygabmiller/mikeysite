@@ -564,6 +564,23 @@ UNBACKED = [
      "template copy that reads as machine-written"),
     (re.compile(r"[a-z,] - [a-z]"),
      "a spaced hyphen used as a dash: same rule as the em dash"),
+    # 2026-11-30, the second pass: five town pages each said trucks were "most
+    # of what I do", Mill Creek promised a "low-profile truck" and near-me "same
+    # truck" (his car is a 2005 Accord), near-me said "I work Wednesday through
+    # Saturday" (he works Tuesday to Saturday, and copy never names the days),
+    # 17 pages said "5+ years" (the fact is detailing since 2021), Duvall said
+    # "nobody else does it consistently", and three pages closed on "If it got
+    # dirty in Snohomish County, I've cleaned it."
+    (re.compile(r"most of what i (?:do|detail)\b|seen (?:it |them )?\d+ times", re.I),
+     "a tally nobody kept: say what happens, not how often"),
+    (re.compile(r"(?:same|low-profile|my work) (?:truck|van)\b|my (?:van|trailer)\b", re.I),
+     "a vehicle he doesn't have: his car is a 2005 Accord (print/car-decal/README.md)"),
+    (re.compile(r"\bI work (?:mon|tues|wednes|thurs|fri|satur|sun)days?\b|today'?s schedule", re.I),
+     "a schedule claim: copy says weekday afternoons and Saturdays, never same day"),
+    (re.compile(r"\b\d+\+ years\b|\byears exp\b|\b\d+ years of experience\b", re.I),
+     "a count of years: the fact is detailing since 2021"),
+    (re.compile(r"nobody else (?:does|do|comes)|there aren.t many detail shops|if it got (?:dirty|muddy|scratched) in", re.I),
+     "template copy that reads as machine-written"),
 ]
 for rel, text in copies.items():
     if rel.startswith(NOT_MIKEY):

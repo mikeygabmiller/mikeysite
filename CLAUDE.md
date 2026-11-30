@@ -28,7 +28,7 @@ pages disagreeing is a promise he can't keep on one of them.
 | Clean Club visit takes | **unconfirmed** | Mikey wasn't sure (2026-10-05). Copy says a club visit takes less than a first detail, never a number |
 | Cars detailed | **300+** | |
 | Google rating | **5.0 across 44 reviews** | what the Business Profile API shows (44 on 2026-11-16: Bryan and Yanai K. on Nov 10 made it 42 written plus 2 star-only; 42 on 2026-11-10 with John P.; 41 on 2026-11-03 with Brittany H.; Muse read 40 on 2026-10-08). `site-stats.js` first, then every hard-coded copy; `check-site.py` finds them |
-| Detailing since | **2021** | |
+| Detailing since | **2021** | copy says "since 2021", never a count of years: "5+ years" sat on 17 pages until 2026-11-30, and it's only true if he started before December 2021 |
 | Base / radius | **Snohomish, WA 98290**, ~25 miles | |
 | Phone | **(425) 600-7897** | |
 | When he works | **Tue–Fri one job at 1:00 PM; Sat 8:00 AM and 1:00 PM; never Sunday; Mondays off for now** | Saturday morning moved from 7:00 to 8:00 by Mikey on 2026-11-27 (his saved start times; the dashboard code default still says 7:00). Mikey, 2026-09-29, while he's in school until noon. Mondays off "for now" since 2026-10-10 (dashboard build `2026-10-10·no-mondays`); ask before bringing them back. Copy says "weekday afternoons and Saturdays", not exact times, because it'll change. The real times live in the dashboard (Bookings → Settings → My start times) |
@@ -37,6 +37,7 @@ pages disagreeing is a promise he can't keep on one of them.
 | Capacity | **no weekly number** | "12 cars a week" was retired 2026-09-29 (his real week holds about 7). Scarcity is the live "Next opening" line instead |
 | Payment | after the work, never a deposit. **Cash, check, Venmo or Zelle; no cards or Apple Pay** | a Clean Club card is saved with Stripe, not charged. Methods checked 2026-11-03 against his texts and the dashboard (no card link set); the site had said "Card, Apple Pay" |
 | **Customer provides** | **outdoor water spigot + power outlet** | using theirs is how he keeps prices low. He can bring water and power if there's truly none, "if absolutely necessary" (Mikey, 2026-10-05): copy may say so as the exception, always with that reason, never as the default and never with a price |
+| His car | **a 2005 Honda Accord** | `print/car-decal/README.md` (2026-10-05). Copy never gives him a truck, van or trailer: Mill Creek promised a "low-profile truck" and near-me "same truck" until 2026-11-30 |
 | Licensed / insured | **neither** | Mikey, 2026-10-05. Never claim or hint at either. `outreach/FLEET-EMAILS.md`: no dealership emails until he is |
 | Old or wrong phone numbers | **(425) 232-1355**, **360-799-9312** and **(360) 797-5831** | 232-1355 is still on Yelp and Yahoo (`outreach/DIRECTORIES.md`); 360-799-9312 was on his 2024 Hometown Values ad; 797-5831 isn't his at all, yet it was on Yellow Pages, Nextdoor, his GBP's additional phone and a Google Ads call asset (that one fixed 2026-10-16). Never use any of them |
 
@@ -98,9 +99,13 @@ Rules that follow from that:
   town (every town books from the same calendar), "most clients ..." (a tally
   nobody kept), a text invoice link (it's cash, check, Venmo or Zelle), that
   polishing handles rock chips (the scratches post says chips are touch-up
-  paint) and "X cars catch hell ... working overtime" on four pages. A line
-  goes up only if the facts table, the price book or Mikey backs it.
-  `UNBACKED` in `check-site.py` fails each of those patterns.
+  paint) and "X cars catch hell ... working overtime" on four pages. The
+  second pass (2026-11-30) found more: trucks "most of what I do" in five
+  towns, "I work Wednesday through Saturday", "nobody else does it
+  consistently", a referral discount "most months" that isn't in the price
+  book, a 1 to 1.5 hour exterior, "pet hair included" at $249, and a car he
+  doesn't own. A line goes up only if the facts table, the price book or
+  Mikey backs it. `UNBACKED` in `check-site.py` fails each of those patterns.
 - **Never an em dash.** Not `&mdash;`, not the character, not in visible copy,
   meta tags, alt text, JSON-LD, code comments or JS strings. Mikey's call: a
   dash used as punctuation is the clearest tell that a machine wrote the
