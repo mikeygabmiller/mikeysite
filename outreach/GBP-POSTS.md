@@ -1079,3 +1079,74 @@ Getting them out means polishing the clear coat, which is paint correction: from
 
 Tap Book to get started.
 ```
+
+---
+
+## 40. Week of Dec 6 · Update · Washing the car when it's near freezing
+
+**Goes up:** 2026-12-09
+**Photo:** `social/photos/accord-wash.jpg` (a gray Accord covered in foam on a gravel driveway, plate blurred)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+Washing your car in December? The wash is the easy part. The cold is what catches people.
+
+When it drops near freezing overnight, the water left in the door seals and lock gaps freezes. Next morning the door won't open, or the rubber seal tears when you yank it.
+
+1. Wash in the middle of the day, on the warmest afternoon of the week, so the car has hours to dry before dark.
+2. Dry it all the way, then open every door and wipe the jambs and the rubber seals with a dry towel.
+3. Dry the mirror folds and the gas door too. Water hides there.
+4. Skip the hot water. It doesn't clean any better, and on cold glass it can turn a small chip into a crack.
+
+Door jambs are part of every Exterior Detail I do, along with a hand wash and dry, wheels, glass and a spray sealant: $199 for a sedan, $239 for an SUV or pickup, $279 for a van or 3-row. Same price in Snohomish, Monroe or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
+
+---
+
+## 41. Week of Dec 6 · Update · Cleaning the touchscreen without scratching it
+
+**Goes up:** 2026-12-11
+**Photo:** `social/photos/mach-e-interior.jpg` (a Mach-E interior with its big center screen, after the detail)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+That big screen in the middle of your dash is the easiest thing in the car to scratch.
+
+Many car screens have a coating on them to cut glare. Paper towels and household glass cleaner wear it down, and once it's hazy it doesn't come back.
+
+1. Turn the screen off first. Smudges are easier to see on black.
+2. A clean, dry microfiber, folded. Never a paper towel or a napkin from the glovebox.
+3. If it needs more, a little water on the cloth, not on the screen. Skip anything with ammonia or alcohol unless your owner's manual says it's fine.
+4. Light pressure, one direction. Pressing hard pushes grit into the coating.
+
+The vent slats and the gloss trim around the screen scratch the same way, so use the same cloth there.
+
+The dash, console and vents get cleaned on every Interior Detail I do: $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Bothell, Woodinville or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
+
+---
+
+## 42. Week of Dec 13 · Update · The cup holders
+
+**Goes up:** 2026-12-13
+**Photo:** `social/photos/escalade-interior.jpg` (an Escalade interior after the detail)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+Holiday coffee season means sticky cup holders. Here's how to get them clean without scrubbing for an hour.
+
+1. Pull out the rubber liners if yours come out. Most do, if you pry up an edge.
+2. Soak the liners in warm water with a little dish soap for 10 minutes, scrub them with an old toothbrush, and let them dry.
+3. For the cup holder itself, a damp microfiber wrapped over your finger gets the bottom. A foam swab or a cotton swab gets the corners.
+4. Dried soda that won't budge? Lay a warm, damp cloth in it for a couple of minutes and it lets go.
+
+While you're there, check the slot next to the seat. Pens, fries and the missing earring end up in that gap.
+
+Cup holders, vents and the console get cleaned on every Interior Detail I do: $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Marysville, Lake Stevens or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
