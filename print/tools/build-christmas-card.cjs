@@ -52,6 +52,8 @@ const FRONT_STYLE = process.env.FRONT_STYLE || 'line';
 // LOGO_THEME colours the logo front: navy, green, cream, red, snow (black
 // with falling snow). LOGO_TOP=1 puts Merry Christmas above the truck.
 const LOGO_THEME = process.env.LOGO_THEME || 'navy';
+// ARCH=1 gives the picture a church-window arch.
+const ARCH = process.env.ARCH === '1';
 const LOGO_TOP = process.env.LOGO_TOP === '1';
 let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 // Snow stays off the words, so no flake reads as a dot on a letter.
@@ -159,6 +161,18 @@ html,body{background:#fff}
 .front.xt .orn{margin-top:.18in}
 .front.xt .glory{font:italic 600 13pt/1 'Cormorant Garamond';color:#d9c58e;letter-spacing:.04em;margin-top:.14in}
 .front.xt .sig{margin-top:.5in}
+.front.arch .art{border-radius:2in 2in .06in .06in}
+.front.arch .art .win{border-radius:1.96in 1.96in .03in .03in}
+.front.t-cream .star{color:#b8973a;text-shadow:none}
+.front.t-cream .glory{color:#8a7440}
+.front.pcream{background:${CREAM}}
+.front.pcream .bg,.front.pcream .shade{display:none}
+.front.pcream .art{box-shadow:0 .04in .14in rgba(0,0,0,.25)}
+.front.pcream .merry{color:${RED};text-shadow:none}
+.front.pcream .orn{color:#b8973a}
+.front.pcream .from{color:#3d3f47}
+.front.pcream .from b{color:${INK}}
+.front.pcream .sig img{filter:none}
 .front.cream{background:${CREAM};color:${INK}}
 .front.cream .rim{border-color:#b8973a}
 .front.cream .rim:after{border-color:rgba(184,151,58,.35)}
@@ -212,7 +226,7 @@ const extraFronts = {
   </div>
 </div>`,
   // the picture on top, the truck big underneath
-  combo: () => `<div class="page front line xc t-snow" id="front">
+  combo: () => `<div class="page front line xc t-${process.env.LOGO_THEME || 'snow'}${ARCH ? ' arch' : ''}" id="front">
   <div class="rim"></div>
   <div class="safe">
     <div class="art"><div class="win"><img src="${fileUrl(NATIVITY)}"></div></div>
@@ -222,7 +236,7 @@ const extraFronts = {
   </div>
 </div>`,
   // no picture: the star and the words
-  type: () => `<div class="page front line xt" id="front">
+  type: () => `<div class="page front line xt t-${LOGO_THEME}" id="front">
   <div class="rim"></div>
   <div class="safe">
     <div class="star">&#10022;</div>
@@ -249,7 +263,7 @@ const front = () => extraFronts[FRONT_STYLE] ? extraFronts[FRONT_STYLE]() : FRON
     <div class="orn"><i></i>&#10022;<i></i></div>
     ${sig()}
   </div>
-</div>` : `<div class="page front" id="front">
+</div>` : `<div class="page front${ARCH ? ' arch' : ''}${LOGO_THEME === 'cream' ? ' pcream' : ''}" id="front">
   <div class="bg"></div><div class="shade"></div>
   <div class="safe">
     <div class="art"><div class="win"><img src="${fileUrl(NATIVITY)}"></div></div>
