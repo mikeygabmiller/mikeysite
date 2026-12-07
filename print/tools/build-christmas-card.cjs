@@ -18,7 +18,8 @@
 //   - no "licensed" or "insured" (he is neither)
 //   - room on the back for a line in his own handwriting and his signature
 //     (Mikey, 2026-12-07: he signs every card himself, so none is printed)
-//   - a Christmas verse (Luke 2:14, in the wording said at Mass), at his ask
+//   - Luke 2:14 in Latin (the Vulgate, the opening of the Gloria) with the
+//     Douay-Rheims English under it: Mikey asked for traditional Latin Catholic
 
 const { chromium } = require('playwright');
 const sharp = require('sharp');
@@ -61,6 +62,8 @@ ${fontFace('Inter', 'inter', 400)}
 ${fontFace('Inter', 'inter', 600)}
 ${fontFace('Inter', 'inter', 800)}
 ${fontFace('Caveat', 'caveat', 700)}
+${fontFace('Cinzel', 'cinzel', 600)}
+${fontFace('Cinzel', 'cinzel', 700)}
 @page{margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:#fff}
@@ -82,9 +85,11 @@ html,body{background:#fff}
 /* back */
 .back .border{position:absolute;left:${BLEED + 0.14}in;right:${BLEED + 0.14}in;top:${BLEED + 0.14}in;bottom:${BLEED + 0.14}in;border:1.5px solid ${GREEN};border-radius:.14in}
 .back .border:after{content:"";position:absolute;inset:.06in;border:1px dashed rgba(227,25,36,.4);border-radius:.1in}
-.back .star{font:400 16pt/1 'Inter';color:${GOLD};margin-top:.2in;text-shadow:0 0 1px #b8901f}
-.back .verse{font:700 .25in/1.18 'Caveat';color:${RED};text-align:center;margin-top:.08in}
-.back .ref{font:800 7.5pt/1 'Inter';letter-spacing:.28em;text-transform:uppercase;color:${GREEN};margin-top:.08in;padding-left:.28em}
+.back .cross{font:400 20pt/1 'Inter';color:${GOLD};margin-top:.16in;text-shadow:0 0 1px #9c7a1c}
+.back .latin{font:700 .25in/1.1 'Cinzel';color:${RED};text-align:center;margin-top:.08in;letter-spacing:.02em}
+.back .latin2{font:600 .15in/1.25 'Cinzel';color:${INK};text-align:center;margin-top:.05in;letter-spacing:.02em}
+.back .eng{font:400 8pt/1.4 'Inter';color:#6b6d75;text-align:center;margin-top:.07in;padding:0 .25in}
+.back .eng b{font-weight:800;color:${GREEN};letter-spacing:.06em}
 .back .msg{margin-top:.22in;padding:0 .16in;font:400 11.3pt/1.52 'Inter';color:#2a2c33;align-self:stretch}
 .back .msg p:first-child{font-weight:600;color:${INK}}
 .back .msg p+p{margin-top:.1in}
@@ -142,13 +147,14 @@ const front = () => `<div class="page front" id="front">
 const back = (id) => `<div class="page back" id="${id}">
   <div class="border"></div>
   <div class="safe">
-    <div class="star">&#9733;</div>
-    <div class="verse">Glory to God in the highest,<br>and on earth peace to people of good will.</div>
-    <div class="ref">Luke 2:14</div>
+    <div class="cross">&#10013;</div>
+    <div class="latin">Gloria in excelsis Deo</div>
+    <div class="latin2">et in terra pax hominibus bonae voluntatis</div>
+    <div class="eng">Glory to God in the highest, and on earth peace to men of good will.<br><b>Luke 2:14</b></div>
     <div class="msg">
       <p>Merry Christmas to you and your family!</p>
       <p>Thank you for supporting my business this year, whether you booked a detail, came back for another one or passed my name along to someone. It means more than you know.</p>
-      <p>I hope you have a happy and blessed holiday season, and I hope to see you in the new year.</p>
+      <p>I hope you have a happy and blessed Christmas season, and I hope to see you in the new year.</p>
     </div>
     <div class="lines"><i></i><i></i><i></i></div>
     <div class="bless">God bless,</div>
