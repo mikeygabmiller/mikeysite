@@ -49,6 +49,17 @@ const FRONT_ONLY = process.env.FRONT_ONLY || '';
 const FRONT_STYLE = process.env.FRONT_STYLE || 'line';
 // 'silhouette' is the same scene drawn solid, and 'logo' drops the scene for
 // the truck and tree, big.
+// LOGO_THEME colours the logo front: navy, green, cream, red, snow (black
+// with falling snow). LOGO_TOP=1 puts Merry Christmas above the truck.
+const LOGO_THEME = process.env.LOGO_THEME || 'navy';
+const LOGO_TOP = process.env.LOGO_TOP === '1';
+let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
+// Snow stays off the words, so no flake reads as a dot on a letter.
+const snow = () => '<div class="snow">' + Array.from({ length: 160 }, () => {
+  const r = (0.012 + rnd() * 0.035).toFixed(3), x = rnd() * 100, y = rnd() * 100;
+  if (x > 12 && x < 88 && y > 70 && y < 92) return '';
+  return `<i style="left:${x.toFixed(1)}%;top:${y.toFixed(1)}%;width:${r}in;height:${r}in;opacity:${(0.3 + rnd() * 0.6).toFixed(2)}"></i>`;
+}).join('') + '</div>';
 const LINE_ART = fs.readFileSync(path.join(OUT, 'assets', FRONT_STYLE === 'silhouette' ? 'nativity-silhouette.svg' : 'nativity-line.svg'), 'utf8');
 const fileUrl = p => 'file://' + p.split(path.sep).map(encodeURIComponent).join('/').replace(/^%2F/, '/');
 
@@ -115,6 +126,25 @@ html,body{background:#fff}
 .front.line .sig img{filter:none}
 .front.line .big{width:3.6in;display:block;margin-bottom:.15in}
 .front.line .from.solo{text-align:center;margin-top:.22in}
+.front.logo.top .merry{margin-top:.1in}
+.front.logo.top .orn{margin-bottom:.2in}
+.front.logo.top .big{margin-bottom:0}
+.front.t-green{background:radial-gradient(4.4in 4.4in at 50% 36%,#1d5a3e 0%,#123d2a 60%,#0b2a1c 100%)}
+.front.t-red{background:radial-gradient(4.4in 4.4in at 50% 36%,#7c1a1f 0%,#5a0e13 60%,#3d080c 100%)}
+.front.t-snow{background:radial-gradient(4.4in 4.4in at 50% 40%,#22252c 0%,#121317 60%,#08090b 100%)}
+.front.t-snow .rim{border-color:rgba(255,255,255,.45)}
+.front.t-snow .rim:after{border-color:rgba(255,255,255,.15)}
+.front .snow{position:absolute;inset:0}
+.front .snow i{position:absolute;border-radius:50%;background:#fff}
+.front.t-cream{background:${CREAM}}
+.front.t-cream .rim{border-color:#b8973a}
+.front.t-cream .rim:after{border-color:rgba(184,151,58,.35)}
+.front.t-cream .merry{color:${RED}}
+.front.t-cream .orn{color:#b8973a}
+.front.t-cream .orn i:first-child{background:linear-gradient(90deg,rgba(184,151,58,0),#b8973a)}
+.front.t-cream .orn i:last-child{background:linear-gradient(90deg,#b8973a,rgba(184,151,58,0))}
+.front.t-cream .from{color:#3d3f47}
+.front.t-cream .from b{color:${INK}}
 .front.cream{background:${CREAM};color:${INK}}
 .front.cream .rim{border-color:#b8973a}
 .front.cream .rim:after{border-color:rgba(184,151,58,.35)}
@@ -157,12 +187,12 @@ const sig = () => `<div class="sig">
       <img src="${fileUrl(TRUCK)}">
       <div class="from">from<b>Mikey's Mobile Detailing</b></div>
     </div>`;
-const front = () => FRONT_STYLE === 'logo' ? `<div class="page front line" id="front">
-  <div class="rim"></div>
+const front = () => FRONT_STYLE === 'logo' ? `<div class="page front line logo t-${LOGO_THEME}${LOGO_TOP ? ' top' : ''}" id="front">
+  ${LOGO_THEME === 'snow' ? snow() : ''}<div class="rim"></div>
   <div class="safe">
+    ${LOGO_TOP ? `<div class="merry">Merry Christmas</div><div class="orn"><i></i>&#10022;<i></i></div>` : ''}
     <img class="big" src="${fileUrl(TRUCK)}">
-    <div class="merry">Merry Christmas</div>
-    <div class="orn"><i></i>&#10022;<i></i></div>
+    ${LOGO_TOP ? '' : `<div class="merry">Merry Christmas</div><div class="orn"><i></i>&#10022;<i></i></div>`}
     <div class="from solo">from<b>Mikey's Mobile Detailing</b></div>
   </div>
 </div>` : FRONT_STYLE.startsWith('line') || FRONT_STYLE === 'silhouette' ? `<div class="page front line${FRONT_STYLE === 'line-cream' ? ' cream' : ''}" id="front">
