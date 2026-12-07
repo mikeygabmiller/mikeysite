@@ -217,6 +217,7 @@ html,body{background:#fff}
 .back .eng{font:400 9pt/1.45 'Inter';font-style:italic;color:#7a7c84;text-align:center;margin-top:.06in;padding:0 .2in}
 .back .msg{margin-top:.3in;padding:0 .16in;font:400 11.3pt/1.52 'Inter';color:#2a2c33;align-self:stretch}
 .back .msg p:first-child{font-weight:600;color:${INK}}
+.back .msg p{text-wrap:pretty}
 .back .msg p+p{margin-top:.1in}
 .back .lines{align-self:stretch;margin:.45in .16in 0;display:flex;flex-direction:column;gap:.34in}
 .back .lines i{display:block;border-bottom:1.2px solid #b9b4a8;height:0}
@@ -309,8 +310,8 @@ const back = (id) => `<div class="page back" id="${id}">
     <div class="eng">Glory to God in the highest, and on earth peace to men of good will.<br>Luke 2:14</div>
     <div class="msg">
       <p>Merry Christmas to you and your family!</p>
-      <p>Thank you for supporting my business this year, whether you booked a detail, came back for another one or passed my name along to someone. It means more than you know.</p>
-      <p>I hope you have a happy and blessed Christmas season, and I hope to see you in the new year.</p>
+      <p>Whether you booked a detail, passed my name along, left a review or just cheered me on, thank you. This business only works because people like you support a guy trying to build something, and I don't take that for granted.</p>
+      <p>I hope your Christmas is happy and blessed, and I hope to see you in the new year.</p>
     </div>
     <div class="lines"><i></i><i></i><i></i></div>
     <div class="bless">God bless,</div>
