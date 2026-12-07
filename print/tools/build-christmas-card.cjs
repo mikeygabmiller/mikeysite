@@ -47,7 +47,9 @@ const FRONT_ONLY = process.env.FRONT_ONLY || '';
 // 2026-12-07), 'line-cream' (the same drawing in red on cream) or 'picture'
 // (the framed nativity image).
 const FRONT_STYLE = process.env.FRONT_STYLE || 'line';
-const LINE_ART = fs.readFileSync(path.join(OUT, 'assets', 'nativity-line.svg'), 'utf8');
+// 'silhouette' is the same scene drawn solid, and 'logo' drops the scene for
+// the truck and tree, big.
+const LINE_ART = fs.readFileSync(path.join(OUT, 'assets', FRONT_STYLE === 'silhouette' ? 'nativity-silhouette.svg' : 'nativity-line.svg'), 'utf8');
 const fileUrl = p => 'file://' + p.split(path.sep).map(encodeURIComponent).join('/').replace(/^%2F/, '/');
 
 const PHONE = '(425) 600-7897';
@@ -111,6 +113,8 @@ html,body{background:#fff}
 .front.line .draw svg{width:100%;height:100%;display:block}
 .front.line .merry{margin-top:.02in;text-shadow:none}
 .front.line .sig img{filter:none}
+.front.line .big{width:3.6in;display:block;margin-bottom:.15in}
+.front.line .from.solo{text-align:center;margin-top:.22in}
 .front.cream{background:${CREAM};color:${INK}}
 .front.cream .rim{border-color:#b8973a}
 .front.cream .rim:after{border-color:rgba(184,151,58,.35)}
@@ -153,7 +157,15 @@ const sig = () => `<div class="sig">
       <img src="${fileUrl(TRUCK)}">
       <div class="from">from<b>Mikey's Mobile Detailing</b></div>
     </div>`;
-const front = () => FRONT_STYLE.startsWith('line') ? `<div class="page front line${FRONT_STYLE === 'line-cream' ? ' cream' : ''}" id="front">
+const front = () => FRONT_STYLE === 'logo' ? `<div class="page front line" id="front">
+  <div class="rim"></div>
+  <div class="safe">
+    <img class="big" src="${fileUrl(TRUCK)}">
+    <div class="merry">Merry Christmas</div>
+    <div class="orn"><i></i>&#10022;<i></i></div>
+    <div class="from solo">from<b>Mikey's Mobile Detailing</b></div>
+  </div>
+</div>` : FRONT_STYLE.startsWith('line') || FRONT_STYLE === 'silhouette' ? `<div class="page front line${FRONT_STYLE === 'line-cream' ? ' cream' : ''}" id="front">
   <div class="rim"></div>
   <div class="safe">
     <div class="draw">${LINE_ART}</div>
