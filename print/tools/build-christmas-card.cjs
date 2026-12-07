@@ -235,9 +235,8 @@ html,body{background:#fff}
 `;
 
 // The nativity scene: Mikey's image (2026-12-07; he has permission to use
-// it). It arrived at 456 x 800 px, so it's upscaled 3x here and prints at
-// about 160 dpi in its frame: swap in the original full-size file if he
-// finds it.
+// it). It arrived at 456 x 800 px; the asset is a 4x Real-ESRGAN upscale
+// (see the README). Swap in the original full-size file if he finds it.
 const sig = () => `<div class="sig">
       <img src="${fileUrl(TRUCK)}">
       <div class="from">from<b>Mikey's Mobile Detailing</b></div>

@@ -22,9 +22,10 @@ The `picture` front is a nativity
 scene Mikey supplied and has permission to use (`assets/nativity.jpg`,
 2026-12-07) in a thin gold frame over a blurred, darkened copy of the same scene,
 then MERRY CHRISTMAS (Cormorant Garamond italic, gold) and the logo truck
-and tree beside FROM MIKEY'S MOBILE DETAILING, so it's plainly from him. The file he sent was only 456 x 800 px, so it's upscaled and
-prints around 160 dpi: soft up close. Swap in the original full-size file
-(same name) and rerun if he finds it.
+and tree beside FROM MIKEY'S MOBILE DETAILING, so it's plainly from him. The file he sent was only 456 x 800 px, so on 2026-12-07 it was upscaled 4x
+with Real-ESRGAN (x4 weights, CPU) to 1824 x 3200, about 600 dpi in its
+frame. Sharper than a plain stretch, but it can't invent detail that wasn't
+there: swap in the original full-size file (same name) if he finds it.
 Back: a small cross and Luke 2:14 (Douay-Rheims: "Glory to God in the
 highest, and on earth peace to men of good will"), set small and grey so it
 doesn't stand out (Mikey, 2026-12-07: traditional Catholic, in English),
