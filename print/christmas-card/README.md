@@ -5,12 +5,13 @@ Not served (`_config.yml` excludes `print/`).
 
 ![front and back](mockup.png)
 
-A flat 5 x 7 in card for an A7 envelope (5.25 x 7.25). Front: Fra
-Bartolommeo's *The Nativity* (1504 to 1507, Art Institute of Chicago 184371,
-public domain, CC0 image, `assets/nativity-fra-bartolommeo.jpg`) in a gold
-frame on deep red, with the logo truck and tree under it beside MERRY
-CHRISTMAS / FROM MIKEY'S MOBILE DETAILING, so it's plainly from him (Mikey,
-2026-12-07). The back credits the painting in one small line.
+A flat 5 x 7 in card for an A7 envelope (5.25 x 7.25). Front: a nativity
+scene Mikey supplied and has permission to use (`assets/nativity.jpg`,
+2026-12-07) in a gold frame on deep red, with the logo truck and tree under
+it beside MERRY CHRISTMAS / FROM MIKEY'S MOBILE DETAILING, so it's plainly
+from him. The file he sent was only 456 x 800 px, so it's upscaled and
+prints around 160 dpi: soft up close. Swap in the original full-size file
+(same name) and rerun if he finds it.
 Back: a small cross and Luke 2:14 (Douay-Rheims: "Glory to God in the
 highest, and on earth peace to men of good will"), set small and grey so it
 doesn't stand out (Mikey, 2026-12-07: traditional Catholic, in English),

@@ -73,9 +73,9 @@ html,body{background:#fff}
 .layer{position:absolute;inset:0}
 
 /* front */
-.front .art{position:relative;width:3.62in;margin-top:.12in;padding:.07in;background:linear-gradient(135deg,#f3d98a,#b8892e 45%,#f0d27c 70%,#a87a24);box-shadow:0 .03in .12in rgba(0,0,0,.45)}
+.front .art{position:relative;width:2.92in;margin-top:.08in;padding:.07in;background:linear-gradient(135deg,#f3d98a,#b8892e 45%,#f0d27c 70%,#a87a24);box-shadow:0 .03in .12in rgba(0,0,0,.45)}
 .front .art img{display:block;width:100%;outline:1px solid rgba(60,30,0,.5)}
-.front .band{display:flex;align-items:center;gap:.16in;margin-top:.2in}
+.front .band{display:flex;align-items:center;gap:.16in;margin-top:.16in}
 .front .band img{height:1.12in;display:block}
 .front .band .t{display:flex;flex-direction:column}
 .front .merry{font:italic 600 .5in/1 'Cormorant Garamond';color:#f7e7b4;letter-spacing:.005em}
@@ -106,11 +106,11 @@ html,body{background:#fff}
 .crop{position:absolute;background:#000}
 `;
 
-// The painting: Fra Bartolommeo, The Nativity (1504-7, oil on panel), Art
-// Institute of Chicago 184371, public domain (CC0 image). Mikey asked for a
-// nativity on the front, 2026-12-07; his truck logo sits under it so it's
-// plainly from him.
-const NATIVITY = path.join(OUT, 'assets', 'nativity-fra-bartolommeo.jpg');
+// The nativity scene: Mikey's image (2026-12-07; he has permission to use
+// it). It arrived at 456 x 800 px, so it's upscaled 3x here and prints at
+// about 160 dpi in its frame: swap in the original full-size file if he
+// finds it.
+const NATIVITY = path.join(OUT, 'assets', 'nativity.jpg');
 const front = () => `<div class="page front" id="front">
   <div class="safe">
     <div class="art"><img src="${fileUrl(NATIVITY)}"></div>
@@ -142,7 +142,6 @@ const back = (id) => `<div class="page back" id="${id}">
       <img src="${fileUrl(path.join(BRAND, 'transparent-png', 'horizontal-light.png'))}">
       <div class="c"><b>${PHONE}</b><br>${SITE}</div>
     </div>
-    <div class="credit">Cover: The Nativity, Fra Bartolommeo, 1504 to 1507. Art Institute of Chicago.</div>
   </div>
 </div>`;
 
