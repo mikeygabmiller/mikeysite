@@ -310,8 +310,8 @@ const back = (id) => `<div class="page back" id="${id}">
     <div class="eng">Glory to God in the highest, and on earth peace to men of good will.<br>Luke 2:14</div>
     <div class="msg">
       <p>Merry Christmas to you and your family!</p>
-      <p>Whether you booked a detail, passed my name along, left a review or just cheered me on, thank you. Every bit of it helped my business grow this year, and I'm truly grateful.</p>
-      <p>I hope your Christmas is happy and blessed, and I hope to see you in the new year.</p>
+      <p>I'm thankful to God for this year, and for everyone who supported my business in any way. Whether you booked a detail, sent someone my way or just spread the word, thank you. It means a lot to me.</p>
+      <p>I hope you and your family have a blessed Christmas, and I hope to see you in the new year.</p>
     </div>
     <div class="lines"><i></i><i></i><i></i></div>
     <div class="bless">God bless,</div>
