@@ -16,8 +16,9 @@
 // phone, first person, no em dash), and it's a thank-you, not an ad:
 //   - no price, no offer, no review count, no QR to the calculator
 //   - no "licensed" or "insured" (he is neither)
-//   - room on the back for a line in his own handwriting, which is the part
-//     a customer actually keeps the card for
+//   - room on the back for a line in his own handwriting and his signature
+//     (Mikey, 2026-12-07: he signs every card himself, so none is printed)
+//   - a Christmas verse (Luke 2:14, in the wording said at Mass), at his ask
 
 const { chromium } = require('playwright');
 const sharp = require('sharp');
@@ -27,6 +28,11 @@ const path = require('path');
 const ROOT = path.join(__dirname, '..', '..');
 const OUT = path.join(__dirname, '..', 'christmas-card');
 const BRAND = path.join(ROOT, 'social', 'brand', 'logo-final');
+// The logo truck, untouched, with a Christmas tree behind its roof. The tree
+// (and its star) is the only AI-made part: cut from a Canva AI image on
+// 2026-12-07 and placed behind social/brand/logo-final/transparent-png/icon.png,
+// so the truck, grille and foam are the real logo pixel for pixel.
+const TRUCK = path.join(OUT, 'assets', 'truck-tree.png');
 const fileUrl = p => 'file://' + p.split(path.sep).map(encodeURIComponent).join('/').replace(/^%2F/, '/');
 
 const PHONE = '(425) 600-7897';
@@ -65,25 +71,27 @@ html,body{background:#fff}
 .layer{position:absolute;inset:0}
 
 /* front */
-.front .truck{position:relative;width:3.9in;margin-top:1.02in}
+.front .truck{width:3.45in;margin-top:.5in}
 .front .truck img{display:block;width:100%}
-.front .truck svg.tree{position:absolute;left:19%;width:62%;top:-11%}
-.front .merry{font:400 .66in/1 'Racing Sans One';color:${RED};-webkit-text-stroke:.022in #fff;paint-order:stroke fill;letter-spacing:.01em;margin-top:.22in;text-align:center}
+.front .merry{font:400 .62in/1 'Racing Sans One';color:${RED};-webkit-text-stroke:.022in #fff;paint-order:stroke fill;letter-spacing:.01em;margin-top:.12in;text-align:center}
 .front .merry span{display:block}
-.front .from{font:700 .3in/1 'Caveat';color:#f4f1ea;margin-top:.16in}
+.front .from{font:700 .3in/1 'Caveat';color:#f4f1ea;margin-top:.1in}
 .front .rule{display:flex;align-items:center;gap:.1in;margin-top:.14in;font:800 9.5pt/1 'Barlow Condensed';letter-spacing:.24em;color:rgba(255,255,255,.75)}
 .front .rule i{display:block;width:.5in;height:2px;background:${RED}}
 
 /* back */
 .back .border{position:absolute;left:${BLEED + 0.14}in;right:${BLEED + 0.14}in;top:${BLEED + 0.14}in;bottom:${BLEED + 0.14}in;border:1.5px solid ${GREEN};border-radius:.14in}
 .back .border:after{content:"";position:absolute;inset:.06in;border:1px dashed rgba(227,25,36,.4);border-radius:.1in}
-.back .head{font:400 .42in/1 'Racing Sans One';color:${RED};margin-top:.32in;text-align:center}
-.back .sub{font:800 8.5pt/1 'Inter';letter-spacing:.3em;text-transform:uppercase;color:${GREEN};margin-top:.1in;padding-left:.3em}
-.back .msg{margin-top:.3in;padding:0 .16in;font:400 11.6pt/1.6 'Inter';color:#2a2c33;align-self:stretch}
-.back .msg p+p{margin-top:.12in}
-.back .lines{align-self:stretch;margin:.22in .16in 0;display:flex;flex-direction:column;gap:.34in}
+.back .star{font:400 16pt/1 'Inter';color:${GOLD};margin-top:.2in;text-shadow:0 0 1px #b8901f}
+.back .verse{font:700 .25in/1.18 'Caveat';color:${RED};text-align:center;margin-top:.08in}
+.back .ref{font:800 7.5pt/1 'Inter';letter-spacing:.28em;text-transform:uppercase;color:${GREEN};margin-top:.08in;padding-left:.28em}
+.back .msg{margin-top:.22in;padding:0 .16in;font:400 11.3pt/1.52 'Inter';color:#2a2c33;align-self:stretch}
+.back .msg p:first-child{font-weight:600;color:${INK}}
+.back .msg p+p{margin-top:.1in}
+.back .lines{align-self:stretch;margin:.4in .16in 0;display:flex;flex-direction:column;gap:.34in}
 .back .lines i{display:block;border-bottom:1.2px solid #b9b4a8;height:0}
-.back .sig{align-self:flex-end;margin:.26in .2in 0 0;font:700 .44in/1 'Caveat';color:#1b2a6b}
+.back .bless{align-self:flex-start;margin:.3in 0 0 .16in;font:400 11pt/1 'Inter';color:#2a2c33}
+.back .sig{align-self:flex-start;margin:.05in 0 0 .16in;width:2in;height:.42in;border-bottom:1.2px solid #b9b4a8}
 .back .foot{margin-top:auto;align-self:stretch;display:flex;align-items:center;justify-content:space-between;padding:0 .12in;gap:.15in}
 .back .foot img{width:1.9in;display:block}
 .back .foot .c{text-align:right;font:600 9pt/1.4 'Inter';color:#3d3f47}
@@ -93,24 +101,6 @@ html,body{background:#fff}
 .fold .half{position:absolute;overflow:hidden}
 .crop{position:absolute;background:#000}
 `;
-
-// A tree tied to the roof, trunk to the right, the way you bring one home.
-const treeSvg = () => {
-  const g = '#1E6B3F', g2 = '#155230', g3 = '#2E8A52';
-  let boughs = '';
-  // Layered boughs from the tip (left) to the base (right).
-  for (let i = 0; i < 7; i++) {
-    const x = 18 + i * 30, h = 14 + i * 7.5;
-    boughs += `<path d="M${x} 50 L${x + 46} ${50 - h} L${x + 40} 50 L${x + 46} ${50 + h} Z" fill="${i % 2 ? g : g2}"/>`;
-    boughs += `<path d="M${x + 6} 50 L${x + 46} ${50 - h * 0.62} L${x + 38} 50 Z" fill="${g3}" opacity=".7"/>`;
-  }
-  const trunk = `<rect x="246" y="42" width="40" height="16" rx="3" fill="#6B4423"/><ellipse cx="286" cy="50" rx="4" ry="8" fill="#A0703F"/>`;
-  // Snow on the top edge of the boughs.
-  let snow = '';
-  for (let i = 0; i < 7; i++) { const x = 18 + i * 30, h = 14 + i * 7.5; snow += `<path d="M${x + 30} ${50 - h * 0.66} Q${x + 40} ${48 - h} ${x + 47} ${50 - h} L${x + 44} ${53 - h} Q${x + 38} ${52 - h * 0.85} ${x + 32} ${53 - h * 0.62} Z" fill="#fff" opacity=".92"/>`; }
-  const ropes = [90, 175].map((x) => `<rect x="${x}" y="${x < 120 ? 26 : 16}" width="5" height="${x < 120 ? 50 : 68}" fill="${RED}" stroke="#fff" stroke-width="1.2"/>`).join('');
-  return `<svg class="tree" viewBox="0 0 300 100" xmlns="http://www.w3.org/2000/svg">${trunk}${boughs}${snow}${ropes}</svg>`;
-};
 
 // String lights across the top and falling snow, both edge to edge (bleed).
 const decor = () => {
@@ -130,11 +120,12 @@ const decor = () => {
   let flakes = '';
   for (let i = 0; i < 140; i++) {
     const x = rnd() * wpx, y = 70 + rnd() * (hpx - 70), r = 1.2 + rnd() * 3.2;
+    if (y > 455 && y < 690 && x > 70 && x < 460) continue; // keep snow off the words
     flakes += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="#fff" opacity="${(0.25 + rnd() * 0.5).toFixed(2)}"/>`;
   }
   // A drift along the bottom.
-  let drift = `M0 ${hpx} L0 ${hpx - 46}`;
-  for (let x = 0; x <= wpx; x += 10) drift += ` L${x} ${(hpx - 46 - 14 * Math.sin(x / 47) - 8 * Math.sin(x / 19)).toFixed(1)}`;
+  let drift = `M0 ${hpx} L0 ${hpx - 30}`;
+  for (let x = 0; x <= wpx; x += 10) drift += ` L${x} ${(hpx - 30 - 9 * Math.sin(x / 47) - 5 * Math.sin(x / 19)).toFixed(1)}`;
   drift += ` L${wpx} ${hpx} Z`;
   return `<svg class="layer" viewBox="0 0 ${wpx} ${hpx}" preserveAspectRatio="none">${flakes}<path d="${drift}" fill="#F4F6F8"/><path d="${wire}" fill="none" stroke="#2b2d31" stroke-width="2.4"/>${bulbs}</svg>`;
 };
@@ -142,7 +133,7 @@ const decor = () => {
 const front = () => `<div class="page front" id="front">
   ${decor()}
   <div class="safe">
-    <div class="truck"><img src="${fileUrl(path.join(BRAND, 'transparent-png', 'icon.png'))}">${treeSvg()}</div>
+    <div class="truck"><img src="${fileUrl(TRUCK)}"></div>
     <div class="merry"><span>Merry</span><span>Christmas</span></div>
     <div class="from">from Mikey's Mobile Detailing</div>
   </div>
@@ -151,14 +142,17 @@ const front = () => `<div class="page front" id="front">
 const back = (id) => `<div class="page back" id="${id}">
   <div class="border"></div>
   <div class="safe">
-    <div class="head">Thank you!</div>
-    <div class="sub">Merry Christmas · ${YEAR}</div>
+    <div class="star">&#9733;</div>
+    <div class="verse">Glory to God in the highest,<br>and on earth peace to people of good will.</div>
+    <div class="ref">Luke 2:14</div>
     <div class="msg">
-      <p>Thank you for letting me take care of your car this year. It's just me doing this, so every booking, every repeat visit and every time you passed my name along really does keep it going.</p>
-      <p>Merry Christmas to you and your family. I'll see you in the new year.</p>
+      <p>Merry Christmas to you and your family!</p>
+      <p>Thank you for supporting my business this year, whether you booked a detail, came back for another one or passed my name along to someone. It means more than you know.</p>
+      <p>I hope you have a happy and blessed holiday season, and I hope to see you in the new year.</p>
     </div>
-    <div class="lines"><i></i><i></i><i></i><i></i></div>
-    <div class="sig">Mikey</div>
+    <div class="lines"><i></i><i></i><i></i></div>
+    <div class="bless">God bless,</div>
+    <div class="sig"></div>
     <div class="foot">
       <img src="${fileUrl(path.join(BRAND, 'transparent-png', 'horizontal-light.png'))}">
       <div class="c"><b>${PHONE}</b><br>${SITE}</div>
