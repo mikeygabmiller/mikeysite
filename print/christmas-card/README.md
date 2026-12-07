@@ -5,20 +5,18 @@ Not served (`_config.yml` excludes `print/`).
 
 ![front and back](mockup.png)
 
-A flat 5 x 7 in card for an A7 envelope (5.25 x 7.25). Front, three
-versions, picked with `FRONT_STYLE` (`front-choices.png` shows them side by
-side):
+A flat 5 x 7 in card for an A7 envelope (5.25 x 7.25).
 
-- `line` (the default): a simple line drawing of the Nativity (star, stable,
-  Mary, Joseph and the Child in the manger), gold on navy in a thin gold
-  border. Drawn by hand as SVG (`assets/nativity-line.svg`), so it's sharp at
-  any size and owes nobody a license. Mikey's idea, 2026-12-07: "a simple
-  outline type thing".
-- `line-cream`: the same drawing in the logo red on cream.
-- `picture`: the framed painting below.
-
-All three end with MERRY CHRISTMAS (Cormorant Garamond italic) and the logo
-truck and tree beside FROM MIKEY'S MOBILE DETAILING.
+**Front (Mikey's pick, 2026-12-07):** his nativity painting in a gold
+church-window arch on a navy starry night with a thin gold border, then
+MERRY CHRISTMAS (Cormorant Garamond italic, gold), "from" and his normal
+side-by-side logo (`social/brand/logo-final/transparent-png/horizontal-dark.png`).
+That's the default build. Everything he was shown on the way there still
+builds from the same script: `FRONT_STYLE` (picture, bleed, combo, type,
+logo, line, line-cream, silhouette), `ARCH`, `PIC_BG` (stars, blur, navy,
+green, damask), `LOGO_THEME`, `SIG=tree` for the truck-and-tree lockup, and
+`NATIVITY` / `ART_ASPECT` for another picture. The comparison sheets he
+picked from are the `front-*.png` and `*-choices.png` files here.
 
 The `picture` front is a nativity
 scene Mikey supplied and has permission to use (`assets/nativity.jpg`,

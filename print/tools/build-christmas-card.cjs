@@ -46,17 +46,17 @@ const FRONT_ONLY = process.env.FRONT_ONLY || '';
 // FRONT_STYLE: 'line' (gold line drawing on navy, the default since
 // 2026-12-07), 'line-cream' (the same drawing in red on cream) or 'picture'
 // (the framed nativity image).
-const FRONT_STYLE = process.env.FRONT_STYLE || 'line';
+const FRONT_STYLE = process.env.FRONT_STYLE || 'picture';
 // 'silhouette' is the same scene drawn solid, and 'logo' drops the scene for
 // the truck and tree, big.
 // LOGO_THEME colours the logo front: navy, green, cream, red, snow (black
 // with falling snow). LOGO_TOP=1 puts Merry Christmas above the truck.
 const LOGO_THEME = process.env.LOGO_THEME || 'navy';
 // ARCH=1 gives the picture a church-window arch.
-const ARCH = process.env.ARCH === '1';
+const ARCH = (process.env.ARCH || '1') === '1';
 // PIC_BG: what fills the card around the picture. blur (the picture itself,
 // blurred), stars, navy, green, damask (a faint gold pattern on burgundy).
-const PIC_BG = process.env.PIC_BG || 'blur';
+const PIC_BG = process.env.PIC_BG || 'stars';
 const stars = () => '<div class="stars">' + Array.from({ length: 220 }, () => {
   const big = rnd() < 0.06, r = big ? 0.1 : 0.01 + rnd() * 0.025;
   const sx = rnd(), sy = rnd();
@@ -65,6 +65,10 @@ const stars = () => '<div class="stars">' + Array.from({ length: 220 }, () => {
   return big ? `<b style="left:${(sx * 100).toFixed(1)}%;top:${(sy * 100).toFixed(1)}%">&#10022;</b>`
     : `<i style="left:${(sx * 100).toFixed(1)}%;top:${(sy * 100).toFixed(1)}%;width:${r.toFixed(3)}in;height:${r.toFixed(3)}in;opacity:${(0.25 + rnd() * 0.65).toFixed(2)}"></i>`;
 }).join('') + '</div>';
+// SIG: 'logo' (his normal side-by-side logo, the default and Mikey's pick on
+// 2026-12-07) or 'tree' (the truck with the tree beside FROM MIKEY'S...).
+const SIG = process.env.SIG || 'logo';
+const HLOGO = path.join(BRAND, 'transparent-png', 'horizontal-dark.png');
 const LOGO_TOP = process.env.LOGO_TOP === '1';
 let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 // Snow stays off the words, so no flake reads as a dot on a letter.
@@ -192,6 +196,9 @@ html,body{background:#fff}
 .front .stars{position:absolute;inset:0}
 .front .stars i{position:absolute;border-radius:50%;background:#fff}
 .front .stars b{position:absolute;font:400 .13in/1 'Inter';color:#f3dc9a;opacity:.85}
+.front .hsig{display:flex;flex-direction:column;align-items:center;margin-top:.06in}
+.front .hsig img{width:2.4in;display:block;margin-top:.04in}
+.front .hsig .from{font:600 8pt/1 'Inter';letter-spacing:.22em}
 .front.cream{background:${CREAM};color:${INK}}
 .front.cream .rim{border-color:#b8973a}
 .front.cream .rim:after{border-color:rgba(184,151,58,.35)}
@@ -288,10 +295,10 @@ const front = () => extraFronts[FRONT_STYLE] ? extraFronts[FRONT_STYLE]() : FRON
     <div class="art"><div class="win"><img src="${fileUrl(NATIVITY)}"></div></div>
     <div class="merry">Merry Christmas</div>
     <div class="orn"><i></i>&#10022;<i></i></div>
-    <div class="sig">
+    ${SIG === 'logo' ? `<div class="hsig"><div class="from">from</div><img src="${fileUrl(HLOGO)}"></div>` : `<div class="sig">
       <img src="${fileUrl(TRUCK)}">
       <div class="from">from<b>Mikey's Mobile Detailing</b></div>
-    </div>
+    </div>`}
   </div>
 </div>`;
 
