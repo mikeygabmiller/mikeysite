@@ -50,9 +50,8 @@ const FS = path.join(__dirname, 'node_modules', '@fontsource');
 const fontFace = (name, pkg, weight) =>
   `@font-face{font-family:'${name}';src:url(${fileUrl(path.join(FS, pkg, 'files', `${pkg}-latin-${weight}-normal.woff2`))}) format('woff2');font-weight:${weight}}`;
 
-// Seeded so every run draws the same snow.
-let seed = 7;
-const rnd = () => ((seed = (seed * 16807) % 2147483647) / 2147483647);
+const fontFaceI = (name, pkg, weight) =>
+  `@font-face{font-family:'${name}';font-style:italic;src:url(${fileUrl(path.join(FS, pkg, 'files', `${pkg}-latin-${weight}-italic.woff2`))}) format('woff2');font-weight:${weight}}`;
 
 const CSS = `
 ${fontFace('Barlow Condensed', 'barlow-condensed', 600)}
@@ -62,23 +61,27 @@ ${fontFace('Inter', 'inter', 400)}
 ${fontFace('Inter', 'inter', 600)}
 ${fontFace('Inter', 'inter', 800)}
 ${fontFace('Caveat', 'caveat', 700)}
+${fontFace('Cormorant Garamond', 'cormorant-garamond', 600)}
+${fontFaceI('Cormorant Garamond', 'cormorant-garamond', 600)}
 @page{margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:#fff}
 .page{position:relative;width:${PW}in;height:${PH}in;overflow:hidden}
-.front{background:radial-gradient(4in 3.4in at 50% 44%,#1c1416 0%,${BLACK} 70%);color:#fff}
+.front{background:radial-gradient(5in 6in at 50% 40%,#8a1620 0%,#5e0c14 100%);color:#fff}
 .back{background:${CREAM};color:${INK}}
 .safe{position:absolute;left:${BLEED + SAFE}in;right:${BLEED + SAFE}in;top:${BLEED + SAFE}in;bottom:${BLEED + SAFE}in;display:flex;flex-direction:column;align-items:center}
 .layer{position:absolute;inset:0}
 
 /* front */
-.front .truck{width:3.45in;margin-top:.5in}
-.front .truck img{display:block;width:100%}
-.front .merry{font:400 .62in/1 'Racing Sans One';color:${RED};-webkit-text-stroke:.022in #fff;paint-order:stroke fill;letter-spacing:.01em;margin-top:.12in;text-align:center}
-.front .merry span{display:block}
-.front .from{font:700 .3in/1 'Caveat';color:#f4f1ea;margin-top:.1in}
-.front .rule{display:flex;align-items:center;gap:.1in;margin-top:.14in;font:800 9.5pt/1 'Barlow Condensed';letter-spacing:.24em;color:rgba(255,255,255,.75)}
-.front .rule i{display:block;width:.5in;height:2px;background:${RED}}
+.front .art{position:relative;width:3.62in;margin-top:.12in;padding:.07in;background:linear-gradient(135deg,#f3d98a,#b8892e 45%,#f0d27c 70%,#a87a24);box-shadow:0 .03in .12in rgba(0,0,0,.45)}
+.front .art img{display:block;width:100%;outline:1px solid rgba(60,30,0,.5)}
+.front .band{display:flex;align-items:center;gap:.16in;margin-top:.2in}
+.front .band img{height:1.12in;display:block}
+.front .band .t{display:flex;flex-direction:column}
+.front .merry{font:italic 600 .5in/1 'Cormorant Garamond';color:#f7e7b4;letter-spacing:.005em}
+.front .rule{width:100%;height:1px;background:linear-gradient(90deg,#d9b45a,rgba(217,180,90,0));margin:.07in 0 .07in}
+.front .from{font:600 10.5pt/1.2 'Inter';letter-spacing:.14em;text-transform:uppercase;color:#fff}
+.front .from b{color:#ffd9a0;font-weight:800}
 
 /* back */
 .back .border{position:absolute;left:${BLEED + 0.14}in;right:${BLEED + 0.14}in;top:${BLEED + 0.14}in;bottom:${BLEED + 0.14}in;border:1.5px solid ${GREEN};border-radius:.14in}
@@ -95,6 +98,7 @@ html,body{background:#fff}
 .back .foot{margin-top:auto;align-self:stretch;display:flex;align-items:center;justify-content:space-between;padding:0 .12in;gap:.15in}
 .back .foot img{width:1.9in;display:block}
 .back .foot .c{text-align:right;font:600 9pt/1.4 'Inter';color:#3d3f47}
+.back .credit{align-self:stretch;text-align:center;font:400 7pt/1 'Inter';color:#9a9ca3;margin-top:.08in}
 .back .foot .c b{font-weight:800;color:${INK}}
 
 .sheet{position:relative;width:11in;height:8.5in;background:#fff;overflow:hidden}
@@ -102,40 +106,22 @@ html,body{background:#fff}
 .crop{position:absolute;background:#000}
 `;
 
-// String lights across the top and falling snow, both edge to edge (bleed).
-const decor = () => {
-  const wpx = PW * 100, hpx = PH * 100; // 1 unit = 0.01 in
-  const sag = (x) => 18 + 34 * Math.sin(Math.PI * ((x % (wpx / 2)) / (wpx / 2)));
-  let wire = 'M0 18';
-  for (let x = 0; x <= wpx; x += 5) wire += ` L${x} ${sag(x).toFixed(1)}`;
-  const cols = [RED, GOLD, '#3FB36B', '#5AA9E6', '#FFFFFF'];
-  let bulbs = '';
-  let n = 0;
-  for (let x = 22; x < wpx - 10; x += 43) {
-    const y = sag(x), c = cols[n++ % cols.length];
-    bulbs += `<circle cx="${x}" cy="${y + 14}" r="17" fill="${c}" opacity=".18"/>`;
-    bulbs += `<rect x="${x - 4}" y="${y}" width="8" height="7" rx="1.5" fill="#4a4c52"/>`;
-    bulbs += `<ellipse cx="${x}" cy="${y + 15}" rx="6.5" ry="10" fill="${c}"/><ellipse cx="${x - 2}" cy="${y + 11}" rx="2" ry="3.5" fill="#fff" opacity=".55"/>`;
-  }
-  let flakes = '';
-  for (let i = 0; i < 140; i++) {
-    const x = rnd() * wpx, y = 70 + rnd() * (hpx - 70), r = 1.2 + rnd() * 3.2;
-    if (y > 455 && y < 690 && x > 70 && x < 460) continue; // keep snow off the words
-    flakes += `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="#fff" opacity="${(0.25 + rnd() * 0.5).toFixed(2)}"/>`;
-  }
-  // A drift along the bottom.
-  let drift = `M0 ${hpx} L0 ${hpx - 30}`;
-  for (let x = 0; x <= wpx; x += 10) drift += ` L${x} ${(hpx - 30 - 9 * Math.sin(x / 47) - 5 * Math.sin(x / 19)).toFixed(1)}`;
-  drift += ` L${wpx} ${hpx} Z`;
-  return `<svg class="layer" viewBox="0 0 ${wpx} ${hpx}" preserveAspectRatio="none">${flakes}<path d="${drift}" fill="#F4F6F8"/><path d="${wire}" fill="none" stroke="#2b2d31" stroke-width="2.4"/>${bulbs}</svg>`;
-};
-
+// The painting: Fra Bartolommeo, The Nativity (1504-7, oil on panel), Art
+// Institute of Chicago 184371, public domain (CC0 image). Mikey asked for a
+// nativity on the front, 2026-12-07; his truck logo sits under it so it's
+// plainly from him.
+const NATIVITY = path.join(OUT, 'assets', 'nativity-fra-bartolommeo.jpg');
 const front = () => `<div class="page front" id="front">
-  ${decor()}
   <div class="safe">
-    <div class="truck"><img src="${fileUrl(TRUCK)}"></div>
-    <div class="merry"><span>Merry</span><span>Christmas</span></div>
-    <div class="from">from Mikey's Mobile Detailing</div>
+    <div class="art"><img src="${fileUrl(NATIVITY)}"></div>
+    <div class="band">
+      <img src="${fileUrl(TRUCK)}">
+      <div class="t">
+        <div class="merry">Merry Christmas</div>
+        <div class="rule"></div>
+        <div class="from">from <b>Mikey's</b><br>Mobile Detailing</div>
+      </div>
+    </div>
   </div>
 </div>`;
 
@@ -156,6 +142,7 @@ const back = (id) => `<div class="page back" id="${id}">
       <img src="${fileUrl(path.join(BRAND, 'transparent-png', 'horizontal-light.png'))}">
       <div class="c"><b>${PHONE}</b><br>${SITE}</div>
     </div>
+    <div class="credit">Cover: The Nativity, Fra Bartolommeo, 1504 to 1507. Art Institute of Chicago.</div>
   </div>
 </div>`;
 
