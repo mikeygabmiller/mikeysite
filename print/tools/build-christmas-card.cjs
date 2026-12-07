@@ -18,8 +18,8 @@
 //   - no "licensed" or "insured" (he is neither)
 //   - room on the back for a line in his own handwriting and his signature
 //     (Mikey, 2026-12-07: he signs every card himself, so none is printed)
-//   - Luke 2:14 in Latin (the Vulgate, the opening of the Gloria) with the
-//     Douay-Rheims English under it: Mikey asked for traditional Latin Catholic
+//   - Luke 2:14 (Douay-Rheims), small and quiet at the top: Mikey asked for
+//     a traditional Catholic line in English that doesn't stand out
 
 const { chromium } = require('playwright');
 const sharp = require('sharp');
@@ -62,8 +62,6 @@ ${fontFace('Inter', 'inter', 400)}
 ${fontFace('Inter', 'inter', 600)}
 ${fontFace('Inter', 'inter', 800)}
 ${fontFace('Caveat', 'caveat', 700)}
-${fontFace('Cinzel', 'cinzel', 600)}
-${fontFace('Cinzel', 'cinzel', 700)}
 @page{margin:0}
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{background:#fff}
@@ -85,15 +83,12 @@ html,body{background:#fff}
 /* back */
 .back .border{position:absolute;left:${BLEED + 0.14}in;right:${BLEED + 0.14}in;top:${BLEED + 0.14}in;bottom:${BLEED + 0.14}in;border:1.5px solid ${GREEN};border-radius:.14in}
 .back .border:after{content:"";position:absolute;inset:.06in;border:1px dashed rgba(227,25,36,.4);border-radius:.1in}
-.back .cross{font:400 20pt/1 'Inter';color:${GOLD};margin-top:.16in;text-shadow:0 0 1px #9c7a1c}
-.back .latin{font:700 .25in/1.1 'Cinzel';color:${RED};text-align:center;margin-top:.08in;letter-spacing:.02em}
-.back .latin2{font:600 .15in/1.25 'Cinzel';color:${INK};text-align:center;margin-top:.05in;letter-spacing:.02em}
-.back .eng{font:400 8pt/1.4 'Inter';color:#6b6d75;text-align:center;margin-top:.07in;padding:0 .25in}
-.back .eng b{font-weight:800;color:${GREEN};letter-spacing:.06em}
-.back .msg{margin-top:.22in;padding:0 .16in;font:400 11.3pt/1.52 'Inter';color:#2a2c33;align-self:stretch}
+.back .cross{font:400 11pt/1 'Inter';color:#b8973a;margin-top:.18in}
+.back .eng{font:400 9pt/1.45 'Inter';font-style:italic;color:#7a7c84;text-align:center;margin-top:.06in;padding:0 .2in}
+.back .msg{margin-top:.3in;padding:0 .16in;font:400 11.3pt/1.52 'Inter';color:#2a2c33;align-self:stretch}
 .back .msg p:first-child{font-weight:600;color:${INK}}
 .back .msg p+p{margin-top:.1in}
-.back .lines{align-self:stretch;margin:.4in .16in 0;display:flex;flex-direction:column;gap:.34in}
+.back .lines{align-self:stretch;margin:.45in .16in 0;display:flex;flex-direction:column;gap:.34in}
 .back .lines i{display:block;border-bottom:1.2px solid #b9b4a8;height:0}
 .back .bless{align-self:flex-start;margin:.3in 0 0 .16in;font:400 11pt/1 'Inter';color:#2a2c33}
 .back .sig{align-self:flex-start;margin:.05in 0 0 .16in;width:2in;height:.42in;border-bottom:1.2px solid #b9b4a8}
@@ -148,9 +143,7 @@ const back = (id) => `<div class="page back" id="${id}">
   <div class="border"></div>
   <div class="safe">
     <div class="cross">&#10013;</div>
-    <div class="latin">Gloria in excelsis Deo</div>
-    <div class="latin2">et in terra pax hominibus bonae voluntatis</div>
-    <div class="eng">Glory to God in the highest, and on earth peace to men of good will.<br><b>Luke 2:14</b></div>
+    <div class="eng">Glory to God in the highest, and on earth peace to men of good will.<br>Luke 2:14</div>
     <div class="msg">
       <p>Merry Christmas to you and your family!</p>
       <p>Thank you for supporting my business this year, whether you booked a detail, came back for another one or passed my name along to someone. It means more than you know.</p>

@@ -7,10 +7,10 @@ Not served (`_config.yml` excludes `print/`).
 
 A flat 5 x 7 in card for an A7 envelope (5.25 x 7.25). Front: the logo truck
 with a Christmas tree on the roof, string lights, snow, MERRY CHRISTMAS.
-Back: Luke 2:14 in Latin, the opening of the Gloria ("Gloria in excelsis
-Deo, et in terra pax hominibus bonae voluntatis", in Cinzel), with the
-Douay-Rheims English under it (Mikey asked for traditional Latin Catholic,
-2026-12-07), Merry Christmas, a thank-you
+Back: a small cross and Luke 2:14 (Douay-Rheims: "Glory to God in the
+highest, and on earth peace to men of good will"), set small and grey so it
+doesn't stand out (Mikey, 2026-12-07: traditional Catholic, in English),
+then Merry Christmas, a thank-you
 for supporting the business, blank lines for a note, "God bless," and a line
 where Mikey signs each card himself (his call, 2026-12-07: nothing printed
 there), then the horizontal logo, phone and site.
