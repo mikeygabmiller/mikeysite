@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+<g fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round">
+  <!-- star of Bethlehem and its light falling on the stable -->
+  <path d="M150 20 L154.5 39.5 L174 44 L154.5 48.5 L150 68 L145.5 48.5 L126 44 L145.5 39.5 Z" fill="currentColor"/>
+  <path d="M150 76 L150 92 M140 72 L128 86 M160 72 L172 86" stroke-width="1.3" opacity=".55"/>
+  <!-- stable -->
+  <path d="M16 165 L150 100 L284 165"/>
+  <path d="M36 155 L36 254 M264 155 L264 254"/>
+  <path d="M10 254 L290 254"/>
+  <g transform="translate(-14 0)"><!-- Mary, kneeling, hands together -->
+  <circle cx="100" cy="172" r="16" stroke-width="1.3" opacity=".75"/>
+  <path d="M88 178 C86 160 112 156 112 172 C112 178 110 182 106 186
+           C114 192 118 200 120 210
+           C130 214 136 228 138 254 L82 254
+           C86 222 88 198 88 178 Z"/>
+  <path d="M117 198 C121 199 125 200 129 199" stroke-width="2.2"/></g>
+  <g transform="translate(10 0)"><!-- Joseph, standing with his staff -->
+  <circle cx="202" cy="150" r="16" stroke-width="1.3" opacity=".75"/>
+  <path d="M190 156 C190 140 214 140 214 156 C214 164 210 168 210 168
+           C218 182 222 214 224 254 L178 254
+           C180 214 184 182 194 168 C194 168 190 164 190 156 Z"/>
+  <path d="M217 190 L237 186" stroke-width="2.2"/>
+  <path d="M226 124 C226 112 240 112 240 124 L236 254" stroke-width="2.2"/></g>
+  <!-- manger, the Child swaddled, a little hay -->
+  <circle cx="152" cy="212" r="12" stroke-width="1.3" opacity=".8"/>
+  <path d="M142 222 C142 214 162 214 166 220 C170 226 146 228 142 222 Z" fill="currentColor" fill-opacity=".25"/>
+  <circle cx="148" cy="214" r="4" fill="currentColor" stroke="none"/>
+  <path d="M138 226 L174 226 M134 226 L140 236 L172 236 L178 226"/>
+  <path d="M142 236 L136 254 M170 236 L176 254" />
+  <path d="M136 226 L132 221 M146 226 L144 220 M168 226 L171 220 M176 226 L180 221" stroke-width="1.3" opacity=".7"/>
+</g>
+</svg>

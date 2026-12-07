@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300">
+<g fill="currentColor" stroke="none">
+  <path d="M150 6 L156 38 L188 44 L156 50 L150 82 L144 50 L112 44 L144 38 Z"/>
+  <path d="M150 0 L151 44 L149 44 Z M150 88 L151 44 L149 44 Z" opacity=".6"/>
+  <!-- stable roof and posts as solid beams -->
+  <path d="M16 168 L150 104 L284 168 L284 174 L150 110 L16 174 Z"/>
+  <rect x="34" y="166" width="5" height="88"/><rect x="261" y="166" width="5" height="88"/>
+  <rect x="8" y="252" width="284" height="6" rx="3"/>
+  <!-- Mary kneeling -->
+  <g transform="translate(-14 0)">
+  <path d="M88 178 C86 160 112 156 112 172 C112 178 110 182 106 186 C114 192 118 200 120 210 C130 214 136 228 138 254 L82 254 C86 222 88 198 88 178 Z"/>
+  <path d="M112 194 C120 196 126 198 130 199 C126 203 118 203 112 202 Z"/>
+  </g>
+  <!-- Joseph with staff -->
+  <g transform="translate(10 0)">
+  <path d="M190 156 C190 140 214 140 214 156 C214 164 210 168 210 168 C218 182 222 214 224 254 L178 254 C180 214 184 182 194 168 C194 168 190 164 190 156 Z"/>
+  <path d="M215 186 L238 182 L238 188 L216 193 Z"/>
+  <path d="M224 124 C224 108 242 108 242 124 L238 254 L234 254 L237 124 C237 116 229 116 229 124 Z"/>
+  </g>
+  <!-- manger and Child -->
+  <path d="M132 224 L180 224 L172 238 L140 238 Z"/>
+  <path d="M141 238 L135 254 L140 254 L145 238 Z M171 238 L177 254 L172 254 L167 238 Z"/>
+  <ellipse cx="156" cy="219" rx="14" ry="6"/>
+  <circle cx="143" cy="215" r="5.5"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.4" opacity=".8">
+  <circle cx="86" cy="170" r="17"/><circle cx="212" cy="148" r="17"/><circle cx="143" cy="215" r="11"/>
+</g>
+</svg>
