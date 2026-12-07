@@ -1,7 +1,7 @@
 {
   "name": "mikeys-print-tools",
   "private": true,
-  "description": "Renders print pieces (door hangers, EDDM postcard, yard sign, business card, gift card, car window decal, air freshener, Hometown Values magazine ad, Treat Street booth signs). Not part of the website build.",
+  "description": "Renders print pieces (door hangers, EDDM postcard, yard sign, business card, gift card, Christmas card, car window decal, air freshener, Hometown Values magazine ad, Treat Street booth signs). Not part of the website build.",
   "scripts": {
     "hanger": "node build-door-hanger.cjs",
     "postcard": "node build-postcard.cjs",
@@ -22,7 +22,8 @@
     "treat-trifold": "node build-treat-street-trifold.cjs",
     "treat-stageit": "node build-treat-street-stageit.cjs",
     "treat-lego": "node build-treat-street-lego.cjs",
-    "packet": "node build-thank-you-packet.cjs"
+    "packet": "node build-thank-you-packet.cjs",
+    "xmas": "node build-christmas-card.cjs"
   },
   "dependencies": {
     "@fontsource/anton": "^5.3.0",
