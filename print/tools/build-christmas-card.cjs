@@ -34,7 +34,20 @@ const BRAND = path.join(ROOT, 'social', 'brand', 'logo-final');
 // 2026-12-07 and placed behind social/brand/logo-final/transparent-png/icon.png,
 // so the truck, grille and foam are the real logo pixel for pixel.
 const TRUCK = path.join(OUT, 'assets', 'truck-tree.png');
-const NATIVITY = path.join(OUT, 'assets', 'nativity.jpg');
+const NATIVITY = process.env.NATIVITY || path.join(OUT, 'assets', 'nativity.jpg');
+// The scene's frame takes the picture's own shape (ART_ASPECT, width/height),
+// sized so it stays about 4.6 in tall. The default trims the supplied image's
+// dark rafters and straw a little.
+const ART_ASPECT = process.env.ART_ASPECT || '456/688';
+const ART_W = Math.min(3.3, 4.6 * eval(ART_ASPECT)).toFixed(3);
+// FRONT_ONLY=/some/file.png renders just the front preview there (for
+// comparing pictures) and writes nothing else.
+const FRONT_ONLY = process.env.FRONT_ONLY || '';
+// FRONT_STYLE: 'line' (gold line drawing on navy, the default since
+// 2026-12-07), 'line-cream' (the same drawing in red on cream) or 'picture'
+// (the framed nativity image).
+const FRONT_STYLE = process.env.FRONT_STYLE || 'line';
+const LINE_ART = fs.readFileSync(path.join(OUT, 'assets', 'nativity-line.svg'), 'utf8');
 const fileUrl = p => 'file://' + p.split(path.sep).map(encodeURIComponent).join('/').replace(/^%2F/, '/');
 
 const PHONE = '(425) 600-7897';
@@ -76,8 +89,8 @@ html,body{background:#fff}
 /* front */
 .front .bg{position:absolute;inset:-.4in;background:url('${fileUrl(NATIVITY)}') center/cover;filter:blur(.16in) brightness(.42) saturate(1.15)}
 .front .shade{position:absolute;inset:0;background:radial-gradient(4.2in 5.2in at 50% 38%,rgba(0,0,0,0) 0%,rgba(0,0,0,.55) 100%),linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(10,5,2,.75) 100%)}
-.front .art{position:relative;width:3.08in;margin-top:.02in;padding:.045in;background:linear-gradient(135deg,#f6e3a1,#b8892e 40%,#f3d98a 65%,#9c7020);box-shadow:0 0 .22in rgba(255,200,110,.28),0 .05in .18in rgba(0,0,0,.6)}
-.front .art .win{aspect-ratio:456/688;overflow:hidden;outline:.025in solid #1a0f08}
+.front .art{position:relative;width:${ART_W}in;margin-top:.02in;padding:.045in;background:linear-gradient(135deg,#f6e3a1,#b8892e 40%,#f3d98a 65%,#9c7020);box-shadow:0 0 .22in rgba(255,200,110,.28),0 .05in .18in rgba(0,0,0,.6)}
+.front .art .win{aspect-ratio:${ART_ASPECT};overflow:hidden;outline:.025in solid #1a0f08}
 .front .art img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 56%}
 .front .merry{font:italic 600 .56in/1 'Cormorant Garamond';color:#f7e3a6;margin-top:.14in;text-align:center;text-shadow:0 .02in .08in rgba(0,0,0,.6)}
 .front .orn{display:flex;align-items:center;gap:.09in;margin-top:.06in;color:#e2c071;font:400 9pt/1 'Inter'}
@@ -88,6 +101,26 @@ html,body{background:#fff}
 .front .sig img{height:.8in;display:block;filter:drop-shadow(0 .02in .04in rgba(0,0,0,.6))}
 .front .from{font:600 9pt/1.3 'Inter';letter-spacing:.16em;text-transform:uppercase;color:#f4ede0}
 .front .from b{display:block;font:800 11.5pt/1.1 'Inter';letter-spacing:.12em;color:#fff}
+
+/* front, line drawing */
+.front.line{background:radial-gradient(4.4in 4.4in at 50% 36%,#1a2740 0%,#0e1626 60%,#0a101c 100%)}
+.front.line .rim{position:absolute;left:${BLEED + 0.14}in;right:${BLEED + 0.14}in;top:${BLEED + 0.14}in;bottom:${BLEED + 0.14}in;border:1.5px solid rgba(232,198,106,.7);border-radius:.14in}
+.front.line .rim:after{content:"";position:absolute;inset:.06in;border:1px solid rgba(232,198,106,.25);border-radius:.1in}
+.front.line .safe{justify-content:center}
+.front.line .draw{width:4.4in;height:4.4in;margin-top:-.1in;color:#e8c66a}
+.front.line .draw svg{width:100%;height:100%;display:block}
+.front.line .merry{margin-top:.02in;text-shadow:none}
+.front.line .sig img{filter:none}
+.front.cream{background:${CREAM};color:${INK}}
+.front.cream .rim{border-color:#b8973a}
+.front.cream .rim:after{border-color:rgba(184,151,58,.35)}
+.front.cream .draw{color:${RED}}
+.front.cream .merry{color:${INK}}
+.front.cream .orn{color:#b8973a}
+.front.cream .orn i:first-child{background:linear-gradient(90deg,rgba(184,151,58,0),#b8973a)}
+.front.cream .orn i:last-child{background:linear-gradient(90deg,#b8973a,rgba(184,151,58,0))}
+.front.cream .from{color:#3d3f47}
+.front.cream .from b{color:${INK}}
 
 /* back */
 .back .border{position:absolute;left:${BLEED + 0.14}in;right:${BLEED + 0.14}in;top:${BLEED + 0.14}in;bottom:${BLEED + 0.14}in;border:1.5px solid #b8973a;border-radius:.14in}
@@ -116,7 +149,19 @@ html,body{background:#fff}
 // it). It arrived at 456 x 800 px, so it's upscaled 3x here and prints at
 // about 160 dpi in its frame: swap in the original full-size file if he
 // finds it.
-const front = () => `<div class="page front" id="front">
+const sig = () => `<div class="sig">
+      <img src="${fileUrl(TRUCK)}">
+      <div class="from">from<b>Mikey's Mobile Detailing</b></div>
+    </div>`;
+const front = () => FRONT_STYLE.startsWith('line') ? `<div class="page front line${FRONT_STYLE === 'line-cream' ? ' cream' : ''}" id="front">
+  <div class="rim"></div>
+  <div class="safe">
+    <div class="draw">${LINE_ART}</div>
+    <div class="merry">Merry Christmas</div>
+    <div class="orn"><i></i>&#10022;<i></i></div>
+    ${sig()}
+  </div>
+</div>` : `<div class="page front" id="front">
   <div class="bg"></div><div class="shade"></div>
   <div class="safe">
     <div class="art"><div class="win"><img src="${fileUrl(NATIVITY)}"></div></div>
@@ -212,6 +257,14 @@ const foldSheet = () => {
     if (spill > 1) problems.push(`${label}: copy spills ${spill}px past the safe area`);
   };
 
+  if (FRONT_ONLY) {
+    await render(front(), 'front');
+    const b0 = Math.round(BLEED * DPI);
+    await sharp(await (await page.$('#front')).screenshot({ type: 'png' })).extract({ left: b0, top: b0, width: W * DPI, height: H * DPI }).resize({ width: 900 }).toFile(FRONT_ONLY);
+    await browser.close();
+    console.log('wrote ' + FRONT_ONLY);
+    return;
+  }
   await render(front(), 'front');
   await checkCopy('front'); await checkSafe('front', 'front');
   const frontPng = await (await page.$('#front')).screenshot({ type: 'png' });
