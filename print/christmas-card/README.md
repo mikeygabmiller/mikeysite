@@ -7,9 +7,9 @@ Not served (`_config.yml` excludes `print/`).
 
 A flat 5 x 7 in card for an A7 envelope (5.25 x 7.25). Front: a nativity
 scene Mikey supplied and has permission to use (`assets/nativity.jpg`,
-2026-12-07) in a gold frame on deep red, with the logo truck and tree under
-it beside MERRY CHRISTMAS / FROM MIKEY'S MOBILE DETAILING, so it's plainly
-from him. The file he sent was only 456 x 800 px, so it's upscaled and
+2026-12-07) in a thin gold frame over a blurred, darkened copy of the same scene,
+then MERRY CHRISTMAS (Cormorant Garamond italic, gold) and the logo truck
+and tree beside FROM MIKEY'S MOBILE DETAILING, so it's plainly from him. The file he sent was only 456 x 800 px, so it's upscaled and
 prints around 160 dpi: soft up close. Swap in the original full-size file
 (same name) and rerun if he finds it.
 Back: a small cross and Luke 2:14 (Douay-Rheims: "Glory to God in the
