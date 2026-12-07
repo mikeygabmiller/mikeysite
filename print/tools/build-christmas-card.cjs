@@ -54,6 +54,17 @@ const FRONT_STYLE = process.env.FRONT_STYLE || 'line';
 const LOGO_THEME = process.env.LOGO_THEME || 'navy';
 // ARCH=1 gives the picture a church-window arch.
 const ARCH = process.env.ARCH === '1';
+// PIC_BG: what fills the card around the picture. blur (the picture itself,
+// blurred), stars, navy, green, damask (a faint gold pattern on burgundy).
+const PIC_BG = process.env.PIC_BG || 'blur';
+const stars = () => '<div class="stars">' + Array.from({ length: 220 }, () => {
+  const big = rnd() < 0.06, r = big ? 0.1 : 0.01 + rnd() * 0.025;
+  const sx = rnd(), sy = rnd();
+  // stars stay off the words
+  if (sx > 0.1 && sx < 0.9 && sy > 0.68 && sy < 0.92) return '';
+  return big ? `<b style="left:${(sx * 100).toFixed(1)}%;top:${(sy * 100).toFixed(1)}%">&#10022;</b>`
+    : `<i style="left:${(sx * 100).toFixed(1)}%;top:${(sy * 100).toFixed(1)}%;width:${r.toFixed(3)}in;height:${r.toFixed(3)}in;opacity:${(0.25 + rnd() * 0.65).toFixed(2)}"></i>`;
+}).join('') + '</div>';
 const LOGO_TOP = process.env.LOGO_TOP === '1';
 let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
 // Snow stays off the words, so no flake reads as a dot on a letter.
@@ -173,6 +184,14 @@ html,body{background:#fff}
 .front.pcream .from{color:#3d3f47}
 .front.pcream .from b{color:${INK}}
 .front.pcream .sig img{filter:none}
+.front .prim{position:absolute;left:${BLEED + 0.14}in;right:${BLEED + 0.14}in;top:${BLEED + 0.14}in;bottom:${BLEED + 0.14}in;border:1.5px solid rgba(232,198,106,.7);border-radius:.14in}
+.front .prim:after{content:"";position:absolute;inset:.06in;border:1px solid rgba(232,198,106,.25);border-radius:.1in}
+.front.pb-stars,.front.pb-navy{background:radial-gradient(4.6in 5in at 50% 38%,#1c2a46 0%,#0e1626 60%,#080d18 100%)}
+.front.pb-green{background:radial-gradient(4.6in 5in at 50% 38%,#1d5a3e 0%,#123d2a 60%,#0b2a1c 100%)}
+.front.pb-damask{background-color:#4a0c12;background-image:radial-gradient(4.6in 5in at 50% 38%,rgba(120,20,30,.6),rgba(0,0,0,.35)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='60'%3E%3Cg fill='none' stroke='%23e8c66a' stroke-opacity='.22' stroke-width='1.2'%3E%3Cpath d='M30 8 C36 18 36 24 30 30 C24 24 24 18 30 8Z M30 52 C24 42 24 36 30 30 C36 36 36 42 30 52Z M8 30 C18 24 24 24 30 30 C24 36 18 36 8 30Z M52 30 C42 36 36 36 30 30 C36 24 42 24 52 30Z'/%3E%3Ccircle cx='0' cy='0' r='4'/%3E%3Ccircle cx='60' cy='0' r='4'/%3E%3Ccircle cx='0' cy='60' r='4'/%3E%3Ccircle cx='60' cy='60' r='4'/%3E%3C/g%3E%3C/svg%3E");background-size:100% 100%,.42in .42in}
+.front .stars{position:absolute;inset:0}
+.front .stars i{position:absolute;border-radius:50%;background:#fff}
+.front .stars b{position:absolute;font:400 .13in/1 'Inter';color:#f3dc9a;opacity:.85}
 .front.cream{background:${CREAM};color:${INK}}
 .front.cream .rim{border-color:#b8973a}
 .front.cream .rim:after{border-color:rgba(184,151,58,.35)}
@@ -263,8 +282,8 @@ const front = () => extraFronts[FRONT_STYLE] ? extraFronts[FRONT_STYLE]() : FRON
     <div class="orn"><i></i>&#10022;<i></i></div>
     ${sig()}
   </div>
-</div>` : `<div class="page front${ARCH ? ' arch' : ''}${LOGO_THEME === 'cream' ? ' pcream' : ''}" id="front">
-  <div class="bg"></div><div class="shade"></div>
+</div>` : `<div class="page front${ARCH ? ' arch' : ''}${LOGO_THEME === 'cream' ? ' pcream' : ''} pb-${PIC_BG}" id="front">
+  ${PIC_BG === 'blur' ? '<div class="bg"></div><div class="shade"></div>' : ''}${PIC_BG === 'stars' ? stars() : ''}${PIC_BG !== 'blur' ? '<div class="prim"></div>' : ''}
   <div class="safe">
     <div class="art"><div class="win"><img src="${fileUrl(NATIVITY)}"></div></div>
     <div class="merry">Merry Christmas</div>
