@@ -57,11 +57,11 @@ const ARCH = (process.env.ARCH || '1') === '1';
 // PIC_BG: what fills the card around the picture. blur (the picture itself,
 // blurred), stars, navy, green, damask (a faint gold pattern on burgundy).
 const PIC_BG = process.env.PIC_BG || 'stars';
-const stars = () => '<div class="stars">' + Array.from({ length: 220 }, () => {
+const stars = (y0 = 0.68, y1 = 0.92) => '<div class="stars">' + Array.from({ length: 220 }, () => {
   const big = rnd() < 0.06, r = big ? 0.1 : 0.01 + rnd() * 0.025;
   const sx = rnd(), sy = rnd();
   // stars stay off the words
-  if (sx > 0.1 && sx < 0.9 && sy > 0.68 && sy < 0.92) return '';
+  if (sx > 0.08 && sx < 0.92 && sy > y0 && sy < y1) return '';
   return big ? `<b style="left:${(sx * 100).toFixed(1)}%;top:${(sy * 100).toFixed(1)}%">&#10022;</b>`
     : `<i style="left:${(sx * 100).toFixed(1)}%;top:${(sy * 100).toFixed(1)}%;width:${r.toFixed(3)}in;height:${r.toFixed(3)}in;opacity:${(0.25 + rnd() * 0.65).toFixed(2)}"></i>`;
 }).join('') + '</div>';
@@ -199,6 +199,16 @@ html,body{background:#fff}
 .front .hsig{display:flex;flex-direction:column;align-items:center;margin-top:.06in}
 .front .hsig img{width:2.4in;display:block;margin-top:.04in}
 .front .hsig .from{font:600 8pt/1 'Inter';letter-spacing:.22em}
+.front.solo .safe{justify-content:center}
+.front.solo .art{width:2.05in}
+.front.solo .merry{font-size:.46in;margin-top:.12in}
+.front.solo .smsg{font:400 9.6pt/1.5 'Inter';color:#e9e4d8;text-align:center;margin-top:.12in;padding:0 .12in;text-wrap:pretty}
+.front.solo .sbless{font:italic 600 13pt/1 'Cormorant Garamond';color:#f7e3a6;margin-top:.12in}
+.front.solo .slogo{width:2.1in;display:block;margin-top:.16in}
+.front.solo.pcream .smsg{color:#2a2c33}
+.front.solo.pcream .sbless{color:#8a7440}
+.front.solo.pcream .prim{border-color:#b8973a}
+.front.solo.pcream .prim:after{border-color:rgba(184,151,58,.35)}
 .front.cream{background:${CREAM};color:${INK}}
 .front.cream .rim{border-color:#b8973a}
 .front.cream .rim:after{border-color:rgba(184,151,58,.35)}
@@ -241,7 +251,22 @@ const sig = () => `<div class="sig">
       <img src="${fileUrl(TRUCK)}">
       <div class="from">from<b>Mikey's Mobile Detailing</b></div>
     </div>`;
+// One side only (Mikey, 2026-12-07: in case he can only print one side): the
+// picture, the greeting and the message on the front, the back left blank
+// for his handwritten note.
+const SOLO_MSG = `Thank you for supporting my business this year in any way you did, big or small. I'm wishing you and your family a blessed Christmas and a happy new year, and I hope to see you soon.`;
 const extraFronts = {
+  solo: () => `<div class="page front arch solo${LOGO_THEME === 'cream' ? ' pcream' : ' pb-stars'}" id="front">
+  ${LOGO_THEME === 'cream' ? '' : stars(0.54, 0.93)}<div class="prim"></div>
+  <div class="safe">
+    <div class="art"><div class="win"><img src="${fileUrl(NATIVITY)}"></div></div>
+    <div class="merry">Merry Christmas</div>
+    <div class="orn"><i></i>&#10022;<i></i></div>
+    <div class="smsg">${SOLO_MSG}</div>
+    <div class="sbless">God bless,</div>
+    <img class="slogo" src="${fileUrl(LOGO_THEME === 'cream' ? path.join(BRAND, 'transparent-png', 'horizontal-light.png') : HLOGO)}">
+  </div>
+</div>`,
   // the picture edge to edge, words over a dark fade at the bottom
   bleed: () => `<div class="page front xb" id="front">
   <img class="full" src="${fileUrl(NATIVITY)}"><div class="fade"></div>
