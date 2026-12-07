@@ -252,7 +252,7 @@ driveway with fall leaves, house number blurred)
 ```
 Here's what the Exterior Detail is, start to finish, in your driveway.
 
-A hand wash with two buckets, so the grit off the bottom of the car doesn't go back on the hood. Decontamination for the road film and iron that a wash leaves behind. Wheels and tires cleaned down into the barrels, where the brake dust lives. Glass cleaned on every side, mirrors too. Protection on the paint so the rain beads off. And the door jambs, the dirty edge you see every time you get in.
+A hand wash with a fresh microfiber towel for each panel, so the grit off the bottom of the car doesn't go back on the hood. Decontamination for the road film and iron that a wash leaves behind. Wheels and tires cleaned down into the barrels, where the brake dust lives. Glass cleaned on every side, mirrors too. Protection on the paint so the rain beads off. And the door jambs, the dirty edge you see every time you get in.
 
 $199 for a sedan, $239 for an SUV or pickup, $279 for a van or 3-row. That's the price before I start, not a range I settle on after.
 
@@ -263,7 +263,7 @@ I use your outdoor spigot and an outlet, and you don't have to be home while I w
 Tap Book and the quote shows your exact price in 60 seconds.
 ```
 
-*955 characters, 185 words.*
+*983 characters, 190 words.*
 
 ---
 
