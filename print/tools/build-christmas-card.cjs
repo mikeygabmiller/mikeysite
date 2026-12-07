@@ -145,6 +145,20 @@ html,body{background:#fff}
 .front.t-cream .orn i:last-child{background:linear-gradient(90deg,#b8973a,rgba(184,151,58,0))}
 .front.t-cream .from{color:#3d3f47}
 .front.t-cream .from b{color:${INK}}
+.front.xb .full{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.front.xb .fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 50%,rgba(8,5,3,.85) 78%,rgba(8,5,3,.95) 100%)}
+.front.xb .spacer{flex:1}
+.front.xc .art{width:2.75in;padding:.035in}
+.front.xc .art .win{aspect-ratio:3/3.1}
+.front.xc .merry{font-size:.5in;margin-top:.14in}
+.front.xc .big{width:1.75in;margin:.1in 0 0}
+.front.xc .from.solo{margin-top:.08in}
+.front.xt .safe{justify-content:center}
+.front.xt .star{font:400 1.5in/1 'Inter';color:#e8c66a;text-shadow:0 0 .35in rgba(232,198,106,.55)}
+.front.xt .merry{font-size:.95in;line-height:.95;margin-top:.15in}
+.front.xt .orn{margin-top:.18in}
+.front.xt .glory{font:italic 600 13pt/1 'Cormorant Garamond';color:#d9c58e;letter-spacing:.04em;margin-top:.14in}
+.front.xt .sig{margin-top:.5in}
 .front.cream{background:${CREAM};color:${INK}}
 .front.cream .rim{border-color:#b8973a}
 .front.cream .rim:after{border-color:rgba(184,151,58,.35)}
@@ -187,7 +201,39 @@ const sig = () => `<div class="sig">
       <img src="${fileUrl(TRUCK)}">
       <div class="from">from<b>Mikey's Mobile Detailing</b></div>
     </div>`;
-const front = () => FRONT_STYLE === 'logo' ? `<div class="page front line logo t-${LOGO_THEME}${LOGO_TOP ? ' top' : ''}" id="front">
+const extraFronts = {
+  // the picture edge to edge, words over a dark fade at the bottom
+  bleed: () => `<div class="page front xb" id="front">
+  <img class="full" src="${fileUrl(NATIVITY)}"><div class="fade"></div>
+  <div class="safe"><div class="spacer"></div>
+    <div class="merry">Merry Christmas</div>
+    <div class="orn"><i></i>&#10022;<i></i></div>
+    ${sig()}
+  </div>
+</div>`,
+  // the picture on top, the truck big underneath
+  combo: () => `<div class="page front line xc t-snow" id="front">
+  <div class="rim"></div>
+  <div class="safe">
+    <div class="art"><div class="win"><img src="${fileUrl(NATIVITY)}"></div></div>
+    <div class="merry">Merry Christmas</div>
+    <img class="big" src="${fileUrl(TRUCK)}">
+    <div class="from solo">from<b>Mikey's Mobile Detailing</b></div>
+  </div>
+</div>`,
+  // no picture: the star and the words
+  type: () => `<div class="page front line xt" id="front">
+  <div class="rim"></div>
+  <div class="safe">
+    <div class="star">&#10022;</div>
+    <div class="merry">Merry<br>Christmas</div>
+    <div class="orn"><i></i>&#10022;<i></i></div>
+    <div class="glory">Glory to God in the highest</div>
+    ${sig()}
+  </div>
+</div>`,
+};
+const front = () => extraFronts[FRONT_STYLE] ? extraFronts[FRONT_STYLE]() : FRONT_STYLE === 'logo' ? `<div class="page front line logo t-${LOGO_THEME}${LOGO_TOP ? ' top' : ''}" id="front">
   ${LOGO_THEME === 'snow' ? snow() : ''}<div class="rim"></div>
   <div class="safe">
     ${LOGO_TOP ? `<div class="merry">Merry Christmas</div><div class="orn"><i></i>&#10022;<i></i></div>` : ''}
