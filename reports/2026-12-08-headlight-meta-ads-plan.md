@@ -2,10 +2,11 @@
 
 2026-12-08. Mikey asked for a price, a landing page and a Meta ads plan for a
 headlight restoration test. The page is `/headlights/` (noindex, not in the
-sitemap or `llms.txt`, nothing links to it). **Nothing here is live until
-Mikey says yes to the price and has read the page.**
+sitemap or `llms.txt`, nothing links to it). **Live since 2026-12-08:** Mikey
+said "make live", which set the price below (now in `PRICING.md`). The page
+still shows an illustration: swap in his photo before the ads run.
 
-## 1. The price (proposed, not set)
+## 1. The price (set 2026-12-08)
 
 | | Price | Why |
 |---|---|---|
