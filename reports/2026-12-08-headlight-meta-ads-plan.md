@@ -3,8 +3,11 @@
 2026-12-08. Mikey asked for a price, a landing page and a Meta ads plan for a
 headlight restoration test. The page is `/headlights/` (noindex, not in the
 sitemap or `llms.txt`, nothing links to it). **Live since 2026-12-08:** Mikey
-said "make live", which set the price below (now in `PRICING.md`). The page
-still shows an illustration: swap in his photo before the ads run.
+said "make live", which set the price below (now in `PRICING.md`). Rebuilt the
+same day as a standalone brand, **Mikey's Headlight Restoration** (night navy,
+ice-blue button, no site menu; `reports/2026-12-08-headlight-landing-research.md`).
+Its hero is an AI before and after, labelled "AI illustration" on the image
+and in the footer. The ads must not use it: they use his real photos.
 
 ## 1. The price (set 2026-12-08)
 
@@ -27,8 +30,8 @@ still shows an illustration: swap in his photo before the ads run.
 ## 2. Before a dollar is spent
 
 1. **Mikey's yes on $129 / $89**, and he reads `/headlights/`.
-2. **A real before and after.** The page shows a drawing labelled
-   "Illustration" because there's no headlight photo in `social/photos/`. Do
+2. **A real before and after.** The page shows an AI image labelled
+   "AI illustration" because there's no headlight photo in `social/photos/`. Do
    one or two pairs first (a friend, family, a cheap first customer) and
    shoot them: same angle, same light, straight on, plate and house out of
    frame. That photo goes on the page and is the main ad. **No stock or
@@ -55,6 +58,11 @@ still shows an illustration: swap in his photo before the ads run.
 | Special ad category | None | It isn't housing, credit or jobs. |
 
 ### The ads (three, same ad set, let Meta pick)
+
+**Message match:** the page's headline is "Yellow, Foggy Headlights? I'll Make
+Them Clear Again." and its button "Check My Headlights". Ad headlines and the
+first line of each ad should echo those words, so the click lands on what the
+ad promised. An AI image never goes in an ad.
 
 No em dashes, first person, no price he hasn't set. CTA button: **Learn More**.
 

@@ -604,6 +604,21 @@ paint correction are next, the same way (`reports/2026-11-16-money-pages-handoff
 What a basic interior includes is the list the old page already promised;
 ask Mikey before adding to it.
 
+## The headlight page (`/headlights/`)
+
+Built 2026-12-08 for a $300 Meta ads test (`reports/2026-12-08-headlight-meta-ads-plan.md`),
+then rebuilt the same day as a **standalone brand** at Mikey's ask ("just focus
+on what's high converting"): Mikey's Headlight Restoration, night navy and
+beam blue, no site menu or "Find me on" row (skipped in `site-header.py` and
+`check-site.py`). Everything else in this file still applies to it: real
+reviews word for word, prices from `PRICING.md` ($129 a pair, $89 with a
+detail), no unbacked claim, no em dashes. noindex, not in the sitemap or
+`llms.txt`. Its hero is an **AI illustration**, labelled as one; replace it
+with his own before and after as soon as he has one, and never put the AI
+image in an ad. The form posts to `/submit` with no total and
+`smsConsent:false`. Why each piece is there:
+`reports/2026-12-08-headlight-landing-research.md`.
+
 ## The ceramic coating page
 
 Rebuilt 2026-11-07 to the homepage's standard (Mikey: "as well built as my home

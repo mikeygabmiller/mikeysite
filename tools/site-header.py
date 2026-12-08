@@ -27,9 +27,12 @@ TEMPLATE = ROOT / "tools" / "site-header" / "header.html"
 START = "<!-- site-header: written by tools/site-header.py from tools/site-header/header.html. Edit that file and rerun; don't edit here. -->"
 END = "<!-- /site-header -->"
 # Not served (see _config.yml), or kept out on purpose: the call page is white
-# with its own light logo and no way off it, by design.
+# with its own light logo and no way off it, by design. The headlight page
+# (/headlights/) is a standalone ad landing page with its own brand and no
+# menu, so ad visitors have one thing to do (Mikey, 2026-12-08: "completely
+# standalone page ... just focus on what's high converting").
 SKIP_DIRS = {"mockups", "systems", "_disabled", "social", "print", "tools", "drafts",
-             "outreach", "reports", "node_modules", "onbored", "onboard"}
+             "outreach", "reports", "node_modules", "onbored", "onboard", "headlights"}
 # The old headers this replaces: the text logo, and the two-row status-pill one.
 OLD = re.compile(r'<header\b[^>]*>(?:(?!</header>).)*?(?:class="logo">Mikey|class="status-pill")(?:(?!</header>).)*</header>', re.S)
 BLOCK = re.compile(re.escape(START) + r".*?" + re.escape(END), re.S)
