@@ -43,28 +43,13 @@ a{color:inherit}
 .hl-wrap{max-width:980px;margin:0 auto;padding:0 20px}
 .hl-sec{padding:56px 0}
 .hl-sec.alt{background:#141414;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.hl-eyebrow{display:inline-block;padding:6px 14px;border-radius:999px;border:1px solid rgba(200,16,46,.4);background:rgba(200,16,46,.1);color:#ff5a6e;font-size:.72rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase}
-h1{font-size:clamp(2rem,7vw,3.3rem);line-height:1.08;font-weight:900;letter-spacing:-1px;margin:16px 0 14px}
-h1 em{font-style:normal;color:var(--red)}
 h2{font-size:clamp(1.5rem,4.6vw,2.1rem);line-height:1.15;font-weight:900;letter-spacing:-.5px;margin-bottom:14px}
 .hl-lead{font-size:1.1rem;color:#ddd;max-width:620px}
-.hl-hero{padding:34px 0 46px;background:radial-gradient(ellipse at 70% 0%,rgba(200,16,46,.16),transparent 60%)}
-.hl-hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:34px;align-items:center}
-.hl-price{display:flex;align-items:baseline;gap:10px;margin:20px 0 6px}
-.hl-price b{font-size:3rem;font-weight:900;line-height:1}
-.hl-price span{color:var(--muted);font-size:1rem}
 .hl-small{color:var(--muted);font-size:.93rem}
-.hl-btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .hl-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 24px;border-radius:12px;font-weight:800;font-size:1.02rem;text-decoration:none;border:0;cursor:pointer;font-family:inherit}
 .hl-btn.red{background:var(--red);color:#fff;box-shadow:0 10px 30px rgba(200,16,46,.35)}
 .hl-btn.red:hover{background:var(--red2)}
 .hl-btn.ghost{border:1px solid rgba(255,255,255,.25);color:#fff;background:transparent}
-.hl-ba{background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:18px}
-.hl-ba svg{width:100%;height:auto;display:block}
-.hl-ba figcaption{font-size:.78rem;color:#8d8d8d;text-align:center;margin-top:8px}
-.hl-checks{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px;margin-top:22px;font-size:.95rem;color:#ddd}
-.hl-checks li{display:flex;gap:8px;align-items:flex-start}
-.hl-checks li::before{content:"";flex:0 0 18px;height:18px;margin-top:3px;border-radius:50%;background:var(--red) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='3.5' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/11px no-repeat}
 .hl-steps{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;counter-reset:s;margin-top:22px}
 .hl-step{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:18px}
 .hl-step::before{counter-increment:s;content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--red);font-weight:900;margin-bottom:10px}
@@ -119,15 +104,238 @@ footer.hl-foot .ft-name{color:#fff;font-weight:800}
 .hl-sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;display:none;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(17,17,17,.96);border-top:1px solid var(--line)}
 .hl-sticky a{flex:1}
 @media (max-width:760px){
-  .hl-hero-grid,.hl-two,.hl-pricecard{grid-template-columns:1fr}
+  .hl-two,.hl-pricecard{grid-template-columns:1fr}
   .hl-steps{grid-template-columns:1fr 1fr}
   .hl-sticky.on{display:flex}
 }
 @media (max-width:420px){
-  .hl-steps,.hl-row,.hl-checks{grid-template-columns:1fr}
-  .hl-btns .hl-btn{width:100%}
+  .hl-steps,.hl-row{grid-template-columns:1fr}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* Below the hero, the homepage's section look: big uppercase headings,
+   centered, more room, near-black like the hero. */
+body{background:#0d0d0d}
+.hl-sec{padding:84px 0}
+.hl-sec.alt{background:#141414}
+.hl-sec h2{font-weight:900;text-transform:uppercase;font-size:clamp(2rem,5.4vw,3.4rem);line-height:1.05;letter-spacing:-.02em;text-align:center;margin-bottom:16px}
+.hl-sec .hl-lead{text-align:center;margin:0 auto;color:#d4d4d4;font-size:clamp(1rem,1.6vw,1.2rem)}
+.hl-sec>.hl-wrap>.hl-small{text-align:center;max-width:680px;margin-left:auto;margin-right:auto}
+.hl-steps{margin-top:34px}
+.hl-step{padding:22px;border-radius:16px;border-color:#262626;background:#171717}
+.hl-step h3{font-size:1.15rem;text-transform:uppercase;letter-spacing:.02em}
+.hl-two,.hl-pricecard{margin-top:34px}
+.hl-card,.hl-pc{border-color:#262626;border-radius:16px}
+.hl-pc b{font-size:3.2rem}
+.hl-pc.main{box-shadow:0 18px 50px rgba(200,16,46,.18)}
+.hl-stats{justify-content:center;gap:44px;margin:30px 0}
+.hl-stats div{text-align:center}
+.hl-stats div b{font-size:2.6rem}
+.testimonial{max-width:720px;margin:10px auto 0;background:#1a1a1a;border:1px solid #2a2a2a;border-left:4px solid var(--red);border-radius:14px;padding:22px 26px}
+.t-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
+.t-stars{color:#C9A24B;letter-spacing:2px}
+.t-chip{font-size:.68rem;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:#a3a3a3;border:1px solid #333;border-radius:999px;padding:4px 10px}
+.testimonial p{color:#e5e5e5}
+.testimonial .t-by{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;margin-top:16px;padding-top:14px;border-top:1px solid #2a2a2a}
+.t-av{display:inline-grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--red);font-size:.85rem}
+.hl-faq{max-width:780px}
+.hl-faq details{border-color:#262626}
+/* The hero is the homepage's, rule for rule (copied 2026-12-08, Mikey: the
+   first version looked low quality next to it). */
+.mh-hero{
+  /* One screen below the fixed header (body's padding-top), not one screen
+     plus the header: centred in a box 90px taller than the window, the quote
+     button sat under the fold on an 800px laptop. */
+  min-height:calc(100vh - 90px);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  padding:32px 20px 70px;
+  position:relative;
+  background:
+    linear-gradient(180deg, rgba(10,10,10,.82) 0%, rgba(10,10,10,.58) 42%, rgba(10,10,10,.88) 100%),
+    radial-gradient(1100px 520px at 50% -8%, rgba(200,16,46,.16), transparent 60%),
+    radial-gradient(900px 480px at 50% 118%, rgba(201,162,75,.07), transparent 55%),
+    #0d0d0d;
+  overflow:hidden;
+}
+/* HERO is pure CSS now, no photo, so it costs zero network requests and paints
+   with the document. The headline is the LCP element.
+
+   The three layers, top to bottom: a vertical vignette that darkens the top and
+   bottom edges, a red glow bleeding down from above, a faint gold glow rising from
+   below, over near-black. The vignette started life as a scrim over the photo, so
+   its alphas are still what decide how much of the red glow reads, lower the
+   .82/.58/.88 values to let more brand colour through. */
+.mh{
+  font-family:'Outfit','Outfit Fallback',sans-serif;
+  text-align:center;
+  max-width:1100px;
+  margin:0 auto;
+  color:#fff;
+}
+.mh-container,.mh-content{ width:100%; }
+
+/* Social proof */
+.mh-proof{
+  display:flex; justify-content:center; align-items:center;
+  gap:16px; margin-bottom:28px; flex-wrap:wrap;
+  opacity:0; animation:mhFadeUp .6s ease-out 0s forwards;
+}
+.mh-proof-item{ display:flex; align-items:center; gap:6px; font-size:14px; font-weight:600; color:#a3a3a3; }
+.mh-proof-val{ color:#fff; font-weight:800; }
+.mh-stars{ color:#C9A24B; font-size:14px; letter-spacing:1px; }
+.mh-dot{ width:4px; height:4px; background:#525252; border-radius:50%; }
+
+/* SEO H1 (small, keyword-focused) */
+.mh-seo-h1{
+  font-family:'Outfit','Outfit Fallback',sans-serif; font-weight:700;
+  font-size:.8rem; letter-spacing:.12em; text-transform:uppercase;
+  color:#C8102E; margin:0 0 14px; line-height:1.3;
+}
+
+/* Headline */
+.mh .mh-headline{
+  font-family:'Outfit','Outfit Fallback',sans-serif; font-weight:900;
+  font-size:clamp(2.2rem,6vw,4.8rem);
+  line-height:1.05; letter-spacing:-0.02em;
+  text-transform:uppercase; margin:0 0 28px; color:#fff;
+  /* No fade on the headline itself: it's the LCP element, and starting it at
+     opacity 0 held LCP back 2.4s behind the first paint (Lighthouse mobile,
+     2026-10-14, score 67). The red word still pops and the underline sweeps. */
+}
+.mh .mh-headline .accent{
+  display:inline-block; color:#C8102E; position:relative;
+  opacity:0; transform:translateY(20px) scale(.98);
+  animation:mhPopIn .7s cubic-bezier(.34,1.4,.64,1) .45s forwards;
+}
+.mh .mh-headline .accent::after{
+  content:""; position:absolute; left:0; bottom:-4px;
+  height:3px; width:0; background:#C8102E;
+  animation:mhSweep .6s ease-out 1.1s forwards;
+}
+
+/* Subhead */
+.mh .subhead{
+  font-family:'Outfit','Outfit Fallback',sans-serif; font-weight:500;
+  font-size:clamp(1.05rem,1.8vw,1.35rem); line-height:1.5;
+  color:#d4d4d4; max-width:780px; margin:0 auto 36px;
+  opacity:0; transform:translateY(15px);
+  animation:mhFadeUp .8s ease-out .7s forwards;
+}
+
+/* CTAs */
+.mh-ctas{
+  display:flex; justify-content:center; gap:14px;
+  flex-wrap:wrap; margin-bottom:36px;
+  opacity:0; animation:mhFadeUp .8s ease-out .9s forwards;
+}
+.mh-cta-primary,.mh-cta-secondary{
+  font-family:'Outfit','Outfit Fallback',sans-serif; font-weight:800;
+  font-size:1rem; text-transform:uppercase; letter-spacing:.5px;
+  padding:16px 28px; border-radius:8px; text-decoration:none;
+  border:2px solid transparent;
+  transition:transform .15s ease,background .15s ease,border-color .15s ease;
+}
+.mh-cta-primary{ background:#C8102E; color:#fff; border-color:#C8102E; }
+.mh-cta-primary:hover{ background:#A00C24; border-color:#A00C24; transform:translateY(-2px); }
+.mh-cta-secondary{ background:transparent; color:#fff; border-color:#fff; }
+.mh-cta-secondary:hover{ background:#fff; color:#141414; transform:translateY(-2px); }
+
+/* Straight to the service-area check. Some people land here for one reason only:
+   to find out whether I cover them. This saves them the whole scroll. */
+.mh-arearow{ width:100%; text-align:center; margin:0 0 20px; }
+.mh-area{
+  display:inline-flex; align-items:center; gap:7px;
+  color:#d7d7d7; font-size:.9rem; font-weight:600; text-decoration:none;
+  border-bottom:1px solid rgba(201,162,75,.45); padding-bottom:2px;
+  transition:color .18s ease, border-color .18s ease;
+  opacity:0; animation:mhFadeUp .8s ease-out .55s forwards;
+}
+.mh-area:hover{ color:#fff; border-color:#C9A24B; }
+.mh-area svg{ color:#C9A24B; flex:none; }
+
+/* Pricing pills */
+.mh-prices{
+  display:flex; justify-content:center; gap:12px; flex-wrap:wrap;
+  opacity:0; animation:mhFadeUp .8s ease-out 1.1s forwards;
+}
+.mh-pill{
+  display:flex; align-items:center; gap:8px;
+  padding:10px 18px; border:2px solid #262626;
+  border-radius:999px; background:rgba(20,20,20,.6); font-size:.9rem;
+}
+.mh-pill-label{ color:#a3a3a3; font-weight:600; }
+.mh-pill-price{ color:#fff; font-weight:800; }
+
+/* Google attribution chip */
+.mh-google{ display:inline-flex; align-items:center; gap:5px; font-size:14px; font-weight:700; color:#e8e8e8; }
+.mh-google svg{ display:block; }
+
+/* Guarantee badge (brand gold = the documented "value highlight" accent) */
+.mh-guarantee{
+  display:inline-flex; align-items:center; gap:8px;
+  margin:0 auto 30px; padding:9px 18px;
+  font-family:'Outfit','Outfit Fallback',sans-serif; font-weight:700; font-size:.92rem;
+  color:#f5ecd6; background:rgba(201,162,75,.10);
+  border:1.5px solid rgba(201,162,75,.45); border-radius:999px;
+  opacity:0; animation:mhFadeUp .8s ease-out .8s forwards;
+}
+.mh-guarantee svg{ color:#C9A24B; flex-shrink:0; }
+
+/* Secondary CTA inline phone icon */
+.mh-cta-secondary svg{ vertical-align:-3px; margin-right:7px; }
+
+/* Animations */
+@keyframes mhFadeUp{ to{ opacity:1; transform:translateY(0); } }
+@keyframes mhPopIn{
+  0%{ opacity:0; transform:translateY(20px) scale(.98); }
+  60%{ opacity:1; transform:translateY(-2px) scale(1.02); }
+  100%{ opacity:1; transform:translateY(0) scale(1); }
+}
+@keyframes mhSweep{ to{ width:100%; } }
+
+/* Reduced motion */
+@media (prefers-reduced-motion:reduce){
+  .mh-proof,.mh .mh-headline,.mh .mh-headline .accent,.mh .subhead,.mh-guarantee,.mh-ctas,.mh-prices,.mh .mh-headline .accent::after{
+    animation:none; opacity:1; transform:none; width:100%;
+  }
+}
+
+/* Mobile */
+/* Mobile */
+@media (max-width:640px){
+  .mh-hero{
+    min-height:auto;
+    padding:24px 16px 5px;
+  }
+  .mh-proof{ gap:10px; margin-bottom:18px; }
+  .mh-proof-item{ font-size:12px; }
+  .mh .mh-headline{
+  font-size:clamp(2.2rem, 8vw, 3rem);
+  line-height:1.1;
+  margin-bottom:16px;
+  letter-spacing:-0.01em;
+  }
+  .mh-seo-h1{ font-size:.7rem; margin-bottom:10px; }
+  .mh .subhead{
+    font-size:.9rem;
+    line-height:1.45;
+    margin-bottom:22px;
+  }
+  .mh-ctas{ flex-direction:column; gap:10px; margin-bottom:22px; }
+  .mh-cta-primary,.mh-cta-secondary{ width:100%; padding:14px 20px; font-size:.95rem; }
+  .mh-pill{ font-size:.85rem; padding:8px 14px; }
+  .mh-google{ font-size:12px; }
+  .mh-guarantee{ font-size:.82rem; padding:8px 14px; margin-bottom:20px; }
+  /* Short phones (640 to 700 tall): the quote button was landing under the
+     fold. The town link is also in the menu, so it gives up its row here. */
+  @media (max-height:700px){
+    .mh-arearow{ display:none; }
+    .mh .subhead{ margin-bottom:12px; }
+    .mh-guarantee{ margin-bottom:14px; }
+  }
+}
 </style>
 <script src="/site-stats.js" defer></script>
 <!-- Google Analytics (GA4) -->
@@ -245,54 +453,69 @@ footer.hl-foot .ft-name{color:#fff;font-weight:800}
 <!-- /site-header -->
 
 <main>
-<section class="hl-hero">
-  <div class="hl-wrap hl-hero-grid">
-    <div>
-      <span class="hl-eyebrow">Headlight restoration</span>
-      <h1>Foggy, Yellow Headlights? <em>I Restore Them in Your Driveway.</em></h1>
-      <p class="hl-lead">I wet-sand the yellow layer off, polish the plastic back to clear and seal it with a UV coat so it stays that way. You don't drive anywhere.</p>
-      <div class="hl-price"><b>$129</b><span>both headlights, any car</span></div>
-      <p class="hl-small">You pay after, once you've seen them. Cash, check, Venmo or Zelle.</p>
-      <div class="hl-btns">
-        <a class="hl-btn red" href="#quote">Check My Headlights &rarr;</a>
-        <a class="hl-btn ghost" href="tel:+14256007897">Call (425) 600-7897</a>
+<section class="mh-hero" aria-labelledby="hero-h1">
+  <div class="mh">
+    <div class="mh-container">
+      <div class="mh-content">
+
+        <h1 class="mh-seo-h1" id="hero-h1">Headlight Restoration in Snohomish, WA</h1>
+
+        <div class="mh-proof" role="list" aria-label="Customer rating">
+          <div class="mh-proof-item" role="listitem">
+            <span class="mh-stars" aria-label="Rated 5.0 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+            <span class="mh-proof-val">5.0</span>
+          </div>
+          <span class="mh-google">
+            <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.18a11 11 0 0 0 0 9.88l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.46 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84C6.71 7.31 9.14 5.38 12 5.38z"/></svg>Google
+          </span>
+          <span class="mh-dot" aria-hidden="true"></span>
+          <div class="mh-proof-item" role="listitem">
+            <span class="mh-proof-val" data-md-reviews="{n}">44</span>&nbsp;reviews
+          </div>
+          <span class="mh-dot" aria-hidden="true"></span>
+          <div class="mh-proof-item" role="listitem">
+            <span class="mh-proof-val">300+</span>&nbsp;cars detailed
+          </div>
+        </div>
+
+        <div class="mh-headline">
+          Yellow Headlights,<br>Clear Again.<br><span class="accent">I Come To You.</span>
+        </div>
+
+        <p class="subhead">
+          Wet-sanded, polished and sealed with a UV coat at your home or office, in twelve towns from Arlington down to Bothell. Text me a photo first and I&rsquo;ll tell you if yours are worth doing.
+        </p>
+
+        <div class="mh-arearow">
+          <a class="mh-area" href="#towns">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+            See if I come to your town
+          </a>
+        </div>
+
+        <div class="mh-guarantee">
+          <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M9 16.17 4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+          You pay after you&rsquo;ve seen them
+        </div>
+
+        <div class="mh-ctas">
+          <a class="mh-cta-primary" href="#quote">Check My Headlights →</a>
+          <a class="mh-cta-secondary" href="tel:+14256007897"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="currentColor" d="M6.62 10.79a15.05 15.05 0 0 0 6.59 6.59l2.2-2.2a1 1 0 0 1 1.02-.24 11.36 11.36 0 0 0 3.57.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.24 1.02l-2.21 2.21z"/></svg>(425) 600-7897</a>
+        </div>
+
+        <div class="mh-prices" aria-label="Headlight restoration pricing">
+          <div class="mh-pill">
+            <span class="mh-pill-label">Both headlights</span>
+            <span class="mh-pill-price">$129</span>
+          </div>
+          <div class="mh-pill">
+            <span class="mh-pill-label">With a detail</span>
+            <span class="mh-pill-price">$89</span>
+          </div>
+        </div>
+
       </div>
     </div>
-    <!-- An illustration, labelled as one, until Mikey has his own before and
-         after: swap it for his photo before the ads run (see the plan). -->
-    <figure class="hl-ba">
-      <svg viewBox="0 0 400 210" role="img" aria-label="Drawing of a cloudy yellow headlight next to the same headlight clear">
-        <defs>
-          <radialGradient id="fog" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#e9d9a6"/><stop offset=".7" stop-color="#c9b06a"/><stop offset="1" stop-color="#9c8547"/></radialGradient>
-          <radialGradient id="clr" cx="50%" cy="45%" r="60%"><stop offset="0" stop-color="#ffffff"/><stop offset=".55" stop-color="#dfe9f3"/><stop offset="1" stop-color="#9fb2c6"/></radialGradient>
-          <filter id="blur"><feGaussianBlur stdDeviation="2.4"/></filter>
-        </defs>
-        <g>
-          <path d="M18 70 Q40 30 150 34 Q186 38 188 78 Q186 150 120 156 Q40 160 22 120 Z" fill="#222" stroke="#444" stroke-width="3"/>
-          <path d="M28 74 Q46 42 148 45 Q176 49 177 80 Q175 142 118 146 Q46 149 31 116 Z" fill="url(#fog)"/>
-          <g filter="url(#blur)" opacity=".75"><circle cx="78" cy="96" r="22" fill="#a68c49"/><circle cx="134" cy="96" r="16" fill="#a68c49"/></g>
-          <path d="M28 74 Q46 42 148 45 Q176 49 177 80 Q175 142 118 146 Q46 149 31 116 Z" fill="#d8c48a" opacity=".45"/>
-          <text x="103" y="190" text-anchor="middle" fill="#bbb" font-family="Outfit,Arial" font-size="17" font-weight="700">BEFORE</text>
-        </g>
-        <g transform="translate(200 0)">
-          <path d="M18 70 Q40 30 150 34 Q186 38 188 78 Q186 150 120 156 Q40 160 22 120 Z" fill="#222" stroke="#444" stroke-width="3"/>
-          <path d="M28 74 Q46 42 148 45 Q176 49 177 80 Q175 142 118 146 Q46 149 31 116 Z" fill="url(#clr)"/>
-          <circle cx="78" cy="96" r="22" fill="#fff" stroke="#b8c6d4" stroke-width="3"/><circle cx="78" cy="96" r="9" fill="#e7eef6"/>
-          <circle cx="134" cy="96" r="16" fill="#fff" stroke="#b8c6d4" stroke-width="3"/><circle cx="134" cy="96" r="6" fill="#e7eef6"/>
-          <path d="M44 66 Q70 52 120 54" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".85"/>
-          <text x="103" y="190" text-anchor="middle" fill="#fff" font-family="Outfit,Arial" font-size="17" font-weight="700">AFTER</text>
-        </g>
-      </svg>
-      <figcaption>Illustration</figcaption>
-    </figure>
-  </div>
-  <div class="hl-wrap">
-    <ul class="hl-checks">
-      <li>Done at your house or work</li>
-      <li>No travel fee in my twelve towns</li>
-      <li>Sealed with a UV coat, not a spray</li>
-      <li>Same guy every time: me</li>
-    </ul>
   </div>
 </section>
 
@@ -357,15 +580,16 @@ footer.hl-foot .ft-name{color:#fff;font-weight:800}
       <div><b>300+</b><span>cars detailed</span></div>
     </div>
     <div class="testimonial">
+      <div class="t-top"><span class="t-stars" role="img" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span class="t-chip">Google review</span></div>
       <p>Highly recommend Mikey’s Mobile Detailing! Mikey did a great job and paid attention to the little details. My car looks fresh and clean, and having him come to me made everything so convenient. Definitely calling him again!</p>
-      <p class="t-by">Bryan, Google review, November 2026</p>
+      <p class="t-by"><span class="t-av" aria-hidden="true">B</span>Bryan, November 2026</p>
     </div>
   </div>
 </section>
 
 <section class="hl-sec alt" id="quote">
   <div class="hl-wrap">
-    <h2 style="text-align:center">Check My Headlights</h2>
+    <h2>Check My Headlights</h2>
     <p class="hl-lead" style="text-align:center;margin:0 auto">Fill this in and I'll text you. Reply with a photo of your headlights and I'll tell you if they're worth doing and when I can come.</p>
     <div class="hl-form" id="hlBox">
       <form id="hlForm" novalidate>
@@ -417,7 +641,7 @@ footer.hl-foot .ft-name{color:#fff;font-weight:800}
     <details><summary>Will it hurt my paint?</summary><p>I tape off the paint around each headlight before any sanding, so only the lens gets touched.</p></details>
     <details><summary>How long will they stay clear?</summary><p>With the UV coat, usually one to three years. Parking in a garage and out of the sun helps.</p></details>
     <details><summary>Can you do it in the winter?</summary><p>Yes, in a garage or carport, or on a dry day. The UV coat needs to cure dry, so I won't put it on in the rain.</p></details>
-    <details><summary>Where do you go?</summary><p>Snohomish, Lake Stevens, Everett, Monroe, Mill Creek, Marysville, Bothell, Duvall, Mukilteo, Woodinville, Granite Falls and Arlington. Same price in every one, no travel fee.</p></details>
+    <details id="towns"><summary>Where do you go?</summary><p>Snohomish, Lake Stevens, Everett, Monroe, Mill Creek, Marysville, Bothell, Duvall, Mukilteo, Woodinville, Granite Falls and Arlington. Same price in every one, no travel fee.</p></details>
   </div>
 </section>
 </main>
@@ -444,7 +668,7 @@ footer.hl-foot .ft-name{color:#fff;font-weight:800}
 
 <script>
 (function(){
-  var bar=document.getElementById('hlSticky'), hero=document.querySelector('.hl-hero'), q=document.getElementById('quote');
+  var bar=document.getElementById('hlSticky'), hero=document.querySelector('.mh-hero'), q=document.getElementById('quote');
   if(!bar||!hero||!('IntersectionObserver' in window)) return;
   var heroIn=true, qIn=false;
   function set(){ bar.classList.toggle('on', !heroIn && !qIn); }
