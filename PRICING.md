@@ -139,6 +139,21 @@ that printed it: door hangers, postcards (his and the shared one), Treat Street
 cards, and the GBP offer posts 2 and 8. The calculator still applies it on its
 own for visits from those QR codes (`RR_PRINT`); anyone else who mentions it gets it too.
 
+## Headlight restoration (Mikey, 2026-12-08)
+
+**$129 for both headlights**, any car, on its own trip, and **$89 added to
+an Exterior, Interior or Full Detail** on the same visit. Wet-sand, polish,
+UV seal. Mikey said "make live" to `/headlights/` with these prices on it on
+2026-12-08. Proposed from a guessed 1 to 1.5 hours a pair and about $15 of
+product, not from a local price check: retime after his first few pairs.
+
+- So far it's only on `/headlights/`, the noindex page for the Meta ads test
+  (`reports/2026-12-08-headlight-meta-ads-plan.md`). The blog post still says
+  "text me a photo", and it isn't in the quote calculator, `llms.txt`, GBP or
+  the directories. Those wait for the test's result.
+- Fog inside the lens, cracks or chips: replace, not restore. He sees a photo
+  before he quotes, so the page price is for lenses that are worth doing.
+
 ## The other price lists
 
 Decided by Mikey on 2026-09-27 unless marked open:
