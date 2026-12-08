@@ -6,8 +6,8 @@ sitemap or `llms.txt`, nothing links to it). **Live since 2026-12-08:** Mikey
 said "make live", which set the price below (now in `PRICING.md`). Rebuilt the
 same day as a standalone brand, **Mikey's Headlight Restoration** (night navy,
 ice-blue button, no site menu; `reports/2026-12-08-headlight-landing-research.md`).
-Its hero is an AI before and after, labelled "AI illustration" on the image
-and in the footer. The ads must not use it: they use his real photos.
+Its hero is an AI before and after (unlabelled, Mikey's call; the page never
+says it's his work). The ads must not use it: they use his real photos.
 
 ## 1. The price (set 2026-12-08)
 
@@ -60,7 +60,7 @@ and in the footer. The ads must not use it: they use his real photos.
 ### The ads (three, same ad set, let Meta pick)
 
 **Message match:** the page's headline is "Yellow, Foggy Headlights? I'll Make
-Them Clear Again." and its button "Check My Headlights". Ad headlines and the
+Them Clear Again." and its button "Restore My Headlights". Ad headlines and the
 first line of each ad should echo those words, so the click lands on what the
 ad promised. An AI image never goes in an ad.
 
