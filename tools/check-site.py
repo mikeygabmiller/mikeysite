@@ -640,7 +640,13 @@ SOCIAL = ["https://g.page/r/CRCuKQ982VIZEBE",
           "https://www.instagram.com/mikeysdetailing_sno/",
           "https://www.youtube.com/@MikeysDetailing",
           "https://nextdoor.com/pages/mikeys-mobile-detailing-snohomish-snohomish-wa/"]
+# Standalone ad landing pages carry their own brand and no exit links, so they
+# skip the "Find me on" row (Mikey, 2026-12-08, the headlight page). The truth
+# checks (reviews word for word, prices, claims, em dashes) still read them.
+STANDALONE = {"headlights"}
 for p in pages:
+    if p.relative_to(ROOT).parts[0] in STANDALONE:
+        continue
     src = p.read_text(encoding="utf-8")
     foot = re.search(r"<footer\b.*?</footer>", src, re.S)
     if not foot:
