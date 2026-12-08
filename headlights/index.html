@@ -14,8 +14,8 @@
 <title>Headlight Restoration at Your House, $129 | Mikey's Headlight Restoration</title>
 <!-- Mikey's Headlight Restoration (rebuilt 2026-12-08). A standalone landing
      page for the Meta ads test (reports/2026-12-08-headlight-meta-ads-plan.md)
-     with its own brand: night navy, headlight white, beam blue, Barlow (a type
-     family drawn from highway signs). Mikey's call: "completely standalone ...
+     with its own brand: white and sky blue (light, at Mikey's ask), Barlow (a
+     type family drawn from highway signs). Mikey's call: "completely standalone ...
      just focus on what's high converting". So no site menu, no shared footer,
      one goal (the form or a text). What still holds here: real reviews word for
      word, prices from PRICING.md, no claim he can't back, no em dashes.
@@ -29,7 +29,7 @@
 <meta property="og:url" content="https://mikeysdetailing.com/headlights/">
 <meta property="og:image" content="https://mikeysdetailing.com/images/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#060A12">
+<meta name="theme-color" content="#FFFFFF">
 <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32.png">
 <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,226 +39,216 @@
 <style>
 @font-face{font-family:'Barlow Fallback';src:local('Arial'),local('ArialMT'),local('Liberation Sans');size-adjust:93%}
 @font-face{font-family:'Barlow Condensed Fallback';src:local('Arial Narrow'),local('ArialNarrow'),local('Roboto Condensed'),local('Liberation Sans Narrow');size-adjust:100%}
+/* Light on purpose (Mikey, 2026-12-08: "I don't like the base black
+   background"). Clear white and sky blue, the look of a clean lens; one
+   strong blue for everything you tap. */
 :root{
-  --night:#060A12; --ink:#0A1120; --panel:#0F1829; --panel2:#132038;
-  --line:rgba(150,185,240,.14); --line2:rgba(150,185,240,.24);
-  --text:#EAF1FF; --muted:#9FB1CE; --dim:#7487A6;
-  --beam:#7FD6FF; --beam2:#BDEBFF; --cta1:#A6E6FF; --cta2:#5CC8FF; --ctaInk:#031322;
-  --amber:#E7A43A; --no:#FF8A7A;
+  --bg:#F4F8FD; --card:#FFFFFF; --sky:#E8F2FF; --sky2:#D6E8FF;
+  --line:#DDE6F2; --line2:#C6D5E8;
+  --text:#0C1B33; --body2:#33445E; --muted:#56677F; --dim:#7A8AA0;
+  --blue:#0A66E0; --blue2:#0752B8; --blueInk:#FFFFFF; --beam:#0A66E0;
+  --amber:#B76A00; --no:#C2410C; --deep:#0B3D91;
   --disp:'Barlow Condensed','Barlow Condensed Fallback','Arial Narrow',sans-serif;
   --body:'Barlow','Barlow Fallback',Arial,sans-serif;
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
-body{font-family:var(--body);background:var(--night);color:var(--text);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{font-family:var(--body);background:var(--bg);color:var(--text);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 a{color:inherit}
 img{max-width:100%;display:block}
 .wrap{max-width:1140px;margin:0 auto;padding:0 20px}
-.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 /* top bar */
-.bar{position:relative;z-index:5;border-bottom:1px solid var(--line)}
+.bar{position:relative;z-index:5;background:#fff;border-bottom:1px solid var(--line)}
 .bar .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
 .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
 .brand svg{flex:none}
 .wm{display:flex;flex-direction:column;line-height:1}
-.wm b{font-family:var(--disp);font-weight:800;font-size:1.35rem;letter-spacing:.04em}
-.wm small{font-weight:600;font-size:.6rem;letter-spacing:.24em;color:var(--beam);margin-top:3px}
-.bar-act{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line2);font-weight:700;font-size:.9rem;text-decoration:none;color:var(--text)}
-.bar-act svg{color:var(--beam)}
+.wm b{font-family:var(--disp);font-weight:800;font-size:1.35rem;letter-spacing:.04em;color:var(--text)}
+.wm small{font-weight:700;font-size:.6rem;letter-spacing:.24em;color:var(--blue);margin-top:3px}
+.bar-act{white-space:nowrap;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px;border-radius:999px;border:1.5px solid var(--line2);font-weight:700;font-size:.9rem;text-decoration:none;color:var(--text);background:#fff}
+.bar-act svg{color:var(--blue)}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 28px;border-radius:14px;font-family:var(--disp);font-weight:800;font-size:1.25rem;letter-spacing:.04em;text-transform:uppercase;text-decoration:none;border:0;cursor:pointer;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
-.btn-main{background:linear-gradient(180deg,var(--cta1),var(--cta2));color:var(--ctaInk);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 10px 28px rgba(92,200,255,.32),0 0 70px rgba(92,200,255,.22)}
-.btn-main:hover{transform:translateY(-2px);box-shadow:inset 0 1px 0 rgba(255,255,255,.6),0 14px 34px rgba(92,200,255,.42),0 0 90px rgba(92,200,255,.3)}
-.btn-ghost{background:rgba(255,255,255,.04);color:var(--text);border:1.5px solid var(--line2)}
-.btn-ghost:hover{border-color:var(--beam);background:rgba(127,214,255,.08)}
+.btn-main{background:linear-gradient(180deg,#1A7BFF,var(--blue));color:var(--blueInk);box-shadow:0 10px 24px rgba(10,102,224,.28)}
+.btn-main:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(10,102,224,.36)}
+.btn-ghost{background:#fff;color:var(--text);border:1.5px solid var(--line2)}
+.btn-ghost:hover{border-color:var(--blue);color:var(--blue)}
 .btn svg{flex:none}
 .on-desk{display:none!important}
 @media (hover:hover) and (pointer:fine){.on-touch{display:none!important}.on-desk{display:inline-flex!important}}
 
 /* hero */
 .hero{position:relative;padding:34px 0 56px;overflow:hidden;
-  background:radial-gradient(900px 500px at 85% 10%,rgba(92,200,255,.16),transparent 60%),
-             radial-gradient(700px 420px at 0% 100%,rgba(40,80,160,.18),transparent 60%),var(--night)}
+  background:radial-gradient(900px 500px at 85% 0%,rgba(26,123,255,.14),transparent 60%),
+             radial-gradient(700px 420px at 0% 100%,rgba(120,190,255,.16),transparent 60%),linear-gradient(180deg,#FFFFFF,#EEF5FF)}
 .hero-grid{display:grid;grid-template-columns:1.02fr .98fr;gap:44px;align-items:center}
-.kicker{display:inline-flex;align-items:center;gap:9px;font-size:.82rem;font-weight:600;color:var(--beam2);letter-spacing:.02em;margin-bottom:16px}
-.pulse{width:8px;height:8px;border-radius:50%;background:var(--beam);box-shadow:0 0 0 0 rgba(127,214,255,.6);animation:pulse 2.2s infinite}
-@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(127,214,255,0)}100%{box-shadow:0 0 0 0 rgba(127,214,255,0)}}
-h1{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(2.6rem,6.2vw,4.6rem);line-height:.95;letter-spacing:-.005em;margin-bottom:18px}
-h1 em{font-style:normal;display:block;background:linear-gradient(90deg,#fff 0%,var(--beam2) 45%,var(--beam) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
-.lede{font-size:clamp(1.05rem,1.6vw,1.22rem);color:#C9D6EC;max-width:540px;margin-bottom:22px}
+.kicker{display:inline-flex;align-items:center;gap:9px;font-size:.82rem;font-weight:700;color:var(--blue2);letter-spacing:.02em;margin-bottom:16px}
+.pulse{width:8px;height:8px;border-radius:50%;background:var(--blue);box-shadow:0 0 0 0 rgba(10,102,224,.5);animation:pulse 2.2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(10,102,224,0)}100%{box-shadow:0 0 0 0 rgba(10,102,224,0)}}
+h1{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(2.6rem,6.2vw,4.6rem);line-height:.95;letter-spacing:-.005em;margin-bottom:18px;color:var(--text)}
+h1 em{font-style:normal;display:block;color:var(--blue)}
+.lede{font-size:clamp(1.05rem,1.6vw,1.22rem);color:var(--body2);max-width:540px;margin-bottom:22px}
 .offer{display:flex;align-items:center;gap:18px;margin-bottom:24px}
 .offer-price{display:flex;align-items:center;gap:10px;padding-right:18px;border-right:1px solid var(--line2)}
-.offer-price b{font-family:var(--disp);font-weight:800;font-size:3.6rem;line-height:.9;color:#fff}
+.offer-price b{font-family:var(--disp);font-weight:800;font-size:3.6rem;line-height:.9;color:var(--text)}
 .offer-price span{font-size:.85rem;font-weight:700;color:var(--muted);line-height:1.15;text-transform:uppercase;letter-spacing:.06em}
-.ticks{list-style:none;display:grid;gap:5px;font-size:.93rem;font-weight:600}
+.ticks{list-style:none;display:grid;gap:5px;font-size:.93rem;font-weight:600;color:var(--text)}
 .ticks li{display:flex;gap:8px;align-items:center}
-.ticks li::before{content:"";width:16px;height:16px;flex:none;border-radius:50%;background:rgba(127,214,255,.16) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%237FD6FF' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/10px no-repeat}
+.ticks li::before{content:"";width:16px;height:16px;flex:none;border-radius:50%;background:var(--sky2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230A66E0' stroke-width='3.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M20 6 9 17l-5-5'/%3E%3C/svg%3E") center/10px no-repeat}
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:20px}
 .proof{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;font-size:.93rem;color:var(--muted)}
-.proof b{color:#fff}
-.stars{color:#F5C451;letter-spacing:1.5px}
-.sep{width:4px;height:4px;border-radius:50%;background:var(--dim)}
-.next{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:.88rem;font-weight:600;color:var(--beam2)}
-.next .dot{width:7px;height:7px;border-radius:50%;background:#5BE3A0;box-shadow:0 0 8px #5BE3A0}
+.proof b{color:var(--text)}
+.stars{color:#F2A900;letter-spacing:1.5px}
+.sep{width:4px;height:4px;border-radius:50%;background:var(--line2)}
+.next{display:inline-flex;align-items:center;gap:8px;margin-top:12px;font-size:.88rem;font-weight:700;color:#137A46}
+.next .dot{width:7px;height:7px;border-radius:50%;background:#1FB866;box-shadow:0 0 6px #1FB866}
 
 /* before and after */
 .ba{position:relative}
-.ba-frame{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line2);box-shadow:0 30px 80px rgba(0,0,0,.55),0 0 0 6px rgba(127,214,255,.05)}
+.ba-frame{position:relative;border-radius:20px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 70px rgba(12,40,90,.22),0 0 0 6px #fff}
 .ba-frame img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
-.ba-tag{position:absolute;top:12px;font-family:var(--disp);font-weight:800;font-size:.95rem;letter-spacing:.12em;padding:5px 12px;border-radius:8px;background:rgba(6,10,18,.72);backdrop-filter:blur(4px)}
-.ba-tag.b{left:12px;color:#F2C46B}
-.ba-tag.a{left:calc(50% + 12px);color:var(--beam2)}
-.ba-ai{position:absolute;right:10px;bottom:10px;font-size:.66rem;font-weight:600;letter-spacing:.04em;color:#dfe8f7;background:rgba(6,10,18,.66);padding:4px 8px;border-radius:6px;backdrop-filter:blur(4px)}
-.ba-glow{position:absolute;inset:-40px -40px auto auto;width:260px;height:260px;background:radial-gradient(circle,rgba(127,214,255,.28),transparent 65%);pointer-events:none;z-index:-1}
+.ba-tag{position:absolute;top:12px;font-family:var(--disp);font-weight:800;font-size:.95rem;letter-spacing:.12em;padding:5px 12px;border-radius:8px;background:rgba(255,255,255,.92);color:var(--text)}
+.ba-tag.b{left:12px;color:var(--amber)}
+.ba-tag.a{left:calc(50% + 12px);color:var(--blue)}
 
 /* sections */
-.sec{padding:84px 0;position:relative}
-.sec.alt{background:linear-gradient(180deg,var(--ink),#0B1426);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--beam);margin-bottom:12px}
-h2{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,4.8vw,3.4rem);line-height:1;letter-spacing:.002em;margin-bottom:16px}
+.sec{padding:84px 0;position:relative;background:var(--bg)}
+.sec.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.eyebrow{font-size:.78rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+h2{font-family:var(--disp);font-weight:800;text-transform:uppercase;font-size:clamp(2.1rem,4.8vw,3.4rem);line-height:1;letter-spacing:.002em;margin-bottom:16px;color:var(--text)}
 .center{text-align:center}
 .center .sub{margin-left:auto;margin-right:auto}
 .sub{color:var(--muted);font-size:1.08rem;max-width:640px}
 .src{font-size:.82rem;color:var(--dim);margin-top:18px}
 .src a{color:var(--muted)}
 
+/* cards shared */
+.stat,.cmp-card,.steps li,.lens,.w-card,.testimonial,.faq details{background:var(--card);border:1px solid var(--line);box-shadow:0 2px 10px rgba(12,40,90,.05)}
+.sec.alt .stat,.sec.alt .cmp-card,.sec.alt .steps li,.sec.alt .lens,.sec.alt .w-card{background:var(--bg)}
+
 /* stats */
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-.stat{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
+.stat{border-radius:18px;padding:26px}
 .stat b{display:block;font-family:var(--disp);font-weight:800;font-size:3.6rem;line-height:1;margin-bottom:10px}
 .stat.bad b{color:var(--amber)}
-.stat.good b{color:var(--beam)}
-.stat.quote b{font-size:2.1rem;line-height:1.05;color:#fff;padding-top:8px}
-.stat p{color:#C3D0E6;font-size:1rem}
+.stat.good b{color:var(--blue)}
+.stat.quote b{font-size:2.1rem;line-height:1.05;color:var(--text);padding-top:8px}
+.stat p{color:var(--body2);font-size:1rem}
 
 /* compare */
 .cmp{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:16px;margin-top:34px;align-items:stretch}
-.cmp-card{position:relative;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
-.cmp-card.best{background:linear-gradient(180deg,#12223C,#0F1A2E);border:1.5px solid rgba(127,214,255,.55);box-shadow:0 0 0 4px rgba(127,214,255,.06),0 20px 60px rgba(92,200,255,.12)}
-.badge{position:absolute;top:-12px;left:22px;background:linear-gradient(180deg,var(--cta1),var(--cta2));color:var(--ctaInk);font-family:var(--disp);font-weight:800;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px}
+.cmp-card{position:relative;border-radius:18px;padding:26px}
+.cmp-card.best{background:#fff!important;border:2px solid var(--blue);box-shadow:0 20px 50px rgba(10,102,224,.16)}
+.badge{position:absolute;top:-13px;left:22px;background:var(--blue);color:#fff;font-family:var(--disp);font-weight:800;font-size:.85rem;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px}
 .cmp-card h3{font-family:var(--disp);font-weight:800;font-size:1.45rem;text-transform:uppercase;letter-spacing:.02em;margin-bottom:6px}
 .cmp-price{font-family:var(--disp);font-weight:700;font-size:1.9rem;line-height:1.1;margin-bottom:14px}
 .cmp-price small{display:block;font-family:var(--body);font-size:.86rem;font-weight:600;color:var(--muted)}
 .cmp-card ul{list-style:none;display:grid;gap:9px}
-.cmp-card li{display:flex;gap:9px;font-size:.97rem;color:#C9D6EC}
+.cmp-card li{display:flex;gap:9px;font-size:.97rem;color:var(--body2)}
 .cmp-card li::before{content:"";flex:none;width:6px;height:6px;border-radius:50%;background:var(--dim);margin-top:9px}
-.cmp-card.best li::before{background:var(--beam);box-shadow:0 0 8px var(--beam)}
+.cmp-card.best li::before{background:var(--blue)}
 .cmp-card .src{margin-top:14px}
 
 /* steps */
-.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px;counter-reset:s}
-.steps li{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px;position:relative}
-.steps .n{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;background:rgba(127,214,255,.12);border:1px solid rgba(127,214,255,.35);font-family:var(--disp);font-weight:800;font-size:1.4rem;color:var(--beam);margin-bottom:14px}
+.steps{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
+.steps li{border-radius:18px;padding:26px;position:relative}
+.steps .n{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:12px;background:var(--sky);border:1px solid var(--sky2);font-family:var(--disp);font-weight:800;font-size:1.4rem;color:var(--blue);margin-bottom:14px}
 .steps h3{font-family:var(--disp);font-weight:800;font-size:1.5rem;text-transform:uppercase;margin-bottom:6px}
-.steps p{color:#C3D0E6}
-.lens{margin-top:22px;background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.steps p{color:var(--body2)}
+.lens{margin-top:22px;border-radius:18px;padding:22px 24px}
 .lens h3{font-family:var(--disp);font-weight:700;font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-bottom:12px}
 .chips{display:flex;flex-wrap:wrap;gap:10px}
-.chip{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);font-weight:600;font-size:.95rem}
-.chip i{font-style:normal;font-family:var(--disp);font-weight:800;color:var(--beam)}
+.chip{display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:999px;background:var(--sky);border:1px solid var(--sky2);font-weight:600;font-size:.95rem}
+.chip i{font-style:normal;font-family:var(--disp);font-weight:800;color:var(--blue)}
 
 /* worth it */
 .worth{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:34px}
-.w-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:26px}
+.w-card{border-radius:18px;padding:26px}
 .w-card h3{display:flex;align-items:center;gap:10px;font-family:var(--disp);font-weight:800;font-size:1.5rem;text-transform:uppercase;margin-bottom:12px}
 .w-card ul{list-style:none;display:grid;gap:10px}
-.w-card li{display:flex;gap:10px;color:#C9D6EC}
-.w-yes h3{color:var(--beam)}
+.w-card li{display:flex;gap:10px;color:var(--body2)}
+.w-yes h3{color:var(--blue)}
 .w-no h3{color:var(--no)}
-.w-yes li::before{content:"\2713";color:var(--beam);font-weight:800}
+.w-yes li::before{content:"\2713";color:var(--blue);font-weight:800}
 .w-no li::before{content:"\2715";color:var(--no);font-weight:800}
 
 /* price */
-.price{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;margin-top:34px;border-radius:22px;overflow:hidden;border:1.5px solid rgba(127,214,255,.4);box-shadow:0 30px 80px rgba(0,0,0,.4),0 0 80px rgba(92,200,255,.08)}
-.p-main{background:radial-gradient(500px 300px at 30% 0%,rgba(127,214,255,.2),transparent 70%),#0F1B31;padding:36px;display:flex;flex-direction:column;justify-content:center}
+.price{display:grid;grid-template-columns:.9fr 1.1fr;gap:0;margin-top:34px;border-radius:22px;overflow:hidden;border:2px solid var(--blue);box-shadow:0 30px 70px rgba(10,102,224,.16)}
+.p-main{background:linear-gradient(160deg,#1A7BFF,var(--deep));color:#fff;padding:36px;display:flex;flex-direction:column;justify-content:center}
 .p-num{font-family:var(--disp);font-weight:800;font-size:6rem;line-height:.9;color:#fff}
-.p-main p{color:#C9D6EC;margin:8px 0 22px;font-size:1.05rem}
-.p-side{background:var(--panel);padding:32px 34px}
-.p-add{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:var(--panel2);border:1px solid var(--line);margin-bottom:18px}
-.p-add b{font-family:var(--disp);font-weight:800;font-size:2rem;color:var(--beam)}
-.p-add span{font-size:.95rem;color:#C9D6EC}
+.p-main p{color:#E3EEFF;margin:8px 0 22px;font-size:1.05rem}
+.p-main .btn-main{background:#fff;color:var(--blue2);box-shadow:0 10px 24px rgba(0,0,0,.18)}
+.p-side{background:#fff;padding:32px 34px}
+.p-add{display:flex;align-items:center;gap:14px;padding:14px 16px;border-radius:14px;background:var(--sky);border:1px solid var(--sky2);margin-bottom:18px}
+.p-add b{font-family:var(--disp);font-weight:800;font-size:2rem;color:var(--blue)}
+.p-add span{font-size:.95rem;color:var(--body2)}
 .p-list{list-style:none;display:grid;gap:9px;margin-bottom:20px}
-.p-list li{display:flex;gap:10px;color:#DCE6F7}
-.p-list li::before{content:"\2713";color:var(--beam);font-weight:800}
-.guar{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:14px;background:rgba(127,214,255,.08);border:1px solid rgba(127,214,255,.3);margin-bottom:16px}
-.guar svg{flex:none;color:var(--beam)}
+.p-list li{display:flex;gap:10px;color:var(--text)}
+.p-list li::before{content:"\2713";color:var(--blue);font-weight:800}
+.guar{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:14px;background:#EFFAF3;border:1px solid #BFE6CD;margin-bottom:16px}
+.guar svg{flex:none;color:#137A46}
 .guar b{display:block;font-family:var(--disp);font-weight:800;font-size:1.3rem;text-transform:uppercase;letter-spacing:.02em}
-.guar span{font-size:.93rem;color:#C3D0E6}
+.guar span{font-size:.93rem;color:var(--body2)}
 .p-need{font-size:.9rem;color:var(--muted)}
 
 /* reviews */
 .rv{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:34px}
-.testimonial{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.testimonial{border-radius:18px;padding:24px;display:flex;flex-direction:column}
 .t-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}
 .t-g{font-size:.7rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--dim)}
-.testimonial p{color:#DCE6F7;font-size:1rem;flex:1}
-.testimonial .t-by{flex:none;display:flex;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-weight:700;font-size:.92rem;color:#fff}
-.t-av{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:rgba(127,214,255,.16);color:var(--beam);font-weight:800}
+.testimonial p{color:var(--body2);font-size:1rem;flex:1}
+.testimonial .t-by{flex:none;display:flex;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid var(--line);font-weight:700;font-size:.92rem;color:var(--text)}
+.t-av{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--sky);color:var(--blue);font-weight:800}
 .rv-more{display:inline-block;margin-top:20px;color:var(--muted);font-size:.93rem}
 
 /* form */
-.form-sec{background:radial-gradient(800px 420px at 50% 0%,rgba(92,200,255,.14),transparent 65%),var(--ink);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
-.hf{max-width:620px;margin:30px auto 0;background:var(--panel);border:1.5px solid rgba(127,214,255,.35);border-radius:22px;padding:28px;box-shadow:0 30px 80px rgba(0,0,0,.45)}
-.hf-top{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:20px}
-.hf-step-no{font-size:.8rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.hf-bar{display:flex;gap:6px;flex:1;max-width:220px}
-.hf-bar i{flex:1;height:5px;border-radius:5px;background:var(--panel2)}
-.hf-bar i.on{background:linear-gradient(90deg,var(--cta2),var(--cta1))}
-.hf-step{display:none}
-.hf-step.on{display:block;animation:fadeIn .25s ease}
-@keyframes fadeIn{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.hf h3{font-family:var(--disp);font-weight:800;font-size:1.75rem;text-transform:uppercase;line-height:1.05;margin-bottom:16px}
-.hf-opts{display:grid;gap:10px}
-.hf-opt{display:flex;align-items:center;gap:14px;width:100%;text-align:left;padding:16px;border-radius:14px;background:var(--panel2);border:1.5px solid var(--line2);color:var(--text);font:inherit;cursor:pointer;transition:border-color .15s,background .15s}
-.hf-opt:hover,.hf-opt.sel{border-color:var(--beam);background:#16294A}
-.hf-opt svg{flex:none}
-.hf-opt b{display:block;font-size:1.05rem}
-.hf-opt small{display:block;color:var(--muted);font-size:.9rem}
+.form-sec{background:linear-gradient(180deg,#EAF3FF,#F7FBFF);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hf{max-width:600px;margin:30px auto 0;background:#fff;border:2px solid var(--blue);border-radius:22px;padding:28px;box-shadow:0 30px 70px rgba(10,102,224,.16)}
+.hf-yes{display:flex;gap:14px;align-items:flex-start;padding:16px;border-radius:14px;background:#EFFAF3;border:1px solid #BFE6CD;margin-bottom:20px}
+.hf-yes .ok{flex:none;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#1FB866;color:#fff}
+.hf-yes b{display:block;font-family:var(--disp);font-weight:800;font-size:1.45rem;line-height:1.05;text-transform:uppercase;margin-bottom:4px}
+.hf-yes span{color:var(--body2);font-size:.97rem}
 .hf-f{display:block;margin-bottom:14px}
 .hf-f>span{display:block;font-weight:700;font-size:.95rem;margin-bottom:6px}
-.hf-f i{font-style:normal;font-weight:500;color:var(--muted)}
-.hf-f input,.hf-f select{width:100%;min-height:54px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line2);background:#0A1222;color:#fff;font:inherit;font-size:16px}
-.hf-f input:focus,.hf-f select:focus{outline:none;border-color:var(--beam);box-shadow:0 0 0 3px rgba(127,214,255,.18)}
+.hf-f input,.hf-f select{width:100%;min-height:54px;padding:0 14px;border-radius:12px;border:1.5px solid var(--line2);background:#fff;color:var(--text);font:inherit;font-size:16px}
+.hf-f input:focus,.hf-f select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 3px rgba(10,102,224,.16)}
 .hf-two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.seg{display:flex;gap:8px}
-.seg button{flex:1;min-height:50px;border-radius:12px;border:1.5px solid var(--line2);background:#0A1222;color:#fff;font:inherit;font-weight:700;cursor:pointer}
-.seg button.sel{border-color:var(--beam);background:#16294A}
-.hf-note{padding:14px 16px;border-radius:12px;background:rgba(231,164,58,.1);border:1px solid rgba(231,164,58,.4);color:#F4D9AC;font-size:.95rem;margin-bottom:16px}
 .hf .btn{width:100%}
 .hf-err{color:var(--no);font-weight:700;margin:2px 0 10px;min-height:1px}
-.hf-err a{color:#fff}
 .hf-consent{font-size:.76rem;color:var(--dim);line-height:1.5;margin:4px 0 14px}
 .hf-consent a{color:var(--muted)}
-.hf-alt{text-align:center;margin-top:14px;font-size:.92rem;color:var(--muted)}
-.hf-alt a{color:var(--beam2)}
-.hf-back{margin-top:14px;background:none;border:0;color:var(--muted);font:inherit;font-weight:600;cursor:pointer}
 .hf-done{text-align:center;padding:8px 0}
-.hf-done .ok{width:64px;height:64px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:rgba(127,214,255,.14);border:1.5px solid var(--beam);color:var(--beam)}
-.hf-done p{color:#C9D6EC;margin-bottom:18px}
+.hf-done .ok{width:64px;height:64px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;background:#1FB866;color:#fff}
+.hf-done h3{font-family:var(--disp);font-weight:800;font-size:1.9rem;text-transform:uppercase;margin-bottom:8px}
+.hf-done p{color:var(--body2);margin-bottom:18px}
 .hf-safe{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 18px;margin-top:16px;font-size:.85rem;color:var(--muted)}
 
 /* faq */
 .faq{max-width:820px;margin:30px auto 0}
-.faq details{background:var(--panel);border:1px solid var(--line);border-radius:14px;margin-bottom:10px}
+.faq details{border-radius:14px;margin-bottom:10px}
 .faq summary{list-style:none;cursor:pointer;padding:18px 52px 18px 20px;font-weight:700;font-size:1.05rem;position:relative}
 .faq summary::-webkit-details-marker{display:none}
-.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:500;color:var(--beam)}
+.faq summary::after{content:"+";position:absolute;right:20px;top:50%;transform:translateY(-50%);font-size:1.5rem;font-weight:500;color:var(--blue)}
 .faq details[open] summary::after{content:"\2212"}
-.faq details p{padding:0 20px 18px;color:#C3D0E6}
+.faq details p{padding:0 20px 18px;color:var(--body2)}
 
 /* final */
-.final{padding:90px 0;text-align:center;background:radial-gradient(700px 360px at 50% 100%,rgba(92,200,255,.18),transparent 70%),var(--night)}
+.final{padding:90px 0;text-align:center;background:linear-gradient(160deg,#1A7BFF,var(--deep));color:#fff}
+.final h2{color:#fff}
+.final .sub{color:#DCE9FF}
 .final .ctas{justify-content:center;margin-top:26px}
+.final .btn-main{background:#fff;color:var(--blue2)}
+.final .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.6)}
 
-footer.foot{padding:36px 20px 120px;text-align:center;border-top:1px solid var(--line);color:var(--dim);font-size:.88rem}
+footer.foot{padding:36px 20px 120px;text-align:center;background:#fff;border-top:1px solid var(--line);color:var(--dim);font-size:.88rem}
 footer.foot p{margin-bottom:6px}
 footer.foot b{color:var(--text)}
 footer.foot a{color:var(--muted)}
 
 /* sticky bar on phones */
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(6,10,18,.92);backdrop-filter:blur(10px);border-top:1px solid var(--line);transform:translateY(110%);transition:transform .25s ease}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:40;display:flex;gap:10px;padding:10px 12px calc(10px + env(safe-area-inset-bottom));background:rgba(255,255,255,.95);backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -6px 20px rgba(12,40,90,.08);transform:translateY(110%);transition:transform .25s ease}
 .sticky.on{transform:none}
 .sticky .btn{flex:1;min-height:52px;font-size:1.05rem;padding:0 12px}
 @media (min-width:961px){.sticky{display:none}}
@@ -307,7 +297,7 @@ footer.foot a{color:var(--muted)}
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="#top" aria-label="Mikey's Headlight Restoration">
-      <svg width="42" height="28" viewBox="0 0 48 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#EAF7FF"/><stop offset="1" stop-color="#5CC8FF"/></linearGradient></defs><path d="M3 18C3 10 9 5 18 4.5L27 4C30 4 31.5 6 30.8 8.8L28.4 19.5C27.6 23 25 25 21.5 25.2L10 26C5.8 26.2 3 23 3 18Z" fill="none" stroke="url(#lg)" stroke-width="2.4"/><circle cx="13" cy="15.5" r="5" fill="url(#lg)"/><path d="M35 9L46 6M36 15.5H47M35 22L46 25" stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round"/></svg>
+      <svg width="42" height="28" viewBox="0 0 48 32" aria-hidden="true"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#38B6FF"/><stop offset="1" stop-color="#0A66E0"/></linearGradient></defs><path d="M3 18C3 10 9 5 18 4.5L27 4C30 4 31.5 6 30.8 8.8L28.4 19.5C27.6 23 25 25 21.5 25.2L10 26C5.8 26.2 3 23 3 18Z" fill="none" stroke="url(#lg)" stroke-width="2.4"/><circle cx="13" cy="15.5" r="5" fill="url(#lg)"/><path d="M35 9L46 6M36 15.5H47M35 22L46 25" stroke="url(#lg)" stroke-width="2.4" stroke-linecap="round"/></svg>
       <span class="wm"><b>MIKEY'S</b><small>HEADLIGHT RESTORATION</small></span>
     </a>
     <a class="bar-act on-touch" href="sms:+14256007897?&amp;body=Hi%20Mikey%2C%20here%20are%20my%20headlights%3A%20"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text a photo</a>
@@ -331,7 +321,7 @@ footer.foot a{color:var(--muted)}
         </ul>
       </div>
       <div class="ctas">
-        <a class="btn btn-main" href="#check">Check My Headlights <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="btn btn-main" href="#check">Restore My Headlights <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <a class="btn btn-ghost on-touch" href="sms:+14256007897?&amp;body=Hi%20Mikey%2C%20here%20are%20my%20headlights%3A%20">Text Me a Photo</a>
         <a class="btn btn-ghost on-desk" href="tel:+14256007897">Call (425) 600-7897</a>
       </div>
@@ -339,11 +329,9 @@ footer.foot a{color:var(--muted)}
       <p class="next"><span class="dot" aria-hidden="true"></span><span id="hlNext">Booking weekday afternoons and Saturdays</span></p>
     </div>
     <figure class="ba">
-      <span class="ba-glow" aria-hidden="true"></span>
       <div class="ba-frame">
         <img src="/images/headlight-before-after-1200.webp" srcset="/images/headlight-before-after-640.webp 640w, /images/headlight-before-after-1200.webp 1200w" sizes="(min-width: 960px) 560px, 100vw" width="1200" height="675" alt="A yellowed, cloudy headlight beside the same headlight restored clear" fetchpriority="high">
         <span class="ba-tag b">BEFORE</span><span class="ba-tag a">AFTER</span>
-        <span class="ba-ai">AI illustration</span>
       </div>
     </figure>
   </div>
@@ -398,7 +386,7 @@ footer.foot a{color:var(--muted)}
         </ul>
       </article>
     </div>
-    <p class="sub" style="margin-top:22px">If yours need replacing, I'll tell you from the photo, before I drive out.</p>
+    <p class="sub" style="margin-top:22px">If yours need replacing instead, I'll tell you before I start.</p>
   </div>
 </section>
 
@@ -407,7 +395,7 @@ footer.foot a{color:var(--muted)}
     <p class="eyebrow">How it works</p>
     <h2>Three steps. You don't drive anywhere.</h2>
     <ol class="steps">
-      <li><span class="n">1</span><h3>Send me a photo</h3><p>Use the form below or text me a picture of your headlights. I'll tell you if they're worth restoring.</p></li>
+      <li><span class="n">1</span><h3>Tell me your car</h3><p>Your name, number, car and town in the form below. I text you back myself.</p></li>
       <li><span class="n">2</span><h3>Pick a time</h3><p>Weekday afternoons or Saturdays, at your house or work.</p></li>
       <li><span class="n">3</span><h3>See the difference</h3><p>I restore both lenses while the car sits in your driveway. You pay after you've seen them.</p></li>
     </ol>
@@ -431,7 +419,7 @@ footer.foot a{color:var(--muted)}
       <div class="w-card w-yes"><h3>Restore it</h3><ul><li>Yellow or cloudy on the outside</li><li>Rough to the touch</li><li>Low beams look weak at night</li></ul></div>
       <div class="w-card w-no"><h3>Replace it</h3><ul><li>Fog or water drops inside the lens</li><li>Cracks or chips in the plastic</li><li>So far gone you can barely see the bulb</li></ul></div>
     </div>
-    <p class="sub" style="margin-top:20px">Not sure? That's what the photo is for. I'll tell you straight.</p>
+    <p class="sub" style="margin-top:20px">Yellow or cloudy on the outside? That comes off.</p>
   </div>
 </section>
 
@@ -443,7 +431,7 @@ footer.foot a{color:var(--muted)}
       <div class="p-main">
         <div class="p-num">$129</div>
         <p>Both headlights, restored at your house. Car, truck, SUV or van.</p>
-        <a class="btn btn-main" href="#check">Check My Headlights</a>
+        <a class="btn btn-main" href="#check">Restore My Headlights</a>
       </div>
       <div class="p-side">
         <div class="p-add"><b>$89</b><span>when you add it to an Exterior, Interior or Full Detail, same visit</span></div>
@@ -491,71 +479,39 @@ footer.foot a{color:var(--muted)}
 
 <section class="sec form-sec" id="check">
   <div class="wrap center">
-    <p class="eyebrow">Free to ask</p>
-    <h2>Check My Headlights</h2>
-    <p class="sub">Three quick steps. I'll text you back myself.</p>
+    <p class="eyebrow">Book it</p>
+    <h2>Restore My Headlights</h2>
+    <p class="sub">Four boxes. I'll text you back myself to set a time.</p>
     <div class="hf" id="hf" style="text-align:left">
-      <div class="hf-top"><span class="hf-step-no" id="hfNo">Step 1 of 3</span><div class="hf-bar" aria-hidden="true"><i class="on"></i><i></i><i></i></div></div>
-
-      <div class="hf-step on" data-step="1">
-        <h3>Where's the haze?</h3>
-        <div class="hf-opts">
-          <button type="button" class="hf-opt" data-fog="Outside, yellow or cloudy">
-            <svg width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M3 17C3 9 9 4 18 3.5L36 3C40 3 41.5 5.5 40.6 8.6L37.4 20C36.5 23.5 33.8 25.6 30 25.8L11 26.6C6.2 26.8 3 23 3 17Z" fill="#C9A23F" fill-opacity=".55" stroke="#E7A43A" stroke-width="2"/></svg>
-            <span><b>On the outside</b><small>Yellow, cloudy or rough to the touch</small></span>
-          </button>
-          <button type="button" class="hf-opt" data-fog="Inside the lens">
-            <svg width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M3 17C3 9 9 4 18 3.5L36 3C40 3 41.5 5.5 40.6 8.6L37.4 20C36.5 23.5 33.8 25.6 30 25.8L11 26.6C6.2 26.8 3 23 3 17Z" fill="#132038" stroke="#9FB1CE" stroke-width="2"/><circle cx="14" cy="12" r="1.8" fill="#BDEBFF"/><circle cx="20" cy="17" r="1.4" fill="#BDEBFF"/><circle cx="27" cy="11" r="1.6" fill="#BDEBFF"/><circle cx="31" cy="18" r="1.2" fill="#BDEBFF"/></svg>
-            <span><b>On the inside</b><small>Fog or water drops behind the plastic</small></span>
-          </button>
-          <button type="button" class="hf-opt" data-fog="Not sure">
-            <svg width="44" height="30" viewBox="0 0 44 30" aria-hidden="true"><path d="M3 17C3 9 9 4 18 3.5L36 3C40 3 41.5 5.5 40.6 8.6L37.4 20C36.5 23.5 33.8 25.6 30 25.8L11 26.6C6.2 26.8 3 23 3 17Z" fill="#132038" stroke="#7FD6FF" stroke-width="2"/><text x="22" y="20" text-anchor="middle" font-family="Arial" font-weight="700" font-size="13" fill="#7FD6FF">?</text></svg>
-            <span><b>Not sure</b><small>That's what the photo is for</small></span>
-          </button>
-        </div>
-      </div>
-
-      <div class="hf-step" data-step="2">
-        <p class="hf-note" id="hfInside" hidden>Fog on the inside usually means the seal has failed, and that's a replace job. Send me a photo anyway and I'll tell you for sure.</p>
-        <h3>Your car and town</h3>
-        <label class="hf-f"><span>Year, make and model</span><input type="text" id="hfCar" placeholder="e.g. 2014 Honda Accord" autocomplete="off" enterkeyhint="next"></label>
-        <label class="hf-f"><span>Town</span>
-          <select id="hfTown">
-            <option value="">Pick your town</option>
-            <option>Snohomish</option><option>Lake Stevens</option><option>Everett</option><option>Monroe</option>
-            <option>Mill Creek</option><option>Marysville</option><option>Bothell</option><option>Duvall</option>
-            <option>Mukilteo</option><option>Woodinville</option><option>Granite Falls</option><option>Arlington</option>
-            <option value="Other">Somewhere else</option>
-          </select>
-        </label>
-        <div class="hf-f"><span>A garage or carport I can use if it rains?</span>
-          <div class="seg" role="group" aria-label="Garage or carport">
-            <button type="button" data-cover="Yes">Yes</button><button type="button" data-cover="No">No</button>
-          </div>
-        </div>
-        <button type="button" class="btn btn-main" id="hfNext">Next</button>
-      </div>
-
-      <form class="hf-step" data-step="3" id="hfForm" novalidate>
-        <h3>Where should I text you?</h3>
+      <form id="hfForm" novalidate>
+        <div class="hf-yes"><span class="ok"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span><div><b>Yellow or cloudy? I can get them clear.</b><span>$129 for both, at your house. Tell me where to text you and I'll set up a time.</span></div></div>
         <div class="hf-two">
           <label class="hf-f"><span>First name</span><input type="text" id="hfName" autocomplete="given-name" enterkeyhint="next"></label>
-          <label class="hf-f"><span>Cell number</span><input type="tel" id="hfPhone" inputmode="tel" autocomplete="tel" enterkeyhint="send" aria-required="true"></label>
+          <label class="hf-f"><span>Cell number</span><input type="tel" id="hfPhone" inputmode="tel" autocomplete="tel" enterkeyhint="next" aria-required="true"></label>
+        </div>
+        <div class="hf-two">
+          <label class="hf-f"><span>Year, make and model</span><input type="text" id="hfCar" placeholder="e.g. 2014 Honda Accord" autocomplete="off" enterkeyhint="next"></label>
+          <label class="hf-f"><span>Town</span>
+            <select id="hfTown">
+              <option value="">Pick your town</option>
+              <option>Snohomish</option><option>Lake Stevens</option><option>Everett</option><option>Monroe</option>
+              <option>Mill Creek</option><option>Marysville</option><option>Bothell</option><option>Duvall</option>
+              <option>Mukilteo</option><option>Woodinville</option><option>Granite Falls</option><option>Arlington</option>
+              <option value="Other">Somewhere else</option>
+            </select>
+          </label>
         </div>
         <p class="hf-err" id="hfErr" role="alert" aria-live="assertive"></p>
         <input type="text" id="hfHp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
         <p class="hf-consent" id="hfConsent">By tapping below you agree to receive text messages about your quote and appointment from Mikey&rsquo;s Mobile Detailing at the number above. Msg &amp; data rates may apply. Msg frequency varies. Reply STOP to opt out, HELP for help. <a href="/sms-opt-in/">SMS Terms</a> &middot; <a href="/privacy-policy/">Privacy Policy</a></p>
-        <button type="submit" class="btn btn-main" id="hfSend">Text Me About My Headlights</button>
+        <button type="submit" class="btn btn-main" id="hfSend">Restore My Headlights</button>
       </form>
-
-      <div class="hf-step hf-done" data-step="4">
+      <div class="hf-done" id="hfDone" hidden>
         <div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
-        <h3 id="hfDoneH">Got it.</h3>
-        <p>I'll text you from <b>(425) 600-7897</b>. Reply with a photo of your headlights, straight on, and I'll tell you if they're worth doing.</p>
-        <a class="btn btn-main on-touch" id="hfSms" href="sms:+14256007897?&amp;body=Hi%20Mikey%2C%20here%20are%20my%20headlights%3A%20">Text Mikey the Photo Now</a>
+        <h3 id="hfDoneH">You're all set.</h3>
+        <p>I'll text you from <b>(425) 600-7897</b> to set up a time. Want to speed it up? Text a photo of your headlights to that number.</p>
+        <a class="btn btn-main on-touch" id="hfSms" href="sms:+14256007897?&amp;body=Hi%20Mikey%2C%20here%20are%20my%20headlights%3A%20">Send Mikey a Photo</a>
       </div>
-
-      <button type="button" class="hf-back" id="hfBack" hidden>&larr; Back</button>
       <div class="hf-safe"><span>No spam. Just me.</span><span>No deposit.</span><span>You pay after.</span></div>
     </div>
   </div>
@@ -567,7 +523,7 @@ footer.foot a{color:var(--muted)}
     <div class="faq">
       <details><summary>How long will they stay clear?</summary><p>With the UV coat, usually one to three years. Parking in a garage or out of the sun helps.</p></details>
       <details><summary>Why not buy a kit?</summary><p>A spray kit puts a film over the haze and it's back in a couple of weeks. A sanding kit can work if you're patient. Either way, the UV coat at the end is the part that matters most.</p></details>
-      <details><summary>Can you fix fog on the inside?</summary><p>No. Fog or water inside the lens means the seal has failed, and nothing on the outside fixes that. Replacing is the right call there, and I'll tell you so from the photo.</p></details>
+      <details><summary>Can you fix fog on the inside?</summary><p>No. Fog or water inside the lens means the seal has failed, and nothing on the outside fixes that. Replacing is the right call there, and I'll tell you so before any work.</p></details>
       <details><summary>Will it hurt my paint?</summary><p>I tape off the paint around each headlight before any sanding, so only the lens gets touched.</p></details>
       <details><summary>Do I pay anything up front?</summary><p>No. You pay after the work, once you've seen them: cash, check, Venmo or Zelle. No deposit.</p></details>
       <details><summary>What if it's raining?</summary><p>The UV coat has to cure dry, so I need a garage or carport, or we pick a dry day.</p></details>
@@ -579,10 +535,10 @@ footer.foot a{color:var(--muted)}
 
 <section class="final">
   <div class="wrap">
-    <h2>Send me a photo.<br>I'll tell you if they're worth it.</h2>
-    <p class="sub" style="margin:0 auto">Free to ask. $129 for both if you go ahead, and you pay after.</p>
+    <h2>Clear headlights,<br>done in your driveway.</h2>
+    <p class="sub" style="margin:0 auto">$129 for both. You pay after you've seen them.</p>
     <div class="ctas">
-      <a class="btn btn-main" href="#check">Check My Headlights</a>
+      <a class="btn btn-main" href="#check">Restore My Headlights</a>
       <a class="btn btn-ghost on-touch" href="sms:+14256007897?&amp;body=Hi%20Mikey%2C%20here%20are%20my%20headlights%3A%20">Text Me a Photo</a>
       <a class="btn btn-ghost on-desk" href="tel:+14256007897">Call (425) 600-7897</a>
     </div>
@@ -593,12 +549,12 @@ footer.foot a{color:var(--muted)}
 <footer class="foot">
   <p><b>Mikey's Headlight Restoration</b> is part of Mikey's Mobile Detailing, Snohomish, WA.</p>
   <p><a href="tel:+14256007897">(425) 600-7897</a> &middot; <a href="/privacy-policy/">Privacy Policy</a> &middot; <a href="/sms-opt-in/">SMS Terms</a></p>
-  <p>The before and after at the top is an AI illustration, not a photo of my work. Light figures: AAA, 2018. Replacement prices: Kelley Blue Book, 2025.</p>
+  <p>Light figures: AAA, 2018. Replacement prices: Kelley Blue Book, 2025.</p>
 </footer>
 
 <div class="sticky" id="sticky" aria-label="Get in touch">
   <a class="btn btn-ghost on-touch" href="sms:+14256007897?&amp;body=Hi%20Mikey%2C%20here%20are%20my%20headlights%3A%20">Text a Photo</a>
-  <a class="btn btn-main" href="#check">Check My Headlights</a>
+  <a class="btn btn-main" href="#check">Restore My Headlights</a>
 </div>
 
 <script>
@@ -625,60 +581,28 @@ footer.foot a{color:var(--muted)}
   new IntersectionObserver(function(e){a=e[0].isIntersecting||e[0].boundingClientRect.top>0;set();}).observe(ctas);
   new IntersectionObserver(function(e){b=e[0].isIntersecting;set();}).observe(form);
 })();
-/* The headlight form (2026-12-08). Three steps, the first a single tap. It
-   sends to the same /submit as the ceramic quote: no total (he quotes it once
-   he's seen the photo) and smsConsent:false, so nothing texts them
+/* The headlight form (2026-12-08, made one screen the same day: Mikey didn't
+   want it asking where the haze is, "they would know". It tells them yes and
+   takes what he needs to text them). It sends to the same /submit as the
+   ceramic quote: no total and smsConsent:false, so nothing texts them
    automatically; he gets the alert and texts them himself. Labels never start
    "Quote form, step" or "Saw their quote": the dashboard reads those as the
    homepage calculator. */
 (function(){
   var $=function(id){return document.getElementById(id);};
-  var S={fog:'',cover:''}, step=1, hist=[];
-  var steps=document.querySelectorAll('.hf-step'), bars=document.querySelectorAll('.hf-bar i');
   function track(l,d){ if(typeof window.MDTrack==='function') window.MDTrack(l,d||''); }
-  function show(n,push){
-    if(push&&n!==step) hist.push(step);
-    step=n;
-    steps.forEach(function(s){ s.classList.toggle('on', +s.getAttribute('data-step')===n); });
-    bars.forEach(function(b,i){ b.classList.toggle('on', i<Math.min(n,3)); });
-    $('hfNo').textContent = n<4 ? 'Step '+n+' of 3' : 'Sent';
-    $('hfBack').hidden = !(hist.length && n<4);
-    $('hfInside').hidden = S.fog!=='Inside the lens';
-  }
-  document.querySelectorAll('.hf-opt').forEach(function(b){
-    b.addEventListener('click',function(){
-      S.fog=b.getAttribute('data-fog');
-      document.querySelectorAll('.hf-opt').forEach(function(x){x.classList.toggle('sel',x===b);});
-      track('Headlight form: picked haze', S.fog);
-      if(typeof gtag==='function') gtag('event','headlight_form_step',{step:1,value:S.fog});
-      show(2,true);
-    });
-  });
-  document.querySelectorAll('[data-cover]').forEach(function(b){
-    b.addEventListener('click',function(){
-      S.cover=b.getAttribute('data-cover');
-      document.querySelectorAll('[data-cover]').forEach(function(x){x.classList.toggle('sel',x===b);});
-      track('Headlight form: picked cover', S.cover);
-    });
-  });
-  $('hfNext').addEventListener('click',function(){
-    track('Headlight form: car and town', ($('hfCar').value.trim()?'car given':'no car')+' · '+($('hfTown').value||'no town'));
-    if(typeof gtag==='function') gtag('event','headlight_form_step',{step:2});
-    show(3,true); setTimeout(function(){ try{$('hfName').focus({preventScroll:true});}catch(e){} },60);
-  });
-  $('hfBack').addEventListener('click',function(){ var p=hist.pop(); if(p) show(p,false); });
   $('hfForm').addEventListener('submit',function(e){
     e.preventDefault();
     var err=$('hfErr'); err.textContent='';
-    if($('hfHp').value){ show(4,false); return; }
+    function done(){ $('hfForm').hidden=true; $('hfDone').hidden=false; }
+    if($('hfHp').value){ done(); return; }
     var phone=$('hfPhone').value.trim(), d=phone.replace(/\D/g,'').slice(-10);
     if(d.length!==10){ err.textContent='Enter a valid cell number so I can text you.'; $('hfPhone').focus(); return; }
     var name=$('hfName').value.trim(), car=$('hfCar').value.trim(), town=$('hfTown').value;
-    var fog=S.fog||'Not answered', cover=S.cover||'Not answered';
-    var btn=$('hfSend'); btn.disabled=true; btn.textContent='Sending…';
+    var btn=$('hfSend'); btn.disabled=true; btn.textContent='Sending\u2026';
     var src=(new URLSearchParams(location.search).get('utm_source'))||'';
-    var notes='Headlight page'+(src?' ('+src+')':'')+'. Haze: '+fog+'. Garage or carport: '+cover+'. Page price: $129 a pair, $89 with a detail.';
-    var payload={ name:name, phone:'+1'+d, email:'', location:town, vehicle:car, condition:fog,
+    var notes='Headlight page'+(src?' ('+src+')':'')+'. Page price: $129 a pair, $89 with a detail.';
+    var payload={ name:name, phone:'+1'+d, email:'', location:town, vehicle:car, condition:'',
       services:'Headlight restoration', notes:notes,
       smsConsent:false, type:'quote',
       consent:{ text:($('hfConsent').textContent||'').replace(/\s+/g,' ').trim(), at:new Date().toISOString(), source:'headlight_page', page:location.href },
@@ -689,22 +613,22 @@ footer.foot a{color:var(--muted)}
     fd.append('from_name','Mikeys Headlight Page');
     fd.append('name',name||'(not given)'); fd.append('phone',phone);
     if(town) fd.append('location',town);
-    fd.append('message',['Headlight restoration','Vehicle: '+(car||'(not given)'),'Haze: '+fog,'Garage or carport: '+cover,'Source: '+(src||'direct')].join('\n'));
+    fd.append('message',['Headlight restoration','Vehicle: '+(car||'(not given)'),'Source: '+(src||'direct')].join('\n'));
     Promise.allSettled([
       fetch('https://api.web3forms.com/submit',{method:'POST',body:fd}).then(function(r){return r.json();}),
       fetch('https://texting.mikeysdetailingsnohomish.workers.dev/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}).then(function(r){return r.json();})
     ]).then(function(rs){
       var ok=(rs[0].status==='fulfilled'&&rs[0].value&&rs[0].value.success)||(rs[1].status==='fulfilled'&&rs[1].value&&rs[1].value.ok);
       if(ok){
-        if(typeof gtag==='function') gtag('event','headlight_lead',{fog:fog,cover:cover,source:src||'direct'});
-        track('Headlight lead SENT', fog+' · '+(town||'no town'));
+        if(typeof gtag==='function') gtag('event','headlight_lead',{source:src||'direct'});
+        track('Headlight lead SENT', town||'no town');
         var first=name.split(' ')[0];
-        $('hfDoneH').textContent = first ? 'Got it, '+first+'.' : 'Got it.';
-        $('hfSms').href='sms:+14256007897?&body='+encodeURIComponent('Hi Mikey, '+(first?'it’s '+first+'. ':'')+'Here are my headlights'+(car?' ('+car+')':'')+':');
-        show(4,false);
+        $('hfDoneH').textContent = first ? 'You\u2019re all set, '+first+'.' : 'You\u2019re all set.';
+        $('hfSms').href='sms:+14256007897?&body='+encodeURIComponent('Hi Mikey, '+(first?'it\u2019s '+first+'. ':'')+'Here are my headlights'+(car?' ('+car+')':'')+':');
+        done();
       } else {
-        btn.disabled=false; btn.textContent='Text Me About My Headlights';
-        err.innerHTML='That didn’t go through. <a href="sms:+14256007897">Text me at (425) 600-7897</a> instead.';
+        btn.disabled=false; btn.textContent='Restore My Headlights';
+        err.innerHTML='That didn\u2019t go through. <a href="sms:+14256007897">Text me at (425) 600-7897</a> instead.';
       }
     });
   });

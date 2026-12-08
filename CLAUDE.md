@@ -608,15 +608,18 @@ ask Mikey before adding to it.
 
 Built 2026-12-08 for a $300 Meta ads test (`reports/2026-12-08-headlight-meta-ads-plan.md`),
 then rebuilt the same day as a **standalone brand** at Mikey's ask ("just focus
-on what's high converting"): Mikey's Headlight Restoration, night navy and
-beam blue, no site menu or "Find me on" row (skipped in `site-header.py` and
+on what's high converting"): Mikey's Headlight Restoration, white and sky
+blue with one strong blue button (he didn't like the black), no site menu or "Find me on" row (skipped in `site-header.py` and
 `check-site.py`). Everything else in this file still applies to it: real
 reviews word for word, prices from `PRICING.md` ($129 a pair, $89 with a
 detail), no unbacked claim, no em dashes. noindex, not in the sitemap or
-`llms.txt`. Its hero is an **AI illustration**, labelled as one; replace it
-with his own before and after as soon as he has one, and never put the AI
-image in an ad. The form posts to `/submit` with no total and
-`smsConsent:false`. Why each piece is there:
+`llms.txt`. Its hero is an AI-made before and after, unlabelled at Mikey's call
+(2026-12-08: "I'm not saying it's my work ... it is accurate for what a
+restoration looks like"); the page never calls it his work. Replace it with
+his own before and after as soon as he has one, and never put the AI image in
+an ad. The form is one screen (name, cell, car, town) that tells them yes,
+never a question about where the haze is (Mikey: "they would know"). It
+posts to `/submit` with no total and `smsConsent:false`. Why each piece is there:
 `reports/2026-12-08-headlight-landing-research.md`.
 
 ## The ceramic coating page
