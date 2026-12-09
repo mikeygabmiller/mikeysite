@@ -608,12 +608,16 @@ ask Mikey before adding to it.
 
 Since 2026-12-09 each condition card has a photo (`images/cond-*.webp`) and
 the cards are stacked rows, with no "+$30" / "+$60" on them (Mikey: they'll
-know from the running total). Pretty Clean and Needs Work are his own console
-before shots (`social/photos/console-*-before.jpg`). **War Zone is AI-made**:
-the Pretty Clean console dirtied in Canva at Mikey's suggestion. It shows a
-condition, so it's never captioned, posted or advertised as his work, same
-rule as the headlight hero. Replace it with a real War Zone console shot when
-he has one. The card words come from how customers describe their cars in his
+know from the running total). Pretty Clean is his own Kia console
+(`social/photos/console-dusty-before.jpg`). **Needs Work and War Zone are
+AI-made**: that same console dirtied, Needs Work by ChatGPT (Mikey ran the
+prompt, 2026-12-09) and War Zone in Canva, at Mikey's suggestion, so the
+three read as one car getting worse. They show a condition, so they're never
+captioned, posted or advertised as his work and never go in `social/photos/`,
+same rule as the headlight hero. **Image tools:** Canva AI spends Mikey's
+credits (they ran out 2026-12-09), so ask before using it. The Zapier
+ChatGPT image edit is switched on but needs his OpenAI API key; until then
+he runs the prompt in ChatGPT himself and sends the result. Swap in real dirty-console shots when he has them. The card words come from how customers describe their cars in his
 texts; pet hair stays out of them because it's priced on its own.
 
 ## The headlight page (`/headlights/`)
