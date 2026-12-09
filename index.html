@@ -1570,6 +1570,14 @@ header li a[href="#booking"],
 #qqcCard .choice.sel { border-color: var(--accent); background: rgba(var(--accent-rgb), .08); box-shadow: 0 8px 22px -10px var(--accent); }
 #qqcCard .choice .nm { display: block; font-size: 14px; font-weight: 600; letter-spacing: -0.01em; }
 #qqcCard .choice .ds { display: block; font-size: 11.5px; color: var(--text-3); margin-top: 4px; line-height: 1.3; }
+#qqcCard .cond-grid { grid-template-columns: 1fr; gap: 10px; }
+#qqcCard .choice.cond { display: flex; align-items: center; gap: 14px; text-align: left; padding: 10px 40px 10px 10px; }
+#qqcCard .choice.cond:hover { transform: none; }
+#qqcCard .cond-ph { width: 108px; height: 108px; flex: 0 0 108px; border-radius: 12px; object-fit: cover; background: var(--surface-3); }
+#qqcCard .cond-tx { display: block; min-width: 0; }
+#qqcCard .choice.cond .nm { font-size: 16px; }
+#qqcCard .choice.cond .ds { font-size: 13.5px; color: var(--text-2); line-height: 1.35; }
+#qqcCard .cond-px { display: inline-block; margin-top: 6px; font-size: 13px; font-weight: 700; color: var(--accent); }
 #qqcCard .qq-dur { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--text); margin: -6px 0 18px; }
 #qqcCard .qq-dur[hidden] { display: none; }
 #qqcCard .qq-dur::before { content: ""; flex: 0 0 18px; height: 18px; background: var(--accent); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E") center/contain no-repeat; }
@@ -1857,21 +1865,24 @@ header li a[href="#booking"],
   <div class="step" id="step3">
     <h3 class="q-title">What condition is it in?</h3>
     <p class="q-hint">Inside &amp; out. Pet hair is priced on its own, so mention it in the notes.</p>
-    <div class="grid">
-      <div class="choice" data-role="condition" data-value="0" data-label="Pretty Clean" tabindex="0" role="button" aria-pressed="false">
+    <!-- Real before photos from his jobs (Mikey, 2026-12-09: "take the three
+         best"), so people match their car to a picture, not a word. Stacked
+         rows so a photo is big enough to read on a phone. -->
+    <div class="grid cond-grid">
+      <div class="choice cond" data-role="condition" data-value="0" data-label="Pretty Clean" tabindex="0" role="button" aria-pressed="false">
         <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="ic-tile"><svg class="ic"><use href="#sv-clean"/></svg></span>
-        <span class="nm">Pretty Clean</span><span class="ds">Just dusty. Nothing gross</span>
+        <img class="cond-ph" src="/images/cond-clean-240.webp" srcset="/images/cond-clean-240.webp 240w, /images/cond-clean-360.webp 360w" sizes="108px" width="108" height="108" alt="A center console with a little dust on it" loading="lazy" decoding="async" />
+        <span class="cond-tx"><span class="nm">Pretty Clean</span><span class="ds">Just dusty. Nothing gross</span></span>
       </div>
-      <div class="choice" data-role="condition" data-value="30" data-label="Needs Work" tabindex="0" role="button" aria-pressed="false">
+      <div class="choice cond" data-role="condition" data-value="30" data-label="Needs Work" tabindex="0" role="button" aria-pressed="false">
         <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="ic-tile"><svg class="ic"><use href="#sv-work"/></svg></span>
-        <span class="nm">Needs Work</span><span class="ds">Been a while. Crumbs and a few stains</span>
+        <img class="cond-ph" src="/images/cond-work-240.webp" srcset="/images/cond-work-240.webp 240w, /images/cond-work-360.webp 360w" sizes="108px" width="108" height="108" alt="A center console with crumbs and coins in the cupholders" loading="lazy" decoding="async" />
+        <span class="cond-tx"><span class="nm">Needs Work</span><span class="ds">Been a while. Crumbs and a few stains</span><span class="cond-px">+$30</span></span>
       </div>
-      <div class="choice" data-role="condition" data-value="60" data-label="War Zone" tabindex="0" role="button" aria-pressed="false">
+      <div class="choice cond" data-role="condition" data-value="60" data-label="War Zone" tabindex="0" role="button" aria-pressed="false">
         <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
-        <span class="ic-tile"><svg class="ic"><use href="#sv-rough"/></svg></span>
-        <span class="nm">War Zone</span><span class="ds">Spills, trash on the floor, sand in everything</span>
+        <img class="cond-ph" src="/images/cond-rough-240.webp" srcset="/images/cond-rough-240.webp 240w, /images/cond-rough-360.webp 360w" sizes="108px" width="108" height="108" alt="A back seat with spills on it and trash on the floor" loading="lazy" decoding="async" />
+        <span class="cond-tx"><span class="nm">War Zone</span><span class="ds">Spills, trash on the floor, sand in everything</span><span class="cond-px">+$60</span></span>
       </div>
     </div>
     <label class="notes-label" for="qqYmm">A couple of details <span>(optional, but they speed things up)</span></label>
