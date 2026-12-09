@@ -604,6 +604,18 @@ paint correction are next, the same way (`reports/2026-11-16-money-pages-handoff
 What a basic interior includes is the list the old page already promised;
 ask Mikey before adding to it.
 
+## The condition photos (quote calculator, step 3)
+
+Since 2026-12-09 each condition card has a photo (`images/cond-*.webp`) and
+the cards are stacked rows, with no "+$30" / "+$60" on them (Mikey: they'll
+know from the running total). Pretty Clean and Needs Work are his own console
+before shots (`social/photos/console-*-before.jpg`). **War Zone is AI-made**:
+the Pretty Clean console dirtied in Canva at Mikey's suggestion. It shows a
+condition, so it's never captioned, posted or advertised as his work, same
+rule as the headlight hero. Replace it with a real War Zone console shot when
+he has one. The card words come from how customers describe their cars in his
+texts; pet hair stays out of them because it's priced on its own.
+
 ## The headlight page (`/headlights/`)
 
 Built 2026-12-08 for a $300 Meta ads test (`reports/2026-12-08-headlight-meta-ads-plan.md`),
