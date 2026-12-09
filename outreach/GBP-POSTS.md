@@ -1150,3 +1150,49 @@ Cup holders, vents and the console get cleaned on every Interior Detail I do: $2
 
 Tap Book to see your exact price in 60 seconds.
 ```
+
+---
+
+## 43. Week of Dec 13 · Update · Dust on the dash
+
+**Goes up:** 2026-12-16
+**Photo:** `social/photos/subaru-dash-before.jpg` (a Subaru dash and front seats covered in dust, before the detail)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+Dust on the dash is worse in winter. The heater blows it around all day and the low sun shows every speck of it.
+
+1. Dry first. A soft brush or a dry microfiber lifts the dust. A wet cloth on a dusty dash just makes mud in the grain.
+2. A soft detail brush for the vents and the seams around the screen, then wipe right behind it.
+3. Then a lightly damp microfiber with an interior cleaner sprayed on the cloth, not on the dash.
+4. Skip the shiny dressings. They put a glare on the windshield and the dust sticks to them.
+
+Do it once a month and it never builds up like this one.
+
+The dash, vents and console get cleaned on every Interior Detail I do: $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Granite Falls, Arlington or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
+
+---
+
+## 44. Week of Dec 20 · Update · Check under the trunk floor
+
+**Goes up:** 2026-12-20
+**Photo:** `social/photos/wrangler-cargo-before.jpg` (a Jeep Wrangler cargo area with dirt and debris on the mat, before the detail)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+Loading up for the holidays? Lift the trunk floor before the bags go in.
+
+The well under the cargo floor is where water hides in a wet winter. It gets in past worn seals and from wet gear, and since nobody looks under there, it sits all season. That's one of the places a musty smell comes from.
+
+1. Take everything out and lift the floor panel or the spare tire cover.
+2. Water in the well? Soak it up with old towels and leave the hatch open to dry in a garage.
+3. If it keeps coming back after rain, a body shop can find the leak.
+4. Then vacuum the cargo carpet and the corners, and put a cheap plastic bin in for wet boots and snow gear.
+
+The trunk and cargo area are part of the Interior Detail: $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Mill Creek, Everett or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```

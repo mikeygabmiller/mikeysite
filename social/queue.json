@@ -2100,6 +2100,19 @@
   },
   {
     "kind": "gbp",
+    "date": "2026-12-16",
+    "id": "GBP43",
+    "title": "Dust on the dash",
+    "approved": true,
+    "needs_yes": false,
+    "gbp": {
+      "summary": "Dust on the dash is worse in winter. The heater blows it around all day and the low sun shows every speck of it.\n\n1. Dry first. A soft brush or a dry microfiber lifts the dust. A wet cloth on a dusty dash just makes mud in the grain.\n2. A soft detail brush for the vents and the seams around the screen, then wipe right behind it.\n3. Then a lightly damp microfiber with an interior cleaner sprayed on the cloth, not on the dash.\n4. Skip the shiny dressings. They put a glare on the windshield and the dust sticks to them.\n\nDo it once a month and it never builds up like this one.\n\nThe dash, vents and console get cleaned on every Interior Detail I do: $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Granite Falls, Arlington or anywhere else I go.\n\nTap Book to see your exact price in 60 seconds.",
+      "photo": "https://raw.githubusercontent.com/mikeygabmiller/mikeysite/main/social/photos/subaru-dash-before.jpg",
+      "url": "https://mikeysdetailing.com/#booking"
+    }
+  },
+  {
+    "kind": "gbp",
     "date": "2026-12-18",
     "id": "GBP37",
     "title": "Last week for the gift card bonus",
@@ -2109,6 +2122,19 @@
       "summary": "Still need a gift? The gift card bonus runs until Thursday, December 24.\n\nBuy a gift card for an Exterior ($199), Interior ($249) or Full Detail ($369) and I give you a bonus card for your own car: $40, $50 or $75. Neither one expires.\n\nIt's an easy gift for someone who has everything. I come to their driveway, they don't drive anywhere, and they pick the day.\n\nText me and say gift card. The minute you pay I text you a link to their card, ready to print or tuck in a stocking.\n\nTap Book to see the details.",
       "photo": "https://raw.githubusercontent.com/mikeygabmiller/mikeysite/main/social/photos/legacy-blue.jpg",
       "url": "https://mikeysdetailing.com/#gift-cards"
+    }
+  },
+  {
+    "kind": "gbp",
+    "date": "2026-12-20",
+    "id": "GBP44",
+    "title": "Check under the trunk floor",
+    "approved": true,
+    "needs_yes": false,
+    "gbp": {
+      "summary": "Loading up for the holidays? Lift the trunk floor before the bags go in.\n\nThe well under the cargo floor is where water hides in a wet winter. It gets in past worn seals and from wet gear, and since nobody looks under there, it sits all season. That's one of the places a musty smell comes from.\n\n1. Take everything out and lift the floor panel or the spare tire cover.\n2. Water in the well? Soak it up with old towels and leave the hatch open to dry in a garage.\n3. If it keeps coming back after rain, a body shop can find the leak.\n4. Then vacuum the cargo carpet and the corners, and put a cheap plastic bin in for wet boots and snow gear.\n\nThe trunk and cargo area are part of the Interior Detail: $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Mill Creek, Everett or anywhere else I go.\n\nTap Book to see your exact price in 60 seconds.",
+      "photo": "https://raw.githubusercontent.com/mikeygabmiller/mikeysite/main/social/photos/wrangler-cargo-before.jpg",
+      "url": "https://mikeysdetailing.com/#booking"
     }
   },
   {

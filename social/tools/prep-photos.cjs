@@ -106,6 +106,26 @@ const PHOTOS = [
   { album: 'AF1QipNDS04yrpy8RGNhk9CazME0VmaThNOUEmjuuSsB', out: 'rav4-cargo-before.jpg' },
   // Pairs with rav4-cargo-before.jpg.
   { album: 'AF1QipOoMbyWBnJ-UQA8XqJnvSrZiD4uNHzdNm9z2M5-', out: 'rav4-cargo-after.jpg' },
+  // ---- Added 2026-12-09 from the album's second batch ----
+  // Before and after, side by side (leather back seat). The box covers a kids' book.
+  { album: 'AF1QipN1eTvipH84-QrqWuUThCBKlKFak7GeGLuLNKpv', out: 'backseat-leather-before-after.jpg', rel: [[0.07,  0.22,  0.16,  0.2]] },
+  { album: 'AF1QipNwFw-KbUrvHQ5AlevfQuQ1KR0nYGXRbpRotdhi', out: 'kia-interior.jpg' },
+  // Before and after, side by side (rubber floor mat).
+  { album: 'AF1QipNSJuBaLdIv-qd6X33v4YB0R8O6MbnKO7BTki_g', out: 'floor-mat-before-after.jpg' },
+  // Before and after, side by side (console and pink mats).
+  { album: 'AF1QipOKHOgt7IOnwdeorc7ok9TTH-xrWzUQ5qHzBR3E', out: 'console-pink-mats-before-after.jpg' },
+  { album: 'AF1QipO5APjNTiKuHBEIjo60FDVYFIEg0Cjd_6N0QcIF', out: 'cupholder-before.jpg' },
+  // Pairs with wrangler-cargo-after.jpg. The box covers a paper card on the floor.
+  { album: 'AF1QipNlqfbn_GHiOW5zfQS97PIAGWB_FUFIRnS9dx75', out: 'wrangler-cargo-before.jpg', rel: [[0.54,  0.28,  0.11,  0.09]] },
+  // Pairs with wrangler-cargo-before.jpg.
+  { album: 'AF1QipMmZZ8-UbLBZpYG_lFnvHl7HimEVqj2ZlOwjnhW', out: 'wrangler-cargo-after.jpg' },
+  { album: 'AF1QipN61_soJrZwr4BfinucM9AJgDeW4wA3s6QR0x5R', out: 'dog-hair-floor.jpg' },
+  { album: 'AF1QipORGUgjBWCpU6FadG4FG0OJtczu9EpPk1rrKx7o', out: 'truck-floor-before.jpg' },
+  { album: 'AF1QipODls2Iszj_1tAEwNYPwuZyUmWjjJwAWuF20YcC', out: 'subaru-dash-before.jpg' },
+  // The box covers a red truck seen through the windshield, plate included.
+  { album: 'AF1QipOa3i8hBXuYpP5WgttwQSThcqek06OyOIP0ngeV', out: 'ram-interior.jpg', rel: [[0.28,  0,  0.22,  0.11]] },
+  // The box covers a tag hanging from the steering column.
+  { album: 'AF1QipNh_dFTDyKdqHhSjLc82FRe_LCoQawvgSWnwXZ0', out: 'prius-interior.jpg', rel: [[0.18,  0.53,  0.09,  0.14]] },
 ];
 
 // `strong` is for album photos: at 1600px a plate is ten times the pixels it
