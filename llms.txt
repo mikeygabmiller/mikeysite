@@ -67,7 +67,7 @@ out a place is and which served town is closest to it.
 ## Pages
 
 - [Home](https://mikeysdetailing.com/): overview, instant quote calculator, pricing, FAQs.
-- [About Mikey Miller](https://mikeysdetailing.com/about/): who runs the business, experience, full pricing table, service area.
+- [About Mikey's Mobile Detailing](https://mikeysdetailing.com/about/): who runs the business, how it has grown since 2021, what I stand for, full pricing by size, real reviews, service area.
 - [Services](https://mikeysdetailing.com/services/): full service list and what each one includes.
 - [Interior detailing](https://mikeysdetailing.com/services/interior.html): what an interior detail covers.
 - [Exterior detailing](https://mikeysdetailing.com/services/exterior.html): what an exterior detail covers.
