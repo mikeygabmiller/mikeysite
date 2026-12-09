@@ -733,13 +733,17 @@ his 60 latest chats (2026-11-22), and the dashboard's voice stats over 630:
   Lean towards adding; a stale event is the lesser mistake. Not stupid about
   it, though: a quote, a "maybe next month" or a time they haven't agreed to
   isn't a job.
-- **The dashboard can do this itself and isn't connected** (checked
-  2026-12-09: `/api/gcal-setup` says `connected: false`). Bookings → Settings
-  → "Put bookings on my Google Calendar" is a one-time Apps Script setup from
-  his Google account, on a computer. Once it's on, every website booking and
-  every job the texts agree goes on his calendar by itself. Until he does it,
-  sessions add jobs by hand as above. When it's connected, delete any event a
-  session added by hand for a booking it then syncs, or he gets two.
+- **The dashboard puts jobs on his calendar itself** (connected 2026-12-09:
+  his Apps Script, Bookings → Settings → "Put bookings on my Google
+  Calendar"; `/api/gcal-setup` says `connected: true`). Every website booking
+  lands as "❓ NOT CONFIRMED: ..." the moment it comes in, and jobs the texts
+  agree go on from the day board. Two gaps a session still covers by hand:
+  a booking whose day was **changed in the texts** keeps its old date on the
+  calendar (the dashboard has no "move" for a booking; Kimball Hicks's said
+  Dec 26 when the texts settled Dec 28, so the Dec 26 event was deleted and a
+  Dec 28 one added by hand), and "NOT CONFIRMED" stays on a job he confirmed
+  by text. A rerun of "Add my upcoming jobs now" puts a deleted booking event
+  back, so check his calendar after one.
 - Same facts table and no em dashes as everything else. Don't put a price in
   a text he hasn't set; say so outside the box and let him fill it in.
 
