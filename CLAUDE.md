@@ -686,6 +686,26 @@ his 60 latest chats (2026-11-22), and the dashboard's voice stats over 630:
   2026-11-22: he cut the second question out of two drafts in a row). If
   you still need something else, like their town, say so outside the box
   and it goes in the next text.
+- **A confirmation asks nothing** (Mikey, 2026-12-09). When they booked the
+  time themselves, don't ask "does that work for you?": they picked it. No
+  sign-off either ("Thanks for booking!" read as awkward to him). Shape that
+  went out: "Hey, it's Mikey. Got your Full Detail booking for the CX-30,
+  you're all set for Sat, Jan 2 at 8:00 AM. I'll reach out a few days before
+  to confirm the time."
+- **Name the service, not just the car,** in a first text about a booking,
+  so they know what it's about if they've forgotten ("your Full Detail
+  booking for the CX-30").
+- **Don't answer their notes back to them** (Mikey, 2026-12-09). If they
+  wrote "tree sap, it has a ceramic coating", he handles it at the job; the
+  text doesn't promise how. And don't list what's free or included (Rain-Ready
+  extras, add-ons) unless he asks.
+- **Before drafting a website booking's text, check whether they chose a far
+  date themselves.** If `/api/next-openings` had sooner times when they
+  booked (the calculator shows three, then "See more days"), they picked it:
+  leave out any "I may have something sooner" line. Only offer sooner when
+  the far date looks like the first one they were shown.
+- **Warn him that Confirm in Bookings sends its own text.** If he sends a
+  confirmation by hand, tapping Confirm too means a second text.
 - Same facts table and no em dashes as everything else. Don't put a price in
   a text he hasn't set; say so outside the box and let him fill it in.
 
