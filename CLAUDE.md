@@ -610,8 +610,8 @@ Since 2026-12-09 each condition card has a photo (`images/cond-*.webp`) and
 the cards are stacked rows, with no "+$30" / "+$60" on them (Mikey: they'll
 know from the running total). Pretty Clean is his own Kia console
 (`social/photos/console-dusty-before.jpg`). **Needs Work and War Zone are
-AI-made**: that same console dirtied, Needs Work by ChatGPT (Mikey ran the
-prompt, 2026-12-09) and War Zone in Canva, at Mikey's suggestion, so the
+AI-made**: that same console dirtied in ChatGPT (Mikey ran the prompts,
+2026-12-09; no logos: the first War Zone had McDonald's on it), at Mikey's suggestion, so the
 three read as one car getting worse. They show a condition, so they're never
 captioned, posted or advertised as his work and never go in `social/photos/`,
 same rule as the headlight hero. **Image tools:** Canva AI spends Mikey's
