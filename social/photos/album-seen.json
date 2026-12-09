@@ -2,14 +2,23 @@
  "AF1QipM-9278DLoabu2VNEbfhPNcI3RYH7ReqaFid0-W": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipM-bmKJnXuQwo8LW5cifo4hpPg0kZa8QMxC_roe": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
  "AF1QipM0kJ9YlkiL_wN6r335yGOdPz4Tm2PgAvDXh-lq": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
  "AF1QipM0oTw_VRUI2kaa84fLDI7DfwVOtTISL4mYyVQp": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipM19-DzkcXW8t4rSPWZ9uBu5Gub3FSu8DV2tnyM": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipM1wSITcUPKCKzWBekSv7bHWfvn1BpIrdAL5zub": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipM3oJJK6W_xuOpXZQlrGy5Nu3NM_-HIRLxg-k39": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipM4ORuANKEhF_87Ya6EmV0IBvWzpDleu-iancxS": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -17,8 +26,17 @@
  "AF1QipM8Q4rpoGMDj_sGNiOWn9QrlquJ85w_hkvnf5kO": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipM8bldEFFxxqTdv1KGOP0RKelakRlxgCuXDqOwK": {
+  "skipped": "reviewed 2026-12-09; wiring or fuse box, not detailing work"
+ },
  "AF1QipMA6VZhAqVhZhChWBu7sfFeYPVicS3pWOVuorOq": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipMAAudwL2_Wru7rvc7D0egCE6kc9pLgAJhRnG1L": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipMAG4hMrWrLLlhx0R4mbjX-tdvviE7hUX4eRYjJ": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipMBmKh-nkcIOBkSxhYVr4AVYUQrA90OIJ6HPztu": {
   "used": "legacy-blue.jpg"
@@ -26,8 +44,17 @@
  "AF1QipMBuRbz_8KtUdWhwyQ5Fjomr02PUduL4n9ems2-": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipMCNKH5FrmCX-apYIzKV12RvQdJVbUVDP0c-_oC": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipMDLwPUXDlWx_oqwTx9dbC8bbp-PIRXZItIpvLn": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipMDxjwYUOxeZ_tvE6RusmCPhihtqOhnmsVXSAS3": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipMEOrhUKdnC5VKvzZrk26nt4OK6XmzwbiKSc1UN": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipMF4IQdBVV81wgXNNPoI1eixLiPgYqpt1LXKugY": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -47,8 +74,14 @@
  "AF1QipML4wX8I2GXm7qUoVhaoF70SVFDRHVDTBxhYyZu": {
   "skipped": "under 1000px wide"
  },
+ "AF1QipMLzMVus2Gy5Mch5g8qtucMf_xLYTs_3csR8a4e": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipMMI9KMcjPTJhb2c0pwJorIQRxi9cUEshfSYuFZ": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipMMr5S7uia7sYrzIVV4XWHqZZ-fURmgzP95GhqN": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
  },
  "AF1QipMNGoGDeA2krHN4GEh0dN2bH6hSWECTVs2J3d6c": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -65,11 +98,29 @@
  "AF1QipMQMmQ4qu3qGv5SMAuuYFdXgeGLGoUZJQgDKspX": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipMQUtjFcr0bR2CbNJS9iEhq0q7XqXIMNtLNXKBL": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipMRGUWUbhAG4egdtPf-7ArvT1aATluJLAS5aY7y": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipMSHt6RnRRRkw9pAjCeB5mk04_UCs7rGnzzbqcT": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipMSMNZhK-Uc15AxfVvH5q4J6gax1F0yyAWzagBT": {
   "skipped": "under 1000px wide"
  },
+ "AF1QipMTZJgdqT4cwukC805DqwfjP07l9rGSpem2n4w3": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipMTjLNTAMj1BrMHxnHuUSBBs6_iX3qJJFDCLHCs": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipMTy63LK40S_gqAWNvhMzNeI9b7ehEbAIh3z7sc": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipMW3fA0i8Tehb_YwgK6QIBIjHTmnC7lp7CN8XQc": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
  },
  "AF1QipMWv85nko4PZ_65Ufc1cWC8JmpA7M4Ly588uwLh": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -83,14 +134,23 @@
  "AF1QipMZB4hrPsFZcmSn4XpbbrOSUF48ShOnaZonmWYo": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipMZZexnC7p70YBGKykDrYh9bZL1dMF0pHBtJ49h": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipMZcxPMKDLF1PS6xkHAWlcQMDjNCGdZSGmRSCDi": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipMZskmAc9e11c6lJb5Oivg_w7GBybLTC8cNxP--": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipM_QetEqhEKMCaUbXohYFh_wJfcKw6cDZoJzeF4": {
   "used": "escalade-white.jpg"
  },
  "AF1QipM_aHmcN_-Q1K9_DXeBG00KYLOi7VcTH8DqsJT9": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipMaHoBPWtm4ETqE5MzNJre8abPcsiEqdetTNFYU": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
  },
  "AF1QipMb26SjtQNa89TLPfAsd9sBjKjo06gpYY94po9Z": {
   "used": "lexus-interior.jpg"
@@ -101,11 +161,20 @@
  "AF1QipMcUFPtRw8cNYdemXiZ55vMYe8NwEEgxTKPgNSQ": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipMcqlIkW48NaG96uUya6MVSQpDYOSpqywsjBoDs": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipMdiq7cXrom0TrVw6b0u_gavHQ3um4alfXe8P_c": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
  "AF1QipMdx0RkF-eEIjoJeLEKHM42QLNOfqr0_2hI3f-7": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
  "AF1QipMetfQrKhCWtpjJv2x-uEsw6POVbcLt-_7HbH2f": {
   "used": "mach-e-black.jpg"
+ },
+ "AF1QipMfHLwJDwGOOU267ZfaQ3ereiOA1g8dkvyS6VQe": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipMh48nw0dHnsT9IQBRGloYLjkZDTR6Zzqbrxr_M": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -128,11 +197,23 @@
  "AF1QipMlpC33GLqKSfk6QDfk-OpgSRD0aD0GzoaHwZwU": {
   "skipped": "under 1000px wide"
  },
+ "AF1QipMmZZ8-UbLBZpYG_lFnvHl7HimEVqj2ZlOwjnhW": {
+  "used": "wrangler-cargo-after.jpg"
+ },
  "AF1QipMmfKlkQubB9Qs2VEYi8E5R89mBvfXS5EKDyCZe": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
  "AF1QipMpSheYbw2MHURK08OfDNE-DJ67udh8dt8AOGo7": {
   "used": "rav4-prime-silver.jpg"
+ },
+ "AF1QipMpnk1-lE1EtzrS8V6AeHywP15nLA0IJZzaTG_8": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
+ "AF1QipMrhbNdcejKoe9BUUUHVZ1GMor3_YnpoviNTwRe": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipMs1Zne8Vh5FjH62TdXzxkhL8FS9Ky8GngL3k_7": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipMsPD6opDxMK5PZO_Ne5BkyiyepnTOE5pKwYz1H": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -143,8 +224,23 @@
  "AF1QipMtAXjZanwU-YjsHVpvxqlQmzZfv-48Hw9YNcA6": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipMv06RbjbYtasEqCn1FSZfJ20bmXLo_1vdCz3p3": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
+ "AF1QipMxFOfjAwKdzOjIJ1VJbB1xJw-azXo0Ye6mOoYg": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipMxswdhompIMXthgr1y1m6nTnDXU3CDZjQjXHSY": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipMyHt8NLpt5LDUFJK1pZmefmKYb_TNiCiT5GVd_": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipMyR808NPyEmcrIvg96-CNtv-gxHimiWE72X81N": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipMyht-miEh5P_vYCsiToWhuI230kPCzYe7FBQI0": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipMzMlb838iuFHqK-jcbhOzb9gb6sn7StAeouKiY": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -152,14 +248,32 @@
  "AF1QipN0Nuizgd3j_v4BKAY8jjRGsZ7GdZ3rOzhlE80W": {
   "skipped": "under 1000px wide"
  },
+ "AF1QipN17tJHj0fs8lSbLscoKF7EWYvcMi44QMlxpVrw": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipN1eTvipH84-QrqWuUThCBKlKFak7GeGLuLNKpv": {
+  "used": "backseat-leather-before-after.jpg"
+ },
  "AF1QipN1fe6SZqCK0R2C_UfF1nqGCDhx8dyZw3N5l4dS": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipN29KeCsCvc0Hpr8fCOWPXp1CZWpSpVf7kBwujo": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
+ "AF1QipN2V04ZlzFmqBNkAJL84mPnoL6OLYt-_o22MZJB": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipN3J3y-mZB13867Mn4TT4dOPXe5svzYTdOu3AKm": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipN4ZzHiKVLAskNaYt5DrjQdXo28dVbPQtddm7C1": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipN5ojU6GwAZxFs4tbIVuUSjgt8xYR3llHzxvbpt": {
   "skipped": "under 1000px wide"
+ },
+ "AF1QipN61_soJrZwr4BfinucM9AJgDeW4wA3s6QR0x5R": {
+  "used": "dog-hair-floor.jpg"
  },
  "AF1QipN6boxejwN38aKzzQ-DPVsRVRVG6HeBYSmpZouE": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -182,14 +296,29 @@
  "AF1QipNIL_NYVh1P70CZE8LQnb9F4ucEwSlIj3uxEPti": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipNIhrENt8Si1060LufFikGf91Qn17esTLCIKTe8": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipNIqLU5OG_ew77fltmkQiq9OiBVQUeQeYGu41ea": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
  "AF1QipNIrrSaGmDaA4FNIo-PSmoTeKcy4CtiGCUIz_vg": {
   "used": "volvo-interior.jpg"
  },
+ "AF1QipNLKhjvFk31YmcXj_R63MZbCnxgDVbdZyMuTzP_": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipNLxe8HIej4gkRrtxyLJiuUP-bWyYEy6z89P6Nc": {
+  "skipped": "reviewed 2026-12-09; wiring or fuse box, not detailing work"
+ },
+ "AF1QipNMjUWkBO8Hyrzau7KHymsOBmzachyHsciEBZ9v": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipNOD5XvD1fEwW_JXD2EZOPc4EITi9-0cQtLW_ey": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipNP9zRZNdmmwONPRALyfJ_qnxFyBROZz0ztxLlG": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipNPl9j9FIu6pliJHBiTQGtaJosIMkJu_Ch1fd3c": {
   "used": "yukon-white.jpg"
@@ -197,8 +326,20 @@
  "AF1QipNQKNJZxMpN901FwQNSXeXA7D0j-lRQOdj8zX1p": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipNQRmHEs5ZwKvnF9uV6x83AOkzL1dNRpEqY57ku": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipNQqeBIrSFcHHDuVwQAi-PyM1udJAfrwzfpR2x0": {
   "used": "silverado-gray.jpg"
+ },
+ "AF1QipNRK7Mq09uFsQCEdL22aIE9bDdHy7T4seUxrhqe": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipNSJuBaLdIv-qd6X33v4YB0R8O6MbnKO7BTki_g": {
+  "used": "floor-mat-before-after.jpg"
+ },
+ "AF1QipNVpS8BT2pVzX0bbXh2OQkFX3fk9mvZNTpH6ZQm": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipNW6ysnqVcSChrIq24A6EF3B5aKjm4fHQaRCmbB": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -209,14 +350,26 @@
  "AF1QipNZlH_HdlZj2CZ-Nz-4dyHZhZ1WgK220-rVdVTH": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipNZpGSsrJbGC6ARRzD1k-YUUcy01HlEhsZhyzKr": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
  "AF1QipN_96_fcPVgxNQumxlZBw7WgX4ckS-7kgChY2oh": {
   "skipped": "under 1000px wide"
+ },
+ "AF1QipN_GMH-eqPUjAtj3pGrFPpDWCVk8r2M3H8plWek": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipNa3VV_6jVue21gLoJSGgIDC-xlcbGNMVkKGHjx": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
  "AF1QipNadDj1QuB8fNCt6Z7oCSJ-HEWFO_PKZKEsbuGv": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipNbbM4a-seAzrdSnXSCZpFMUnUO1f8QmPLHR6fT": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipNbs9AeCeplux31yn7jdFaSDisiDQPQAR6_phPy": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipNd8dhTJxMG8RfCVmSK9kzcvLIn2Rz8efnzodJA": {
   "skipped": "under 1000px wide"
@@ -230,8 +383,17 @@
  "AF1QipNdvQy1rN80uF-_D6BeEVT7s3AVFHWyul6CGa9y": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipNfsRXgpvvdWriuOHtj5jWuG4d9DjdLrEC2KOnQ": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
+ "AF1QipNh_dFTDyKdqHhSjLc82FRe_LCoQawvgSWnwXZ0": {
+  "used": "prius-interior.jpg"
+ },
  "AF1QipNim_UEW2FxHvH4rH6wYEf6IB4hrCEB-G8JbWgh": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipNjQVblmnN4D3ptduqL_jmANSd0vrUQ8lwOA7cf": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipNjp2BjFjPtXlot0QLLBGbj04zXROwE5U-nvU5f": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -248,11 +410,23 @@
  "AF1QipNllEzcqX3hQvP4PSjp_ghjRrLPJ8iMaqmNKDcL": {
   "used": "wrangler-red.jpg"
  },
+ "AF1QipNlqfbn_GHiOW5zfQS97PIAGWB_FUFIRnS9dx75": {
+  "used": "wrangler-cargo-before.jpg"
+ },
  "AF1QipNmutKJO80Vm8AGIsntCA7UYsPtN0ZyTGvcVzO2": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipNp9UN25XL83qW6utKdAY1-yuXW1V5uIpOz9T2h": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
  "AF1QipNpCMjJr7TZhn0nCVyQvAMzDaIRdrYCdoYTuyLz": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipNpJCZSUxNhWn3bR92HNmyKs_Pk3E-Nx7gCeX_w": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipNpb_ZPnyQDel8LA4WxblW96pGxXXS4LJPlnul5": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipNsibVFbnrGTh5QKurud35cbTQ1SLeoFXuTzgKz": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -260,8 +434,20 @@
  "AF1QipNswPhvaXoX3kCYsqFuYExk9oVcPJOCCreVtLUt": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipNuXK60REQHTE21DkceSxzhOYvHUSrn25HDy_Qs": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipNudcCChUV1mMnSwx1Y_0e5b5r-oe9kiO3mPBoC": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipNvVjuAHntHcmgxDla8qBlUEXm6HFfrHDNFP8Oy": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
+ "AF1QipNwFw-KbUrvHQ5AlevfQuQ1KR0nYGXRbpRotdhi": {
+  "used": "kia-interior.jpg"
+ },
+ "AF1QipNxDavHy8-1XhZB8pmCWlr-io9K3Lsp7254N1Ub": {
+  "skipped": "reviewed 2026-12-09; wiring or fuse box, not detailing work"
  },
  "AF1QipNzUIGX_rERbncMZ7ZNI6hhAjnxf5KeSCutLEy-": {
   "used": "corolla-gravel.jpg"
@@ -275,11 +461,23 @@
  "AF1QipO0BWO1W3_oCuchDEi9MbcjiSbpKFHoSFb6tNPM": {
   "used": "explorer-garage.jpg"
  },
+ "AF1QipO17mZUplEGqDT0wULKgofU6unxNUmeYXgFM0QW": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
+ "AF1QipO37nrt5FgbKh3V2SvK5HoiTPmYf0kkIwqAfzXG": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipO3Cb8H2bnuCJCv3L9G_p4eHtghXRKA6GiAsfYm": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipO3Z7CgEIcON8CFm3twoVoi27zv23IgkCqfRhCA": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipO3f6hSz4yf8In0BQF3PZAlBTNvRAZ4J6R6TJNe": {
   "used": "grand-cherokee-black.jpg"
+ },
+ "AF1QipO5APjNTiKuHBEIjo60FDVYFIEg0Cjd_6N0QcIF": {
+  "used": "cupholder-before.jpg"
  },
  "AF1QipO6AvMWGxDcEfROw9Xl730WqMFeiDKbFg7_Gyy6": {
   "used": "foam-sedan.jpg"
@@ -293,17 +491,53 @@
  "AF1QipO7x5bzCAYDRPuveTUrMrXt2NZ0WHOCZH8zhJ_-": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipO8-QF9XiNStbWsuOVg82rDDiV2JjmVCs4J9gu6": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipO8Fj1VqaKNtmWxsjdciKAstvkjGDeI4mV2muJ7": {
   "used": "blazer-ev-white.jpg"
+ },
+ "AF1QipO8yHTE7QM4i12s_ZH9ljV_bsF345YqUf3wJ1Va": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipOBwhp6mRwTb51QmNDzqH20jj9cQMuwZVm1qz1r": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipOCBns2q1hcdILmYz4r-h3FQP-EZhlBaReEfOgR": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipOCwKtoRxOAuTRxuM-Ul_F4qhy3r56DTdlsa3_D": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipODa2XyI9iRh4KplNZUFFdQABb0k-g4tlF-RHQ5": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipODls2Iszj_1tAEwNYPwuZyUmWjjJwAWuF20YcC": {
+  "used": "subaru-dash-before.jpg"
  },
  "AF1QipOEDEOWMUQgRh_N7wxBQr3xn5F8poJsawkLBAoi": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipOFyH0kR1RBi4lZQ8pj_GMjPgq7VRSol77Tt0UO": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipOGUlpCtsP9nuAl-T0Yo7RFWPsc-7UctCYX4VWw": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipOH8dpKp-GLCMapYZlGHRyRkA1WEtmQh7fZQTCT": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipOI0WKz5AsD33whC1cpXrCq_Ku4Q_B7tVON4x0E": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipOI7LOp1CR84BNg-cNebszJ5YkfSPZhG7GI2n_j": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipOKHOgt7IOnwdeorc7ok9TTH-xrWzUQ5qHzBR3E": {
+  "used": "console-pink-mats-before-after.jpg"
+ },
+ "AF1QipON7cGP6xGWDx6uqFadsFRI6ktDjwNMrZA1HNwT": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipON88Q4V4CfVH0Soa6WTYRkgTfkDOfLx4d9prZ6": {
   "skipped": "under 1000px wide"
@@ -311,14 +545,26 @@
  "AF1QipONqiCjGapTMo9dGhS52XbVqeqWzxVzhfWVHaSB": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipOPlhyLOGof7VHqzFFTdWHB_6gmDtrAPQ9I6pId": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipOQRSGWHIrlM9u5uiGJyjWWq4KwU5Po8rLwiMpt": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipOQ_z0sRswJyzk1M5N13A9_LBaDk2h57rCGQDeY": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipORGUgjBWCpU6FadG4FG0OJtczu9EpPk1rrKx7o": {
+  "used": "truck-floor-before.jpg"
  },
  "AF1QipORb_jN0KGvLuioE4fh0UN1zt-6Pgm5YJlQjKKk": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
  "AF1QipORj2ZhmZBT1e8_5OZaUAQnudSDNpgStxILpnCD": {
   "skipped": "under 1000px wide"
+ },
+ "AF1QipOSOIOl_CURoZs-B3jlll7a5zbXLgEUJBw2uibQ": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipOSUdAWo3LM6-0cOjsBD2XEISYbQCzdIE3cTqHU": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -341,14 +587,41 @@
  "AF1QipOWFPjPW1e6sfvWmTE_LwVATtgAgYMBi-bJ2ege": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipOXOG2fU3OUod9YNGBwm2a6g3Upw9LJYH8LpbXS": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipOZoCaI_dbyHHsBcxnWpSzIDmMy8nZUVYDo9vpB": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipO_eai3RFgzUKzFFBmdaW3r3dv3qPsZ3k6y_7XS": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipOa3i8hBXuYpP5WgttwQSThcqek06OyOIP0ngeV": {
+  "used": "ram-interior.jpg"
  },
  "AF1QipOaUQa0Cj_Q7mzI8_BWCLTSyGku7M21AdsItOTE": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipOaVclNaqSIKWSF5MNrfSvAFQvzoHGvchCYabox": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipOcGfw9hNdNpReGgA6mEiCmZuBWoeOSp0AbJ6Lx": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipOcX0gl4PUZmDHnAU3k9-OWYEZeAR7hPxIta5zg": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipOdKQT4v2Skt39dp6VhQyiNa5LK4Qi404Ub_yPG": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipOdbtGTwgfWyHNvQ4iWcroEP7wm4k1dB1m3vtbb": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipOfkbIQ6zcxo4UmvXeIlxNQDA--SassVrtMEnyb": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipOg0O0ualIohMj4B_vWQjl56XJUUxytOIdTbONi": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipOg_VAVubVz_sk2tbhHKtdmqSAVWfFrcrqQJ7o_": {
   "used": "superduty-black.jpg"
@@ -356,8 +629,17 @@
  "AF1QipOguOLCtNdU66eEVsG5eetkR0Mo1HWH7Baai1qF": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipOi9GhQ7K-PsGhr4k1WFo3rC0iVVyYNz10ULZm9": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipOmLcTGS4QMyGfNKZyQNQXxIO1KvZmK872rjGoR": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipOmWLE4h872kacVNDGKOaIbII_qjtfkDaW4VIbs": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipOn0jG_qTAXR1zS8h2V08k8jUKZvhYF1InWZPQI": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipOoMbyWBnJ-UQA8XqJnvSrZiD4uNHzdNm9z2M5-": {
   "used": "rav4-cargo-after.jpg"
@@ -368,11 +650,17 @@
  "AF1QipOrVr2Be_R0SriQvHEnV_xASMz8Kc4FviV59l7Y": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipOrmbXjRBE-xbj4njkmyERTd5GC2gqKpE_uKLLf": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipOu0SU7HghF3iihpHLT4hwew1szkMAhY9xZ9R88": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
  "AF1QipOu31vUlk6lg68_lK9bGQuSkxMfkqm2HOTLLxPd": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipOuGFgHJRAxUAGneV6t3gkDsknP7vEUW3BqETLY": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipOuShQVgNGwluU57SzXy5kVQQx1dsnxD89rrmdF": {
   "used": "ram-white-side.jpg"
@@ -382,6 +670,9 @@
  },
  "AF1QipOueM6jKzrbc1F6uVqsKLrxvNxIJnRmKHoIt6JV": {
   "used": "accord-wash.jpg"
+ },
+ "AF1QipOvPOeME_ixN2RAf22wj7AxA4SjifTRMEr0P5HL": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipOvVhrv69r7bfEa-mhfPNxUEK5ckTv6vM4WbtLK": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -398,6 +689,9 @@
  "AF1QipOzltOpEwwLD_35GWMDdNSqyZT7KhBLUPHKLMO-": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipP-tKowQr_qDqKbV-m9gEP9zB4Z2QsEI3PtZIJH": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipP1C9HirKqyEtr5U5c3N5_Iy2jzDA2X5fO1EQVn": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
@@ -407,11 +701,20 @@
  "AF1QipP2SYsJEbDWKDDj_4f63_6ASjbFVLmp6TylJQ0Z": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipP2bKY61SMYmUoGS0sCGsvh1TuHflcyHEjQnvd5": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
+ "AF1QipP2qfc05Jz1fjftrkIhgvQWgq-E9AInhCXfaBQE": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipP47WdNPf2OOwpDxKD4vKACgLBN8NXpleY32TyM": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
  "AF1QipP8JoqLpixvm8gXGog3Vr_FNiTvw2Bd7ZH5V_fQ": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipP8ig66Ms9g0DhCz-a6OcvAwZagKbJzxnJaqSUF": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipPCRtIk1GHnlHiGiSoWgG0swy76Ww7BGlW4CpSU": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -424,6 +727,15 @@
  },
  "AF1QipPFFiBRcdZzhtAYKKOefP74E5GdFtM5OSQSNCm4": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipPHTVGRP1VciGSOl4z2VyzuD6zxEoDFkDYJ4YhN": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPHp_BRfV0HtgGIFuuthguVSkgammhGOAwviOhU": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPI4DGbt4Fsd3jZbj5QOswhXhzSbhAutjqbx2zJ": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipPJVV3xsB0wEeql_sQ94TarYCwo0MTTdUgCrnCj": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -440,8 +752,29 @@
  "AF1QipPKQqR46pUFLQdvUte7v9XDPLIYuScNECZ0-NQC": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipPLl9xPwT-c03o7XYRuxQcVHNVY8Tgsa2nnakHu": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPM5kcaL7Q_gR35yZemUAzt2uqlChdEYMXC2qPr": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPOrkHcFzHhHXrKIMMZwzhkvgYKkYicUa2Y93X3": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
+ "AF1QipPPwcEecpdBooQ0c1Rw08baJaSxP4nSmsG7wyX_": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPQXjBZaxETgV-xc8QRlDqwsZpY-HTn75uegdoQ": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPQhQDp72ETJoNCBGWqwjHTL7XCQF8dfmSFPwZn": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipPQig-BE75Cb716vJiiAviX-Vde9Wz-AJ7gx3w3": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipPRBlQvYJIr_mUnrd8Lic8Sr5B7qgwm_vhBAMO0": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipPRKaGOx9Fdqu-mNg6Ddmjxa14gLONE3HRwZGMc": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -451,6 +784,18 @@
  },
  "AF1QipPV_9IdsNZ_9MjCk8xPeriXrX9_QrB3ErotXJP3": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipPYoGw0Nt4daubi6F3e9jnKeYDhcS4Gu1s4TjDu": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPb-jbsCjLgLmL1zs7niKx-t6gWsG5n70UY5tMr": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPbUq304Cr94igUpY10pwov7rQrCLvPZ8waQJea": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPcVdY78diG8G57Odg4f5_GsNe-xXt5kIDlimEy": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipPdAD4v2CZxqfwkp_vtrg4XJqFkgWVc0QuDxX0T": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -467,6 +812,9 @@
  "AF1QipPeH9wjzOBb-sa0n1EnoF89Gd66LxK8ShUCtilS": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipPhgO653qwiGDElpsLk3Y9Lk4AOUDvAtmf-Q_Zp": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipPhsP5sJ3u5nOlz1tt5-NIeQHH0eNYCd1KnPIqL": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
@@ -476,11 +824,23 @@
  "AF1QipPiRZk2H31jIrVPm6kVEWjyy3qmzB2DtKwjWRkw": {
   "used": "wrangler-interior.jpg"
  },
+ "AF1QipPj6GpNlSSPvn-DHDZ7kuA7B_cJ1f4pgusy4RnG": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipPjBTI6WkyXGxTvcXl6aIlCExt8c3UshWrRAxR4": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipPjIMwB6OQ0o9ZmjHwLyc7YyqR3TzQeUnqumX1z": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipPk7PzEFBPJHGy6piHCdrHb6rJjhGa_THbqv_3H": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipPkcgHZDhiiy1sLpuM7W2TBtereui60vMeU_Olv": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
+ "AF1QipPkowJdbiiitmsb0z6pRsnc_NeB_Wk6nrzBQmEW": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
  },
  "AF1QipPn4A11_5Jkc0NIOxI_pk8IwRgH_QN5U0316Xo9": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
@@ -497,19 +857,64 @@
  "AF1QipPotYc1gOpXehPZJ6vTJUY6yq3SIR1-szZkLSmt": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipPpkI-ivg-IIqCDSZVUPq-LZhwIUFIKLD2cCQC7": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipPpu6NmEOLfeCalFivamBNKab-rUSQvApxVHWbg": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipPqi2AKUdQEDrAJbg6yGeJtjWUwlZQxSk5tT0wB": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPrAlxpZ7wHIKEbjnDWu8IvC3aWlArRkOvkW4hS": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  },
  "AF1QipPrEca2NDGzPoUCKlaukB6mmlgAb2hibiEClu8c": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipPrJ3zHuwAlxUdAsqd4R5CiESfnsEJ6qKXDBHxO": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPsDKX5lj6lfgxXLJGbrTSnynoey3SnmEkq_2At": {
+  "skipped": "reviewed 2026-12-09; wiring or fuse box, not detailing work"
+ },
+ "AF1QipPtb_au2iOav6Yq-wtH2gKKdfFHShVR6TIQjmCA": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPuit3hBxoMYfdxuvBA48CMUMA7c7lupHPR8wvQ": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
  "AF1QipPukwT_wnFvzl3b_k3hAplK8EnPiu7UqnIC3n4x": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
+ },
+ "AF1QipPvREhk2aBoOmvkLtZtxc99SueJC6ZTBNFFW92L": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
  },
  "AF1QipPvUXziWGGfX8iwtVXgCohM3yvji44abVr5usb3": {
   "skipped": "reviewed 2026-10-09; not in the first batch (tall, a near-duplicate angle, or weaker)"
  },
+ "AF1QipPvco53Dli6ThkKOqZtZmDtZEfyJQs0ctXgSskm": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPvuB6CH-KuNy38tbiqcyY6Xb1DAaojIDB94AaY": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPwVyVjcRgaAJTWhgvfjLBh4xRloQfhcZ4quTUN": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPwWxvvETWKEKXz5edffbL2CCdptnoM9OfnlQ7e": {
+  "skipped": "reviewed 2026-12-09; wiring or fuse box, not detailing work"
+ },
+ "AF1QipPwdjFsh05mxyqPCsuyV21kSW0aFodGZbFdgGY0": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
+ },
+ "AF1QipPz9WPGF6-MXncOyg2GO7qhX066x-aexlmST_J4": {
+  "skipped": "reviewed 2026-12-09; near-duplicate angle, blurry or weaker shot"
+ },
  "AF1QipPzLH2kFKllMKQeCPA9VDeIdEa8b__FaCN5XILH": {
   "used": "escalade-interior.jpg"
+ },
+ "AF1QipPzOaBvAokaBpIISMftoZSGJuvVonQ8OzI9RU15": {
+  "skipped": "reviewed 2026-12-09; tall or under 1000px wide"
  }
 }
