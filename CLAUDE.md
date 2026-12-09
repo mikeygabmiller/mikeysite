@@ -704,8 +704,30 @@ his 60 latest chats (2026-11-22), and the dashboard's voice stats over 630:
   booked (the calculator shows three, then "See more days"), they picked it:
   leave out any "I may have something sooner" line. Only offer sooner when
   the far date looks like the first one they were shown.
-- **Warn him that Confirm in Bookings sends its own text.** If he sends a
-  confirmation by hand, tapping Confirm too means a second text.
+- **He never taps Confirm in the dashboard** (Mikey, 2026-12-09: "anything
+  that requires me pushing a button in the dashboard just isn't going to
+  happen. I use it for texting and checking details"). He confirms by text.
+  So don't hand him a dashboard step as the fix for anything; build it to
+  happen on its own or do it yourself. (Confirm also sends its own text, so
+  tapping it after a hand-sent confirmation would double-text them.)
+- **A confirmed job goes on his Google Calendar, every time, without being
+  asked** (Mikey, 2026-12-09: "it's much worse for something that I planned
+  to not go on my calendar than for something that's already been
+  rescheduled to still be on my calendar"). When you send a confirmation, or
+  read texts where a day and time were agreed, check his calendar for that
+  day (Google Calendar connector) and add the job if it's missing: title
+  "Full Detail: Name (car)", the address, the longest job time from the facts
+  table, marked busy, and the details and their notes in the description.
+  Lean towards adding; a stale event is the lesser mistake. Not stupid about
+  it, though: a quote, a "maybe next month" or a time they haven't agreed to
+  isn't a job.
+- **The dashboard can do this itself and isn't connected** (checked
+  2026-12-09: `/api/gcal-setup` says `connected: false`). Bookings → Settings
+  → "Put bookings on my Google Calendar" is a one-time Apps Script setup from
+  his Google account, on a computer. Once it's on, every website booking and
+  every job the texts agree goes on his calendar by itself. Until he does it,
+  sessions add jobs by hand as above. When it's connected, delete any event a
+  session added by hand for a booking it then syncs, or he gets two.
 - Same facts table and no em dashes as everything else. Don't put a price in
   a text he hasn't set; say so outside the box and let him fill it in.
 
