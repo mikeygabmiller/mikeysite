@@ -579,8 +579,29 @@ UNBACKED = [
      "a schedule claim: copy says weekday afternoons and Saturdays, never same day"),
     (re.compile(r"\b\d+\+ years\b|\byears exp\b|\b\d+ years of experience\b", re.I),
      "a count of years: the fact is detailing since 2021"),
-    (re.compile(r"nobody else (?:does|do|comes)|there aren.t many detail shops|if it got (?:dirty|muddy|scratched) in", re.I),
+    (re.compile(r"nobody else (?:does|do|comes)|there aren.t (?:many|a lot of) detail shops|if it got (?:dirty|muddy|scratched) in", re.I),
      "template copy that reads as machine-written"),
+    # 2026-12-09, the third pass (Mikey: "go through everything"): "photos sent
+    # when I'm done" and "before/after every job" on ten pages (he didn't
+    # confirm it), "usually five minutes from your driveway" (Arlington and
+    # Bothell are half an hour), "out of my own rig" (his car is a 2005 Accord),
+    # "until you're grinning" / "makes you smile" (narrating the customer),
+    # eleven "tell me which days suit you and I'll send you the next openings"
+    # (the calculator shows the openings), an "engine bay" add-on that isn't in
+    # the price book, and an Exterior with a clay bar and wax (it's a spray
+    # sealant; ceramic wax is a $20 extra, Mikey 2026-12-09).
+    (re.compile(r"photos sent when|before/after every (?:time|job)|text you photos", re.I),
+     "a promise Mikey didn't confirm: he texts when he's done, not photos every time"),
+    (re.compile(r"usually five minutes from your driveway|my own rig|mobile (?:detailing )?rig\b|my rig\b", re.I),
+     "not backed: he's based in Snohomish (Arlington and Bothell are half an hour) and drives a 2005 Accord"),
+    (re.compile(r"you'?re grinning|makes you smile", re.I),
+     "narrating the customer's emotions: say what happens in the driveway"),
+    (re.compile(r"send you the next openings|really flexible", re.I),
+     "stale booking copy: the quote tool shows his real openings, weekday afternoons and Saturdays"),
+    (re.compile(r"engine bay", re.I),
+     "an add-on that isn't in the price book or the calculator"),
+    (re.compile(r"clay bar,? (?:and )?(?:wax|treatment)|clay bar, wax or sealant|upholstery shampoo|shampoo on fabric", re.I),
+     "more than the price book includes: Exterior is a spray sealant, carpet shampoo is a $20 extra"),
 ]
 for rel, text in copies.items():
     if rel.startswith(NOT_MIKEY):

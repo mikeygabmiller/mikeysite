@@ -63,11 +63,11 @@ CITIES = {
 # the stale numbers found only in services/* schema are corrected to match.
 CORE_SERVICES = [
     ("Interior Detail", "Interior Car Detailing", 249, 329,
-     "Deep vacuum, steam clean, upholstery shampoo, leather cleaning and conditioning, "
-     "plastics dressed, interior glass, deodorised."),
+     "Full vacuum, steam on the seats and carpet, leather cleaned, dash, console, door panels, "
+     "vents and cup holders, floor mats, inside glass and door jambs."),
     ("Exterior Detail", "Exterior Car Detailing", 199, 279,
-     "Hand wash, decontamination, clay bar, wheels and tires, exterior glass, "
-     "wax or sealant applied to the paint."),
+     "Hand wash and dry, wheels and tires, exterior glass, door jambs "
+     "and a spray sealant on the paint."),
     ("Full Detail", "Full Car Detailing", 369, 449,
      "Interior and exterior combined. The complete service, inside and out."),
 ]
