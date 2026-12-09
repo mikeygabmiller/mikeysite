@@ -1570,6 +1570,9 @@ header li a[href="#booking"],
 #qqcCard .choice.sel { border-color: var(--accent); background: rgba(var(--accent-rgb), .08); box-shadow: 0 8px 22px -10px var(--accent); }
 #qqcCard .choice .nm { display: block; font-size: 14px; font-weight: 600; letter-spacing: -0.01em; }
 #qqcCard .choice .ds { display: block; font-size: 11.5px; color: var(--text-3); margin-top: 4px; line-height: 1.3; }
+#qqcCard .qq-dur { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--text); margin: -6px 0 18px; }
+#qqcCard .qq-dur[hidden] { display: none; }
+#qqcCard .qq-dur::before { content: ""; flex: 0 0 18px; height: 18px; background: var(--accent); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E") center/contain no-repeat; }
 
 #qqcCard .badge { position: absolute; top: 9px; right: 9px; width: 21px; height: 21px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; opacity: 0; transform: scale(.4); transition: opacity .25s ease, transform .3s cubic-bezier(.34,1.5,.64,1); }
 #qqcCard .badge svg { width: 12px; height: 12px; }
@@ -1853,22 +1856,22 @@ header li a[href="#booking"],
   <!-- STEP 3: CONDITION + NOTES -->
   <div class="step" id="step3">
     <h3 class="q-title">What condition is it in?</h3>
-    <p class="q-hint">Overall, inside &amp; out. Just helps me prep the right way.</p>
+    <p class="q-hint">Overall, inside &amp; out. Pick the one that sounds most like it.</p>
     <div class="grid">
       <div class="choice" data-role="condition" data-value="0" data-label="Pretty Clean" tabindex="0" role="button" aria-pressed="false">
         <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
         <span class="ic-tile"><svg class="ic"><use href="#sv-clean"/></svg></span>
-        <span class="nm">Pretty Clean</span><span class="ds">Well kept</span>
+        <span class="nm">Pretty Clean</span><span class="ds">Normal dust and crumbs</span>
       </div>
       <div class="choice" data-role="condition" data-value="30" data-label="Needs Work" tabindex="0" role="button" aria-pressed="false">
         <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
         <span class="ic-tile"><svg class="ic"><use href="#sv-work"/></svg></span>
-        <span class="nm">Needs Work</span><span class="ds">Overdue</span>
+        <span class="nm">Needs Work</span><span class="ds">Stains, sand, some pet hair</span>
       </div>
       <div class="choice" data-role="condition" data-value="60" data-label="War Zone" tabindex="0" role="button" aria-pressed="false">
         <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
         <span class="ic-tile"><svg class="ic"><use href="#sv-rough"/></svg></span>
-        <span class="nm">War Zone</span><span class="ds">Really rough</span>
+        <span class="nm">War Zone</span><span class="ds">Pet hair everywhere, trash, mold or a smell</span>
       </div>
     </div>
     <label class="notes-label" for="qqYmm">A couple of details <span>(optional, but they speed things up)</span></label>
@@ -2036,7 +2039,7 @@ header li a[href="#booking"],
     #qqcCard .qq-street-hint{font-size:12.5px;color:var(--text-3);margin:-3px 4px 2px;line-height:1.45;}
   </style>
   <div class="step" id="step5">
-    <h3 class="q-title" style="text-align:center;">Your estimate</h3>
+    <h3 class="q-title" style="text-align:center;" id="qqPriceTitle">Your estimate</h3>
     <div class="amount" id="qqAmount">$0</div>
     <!-- Guarantee, place 2 of 4 (CLAUDE.md): here, where people hesitate, not on
          the success screen after they've decided. -->
@@ -2106,6 +2109,7 @@ header li a[href="#booking"],
   <div class="step" id="step7">
     <h3 class="q-title">Pick a time</h3>
     <p class="q-hint" id="qqTimeHint">I come to you. Tap the time you want and I&rsquo;ll hold it while I text you to confirm.</p>
+    <p class="qq-dur" id="qqDur" hidden></p>
     <div class="qq-hol" id="qqHoliday" style="display:none;"></div>
     <div class="qq-opens-msg" id="qqOpensMsg" style="display:none;"></div>
     <div class="qq-opens" id="qqOpens"></div>
@@ -2481,6 +2485,19 @@ header li a[href="#booking"],
     if (S.condition) total += S.condition.value;
     S.notes = collectNotes();
     S.total = total; S.items = items;
+    // Say their car back to them (Mikey, 2026-12-09, after Safelite's flow),
+    // only when they typed one. textContent, so whatever they typed stays text.
+    var pt = $('qqPriceTitle'), ymmT = val('qqYmm').replace(/\s+/g, ' ').trim();
+    if (pt) pt.textContent = ymmT ? 'Your estimate for the ' + (ymmT.length > 40 ? ymmT.slice(0, 40).trim() : ymmT) : 'Your estimate';
+    // How long he'll be there, on the time picker: the facts table's numbers
+    // (CLAUDE.md), never the calendar's longest times.
+    var dur = $('qqDur'), svcK = bkService(), dTxt = '';
+    if (svcK === 'full') dTxt = 'A Full Detail takes 3–5 hours.';
+    else if (svcK === 'interior') dTxt = (S.condition && S.condition.value > 0)
+      ? 'An interior like this takes 2–4 hours, depending on stains and pet hair.'
+      : 'A basic interior takes about 90 minutes.';
+    else if (svcK === 'exterior') dTxt = 'An exterior takes about 1–2 hours.';
+    if (dur){ dur.textContent = dTxt; dur.hidden = !dTxt; }
 
     // Vehicle size and condition are priced into the service line rather than
     // itemised as "+$40 / +$30" surcharges, Mikey's call, and it's how a normal
