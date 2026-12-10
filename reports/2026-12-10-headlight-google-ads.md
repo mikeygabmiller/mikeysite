@@ -5,9 +5,28 @@ restoration only, set up so it doesn't pay for do-it-yourselfers. Background:
 winter quarter classes until 2 PM Mon to Wed, and detailing is too draining
 alongside school, so short fixed-price jobs like headlights fill those days.
 
-No session can build it: Windsor has no Google Ads connection and Zapier's
-Google Ads app can't create campaigns. Mikey builds it in Google Ads (about
-20 minutes) from this sheet, or Muse does with Mikey signing in himself.
+**Built and live 2026-12-10** through Windsor's Google Ads connection (Mikey
+connected it that day), with Mikey's yes to each spend step. Account
+862-091-0274, campaign `Headlights - Search - 2026` id **24617158757**, ad
+group `Headlight restoration` id 202928285019, ad 834234804181. Started at
+once (Mikey: "push play"), not on Jan 2.
+
+- **No call button** (Mikey, 2026-12-10: "I don't really want to be called"):
+  every click goes to the site. The call asset was removed from the campaign;
+  the account has none of its own. Google's automated call assets can only be
+  turned off in the Google Ads UI (Mikey's step).
+- **Its own sitelinks, callouts and snippet** so the account-wide ones don't
+  show on it: "Text Me a Photo" (the page's form, tagged google), "Read My
+  Google Reviews" (`/reviews/`), callouts "Pay After You See Them", "Done in
+  Your Driveway", "No Travel Fee", "5.0 Stars on Google", and "Service
+  catalog: Sanding, Polishing, UV Seal".
+- **The account-wide extras are broken** and still show on the detailing
+  campaign: four GBP sitelinks (GBP has a call button), "Priceing" and
+  "Before/After photos" to `mikeysdetailingservice.com`, which doesn't load,
+  "Afforable" in the snippet and the callout "Book Fast – Fills Quickly" (a
+  retired scarcity claim). Left alone until Mikey says to fix them.
+- **The headlight page still has "Call (425) 600-7897" buttons.** Mikey:
+  don't remove anything from the site for now.
 
 ## What to expect (read before judging it)
 
@@ -34,7 +53,7 @@ Google Ads app can't create campaigns. Mikey builds it in Google Ads (about
 | Budget | **$8 a day** | At most about $240 a month, less in January because searches are few |
 | Bidding | **Maximize clicks, max CPC limit $3.50** | No headlight conversion history yet for Maximize conversions to learn from |
 | Ad schedule | All day | The form works at night; he texts back |
-| Dates | Start now. **Pause Dec 23 to Jan 2** (holidays off) | A lead he can't book goes cold |
+| Dates | Live since 2026-12-10. Pause Dec 23 to Jan 2 if he wants (holidays off) | A lead he can't book goes cold |
 | Auto-apply recommendations | **Off** | Google's auto-applied changes broke the detailing campaign in October |
 
 ## Keywords (one ad group, `Headlight restoration`)
@@ -178,7 +197,7 @@ Not a kit job. Done at your house, both headlights, one price: $129.
 Every line is backed by `PRICING.md` (headlights $129), the facts table (pay
 after, 5.0 on Google, no travel fee) or the headlight page. No em dashes.
 
-**Call asset:** (425) 600-7897. Never any of the old numbers in the facts table.
+**No call asset** (see above). If one is ever added: (425) 600-7897, never any of the old numbers in the facts table.
 
 ## Tracking
 

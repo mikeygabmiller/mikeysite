@@ -638,6 +638,15 @@ never a question about where the haze is (Mikey: "they would know"). It
 posts to `/submit` with no total and `smsConsent:false`. Why each piece is there:
 `reports/2026-12-08-headlight-landing-research.md`.
 
+**Its Google search campaign is live** (2026-12-10, Mikey: winter quarter
+classes until 2 PM Mon to Wed make detailing too draining, so short fixed-price
+headlight jobs fill those days). `Headlights - Search - 2026`, $8 a day,
+$3.50 click cap, the seven ad towns, phrase and exact keywords, 61 DIY and
+wrong-job negatives. **No call button on it** (Mikey: "I don't really want
+to be called"): every click goes to the site. Built through Windsor's
+Google Ads connection; settings, ids and the keep-or-stop rules are in
+`reports/2026-12-10-headlight-google-ads.md`.
+
 ## The ceramic coating page
 
 Rebuilt 2026-11-07 to the homepage's standard (Mikey: "as well built as my home
