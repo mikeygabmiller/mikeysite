@@ -2152,6 +2152,45 @@
   },
   {
     "kind": "gbp",
+    "date": "2026-12-23",
+    "id": "GBP45",
+    "title": "A little cleanup kit for the holiday drive",
+    "approved": true,
+    "needs_yes": false,
+    "gbp": {
+      "summary": "Driving to family this week? Five cheap things I'd throw in the car before you leave. They save a lot of cleanup.\n\n1. A plastic grocery bag hung on the back of a seat for trash. Wrappers go in it, not in the door pockets.\n2. Two microfiber towels. One for spills, one for the inside of the windshield when it fogs.\n3. A roll of paper towels for the bigger messes.\n4. A gallon zip bag for anything wet or sticky, so it doesn't sit on the seat.\n5. An old towel or blanket on the back seat if the dog is coming.\n\nEmpty the trash bag at every stop and the car comes home the way it left.\n\nIf it doesn't, the Interior Detail is $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Snohomish, Lake Stevens or anywhere else I go.\n\nTap Book to see your exact price in 60 seconds.",
+      "photo": "https://raw.githubusercontent.com/mikeygabmiller/mikeysite/main/social/photos/kia-interior.jpg",
+      "url": "https://mikeysdetailing.com/#booking"
+    }
+  },
+  {
+    "kind": "gbp",
+    "date": "2026-12-25",
+    "id": "GBP46",
+    "title": "Slime and play-doh on the seats",
+    "approved": true,
+    "needs_yes": false,
+    "gbp": {
+      "summary": "Merry Christmas. If slime or play-doh was under the tree, it'll be in the back seat by New Year's. Here's what to do when it lands there.\n\n1. Don't rub it. That pushes it down into the fabric.\n2. Let play-doh dry hard, then break it up and vacuum it out.\n3. For slime, hold an ice cube in a bag on it until it firms up, then lift off as much as you can with a plastic card.\n4. On cloth, blot what's left with a little warm water and a drop of dish soap. Test it on a hidden spot first.\n5. On leather, wipe it right away with a damp microfiber and dry it. No vinegar or harsh cleaners on leather.\n\nIf it's already ground in, that's what my steamer and extractor are for. No judgment at all. I've seen everything.\n\nThe Interior Detail is $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row, in Everett, Mukilteo or anywhere else I go. Tap Book to see your exact price.",
+      "photo": "https://raw.githubusercontent.com/mikeygabmiller/mikeysite/main/social/photos/backseat-leather-before-after.jpg",
+      "url": "https://mikeysdetailing.com/#booking"
+    }
+  },
+  {
+    "kind": "gbp",
+    "date": "2026-12-27",
+    "id": "GBP47",
+    "title": "The white rings on your carpet",
+    "approved": true,
+    "needs_yes": false,
+    "gbp": {
+      "summary": "Back from a holiday trip over the pass? Look at the carpet by the pedals. Those chalky white rings are de-icer that came in on everyone's boots.\n\nLeft alone, it dries into a crust that grinds into the carpet every time a wet shoe lands on it.\n\n1. Vacuum first, slowly, to get the dry grit out.\n2. Mix warm water with a little white vinegar, about one part vinegar to two parts water.\n3. Dab it on with a cloth, let it sit a couple of minutes, then blot it up with a dry towel. Don't soak the carpet.\n4. Let it dry with the doors open, and put rubber mats back in for the rest of winter.\n\nIf the rings keep coming back, the de-icer is down in the padding, and that takes an extractor.\n\nThat's part of the Interior Detail: $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Monroe, Duvall or anywhere else I go.\n\nTap Book to see your exact price in 60 seconds.",
+      "photo": "https://raw.githubusercontent.com/mikeygabmiller/mikeysite/main/social/photos/truck-floor-before.jpg",
+      "url": "https://mikeysdetailing.com/#booking"
+    }
+  },
+  {
+    "kind": "gbp",
     "date": "2026-12-28",
     "id": "GBP12",
     "title": "Got a gift card for Christmas?",
