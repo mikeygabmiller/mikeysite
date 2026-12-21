@@ -99,6 +99,10 @@ how posts go up.
 
 ---
 
+> **2026-12-21: section 3 is history.** Rain-Ready came off the site on
+> 2026-11-25 and its post (B07) was deleted, never posted. There is no offer in
+> the posts right now. A new one is Mikey's call.
+
 ## 3. The offer: the Rain-Ready Full Detail
 
 > **Book a Full Detail by December 31, 2026 and three rain-season extras come
@@ -288,7 +292,7 @@ then pin all three (on each post: ⋯ → Pin to your profile).
 That's 11 posts that give and 1 that asks.
 
 **Bank** (finished, for week 9 on; keep the one-ask-in-four rule): B01 recent
-driveways, B02 to B05 and B13 reviews (no more than one every two weeks),
+driveways, B02, B03, B04 and B13 reviews (no more than one every two weeks),
 B06 how often to detail, B08
 cargo before/after, B09 how booking works, B10 spigot and an outlet, B11 the
 map of your 12 towns, B14 driveway or garage (the Pilot, in a customer's
@@ -320,6 +324,32 @@ when they're true.
 
 If job photos come in, swap a before/after (told as a lesson) into any
 week's third slot and push the bumped post into week 9.
+
+### December 27 to January 21 (the live schedule)
+
+Rebuilt 2026-12-21. Nothing had been approved for November, so 17 posts were
+skipped; the gift card post (Dec 1) was the only one that went out. The dates
+live in `tools/queue.cjs`, one before/after, one tip and one flexible a week.
+
+| Date | Post | Type | What it is |
+|---|---|---|---|
+| Sun Dec 27 | W09 | Teach | Back from the pass |
+| Tue Dec 29 | N01 | Before/after | Mold on the steering wheel |
+| Thu Dec 31 | P18 | Teach | Frozen door seals |
+| Sun Jan 3 | W08 | **Ask** | Spigot shut off for winter |
+| Tue Jan 5 | P07 | Teach | Dog hair and the rubber glove |
+| Thu Jan 7 | N02 | Before/after | RAV4 cargo mat |
+| Sun Jan 10 | W04 | Myths | 4 winter car myths |
+| Tue Jan 12 | P11 | Teach | Find the smell |
+| Thu Jan 14 | B15 | **Ask** | Google review: clear on process and pricing |
+| Sun Jan 17 | P14 | Teach | Wet dog |
+| Tue Jan 19 | N03 | Before/after | Kid row floor mat |
+| Thu Jan 21 | P08 | Teach | Spilled coffee |
+
+Ready after that: P05, P09, P17, W05, W07, B06. P10 (bird droppings, sap) waits
+for spring. **Review posts are Google reviews only, word for word from
+`/reviews/`:** the card carries five stars and the Google count. B05 (not on
+Google) and B12 (Matt K., a customer, not Google) were deleted for that.
 
 ### Winter posts (October to December)
 
@@ -480,7 +510,6 @@ you work** and **whether you're licensed and insured.**
 
 ## 11. What's still open
 
-- [ ] Your yes (or no) on the Rain-Ready offer before B07 goes up.
 - [ ] Your yes (or no) on selling gift cards before W06 goes up.
 - [ ] Answers in the Story questions doc, whenever you have ten minutes.
 - [ ] **Get insured**: general liability plus garagekeepers ("care, custody

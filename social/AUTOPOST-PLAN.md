@@ -21,9 +21,12 @@ their own, as cheap as possible, with Mikey's only regular job being photos.
   Facebook login also manages a Page called St. Michael's Sword; never post
   there.
 - **Make connections:** `Mikey's Facebook + Instagram` (`11599068`) and
-  `Mikey's Facebook Page` (`11599079`), both **expiring 2026-12-08**. Before
-  then, create a credential request (Make connector) for Mikey to sign in
-  again, or posts stop. Gmail alerts use `9723941`; GBP is `10164893`.
+  `Mikey's Facebook Page` (`11599079`). Make said both would expire
+  2026-12-08; on 2026-12-21 they still showed "expiring" but both answered
+  live reads (posting not tested). Renewal is a credential request in Make
+  (`7946dd90-1637-49db-ab4a-61c90a6d3b8c`, sent to Mikey that day). It makes
+  **new** connections, so once he's signed in, point modules 4, 5 (Instagram)
+  and 6 (Facebook) of the scenario at the new ids and update this line. Gmail alerts use `9723941`; GBP is `10164893`.
 - **Tested:** a dry run read all 30 queue entries and posted nothing; a
   Facebook post scheduled two days out was created and deleted, so posting
   works. Instagram has no hidden test, so its first real run is the test:
@@ -45,6 +48,10 @@ their own, as cheap as possible, with Mikey's only regular job being photos.
   it lives in the GBP post writer routine's prompt. A photo reaches
   `social/photos/` only through `prep-photos.cjs`, blurred and stripped of
   metadata, and `social/photos/album-seen.json` records what was reviewed.
+- **What stopped it in November 2026:** not Make. Nothing past Nov 1 was in
+  `APPROVED`, and an unapproved post is skipped without a word. All 13
+  approved posts went out on both platforms. `npm run queue` now prints which
+  posts are waiting for his yes and how far ahead the approved ones run.
 - **Not built yet:** the weekly Instagram/Facebook writer and approvals check-in,
   the Nextdoor text, YouTube.
 

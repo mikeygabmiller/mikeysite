@@ -133,21 +133,21 @@ Save this for the first rainy morning.
   {
     id: 'P05', week: 2, pillar: 'Myths', title: '4 car care myths',
     slides: [
-      { t: 'tipcover', dark: true, eyebrow: 'Myths', h: '4 car care myths<br><em>I hear every week.</em>', swipe: 'Swipe', sub: 'Some cost you money. Some cost you paint.' },
+      { t: 'tipcover', dark: true, eyebrow: 'Myths', h: '4 car care myths<br><em>worth dropping.</em>', swipe: 'Swipe', sub: 'Some cost you money. Some cost you paint.' },
       { t: 'tipstep', kick: 'Myth 1', h: '"Dish soap is fine."', body: "It strips wax and sealant and leaves the paint bare. Car wash soap is cheap and made for the job." },
       { t: 'tipstep', kick: 'Myth 2', h: '"Ceramic coating means I never wash it."', body: "A coating makes washing faster and easier. Dirt still lands on the car. You still wash it, it just goes quicker." },
-      { t: 'tipstep', kick: 'Myth 3', h: '"An air freshener fixes the smell."', body: "It covers it for a week. The smell is coming from something: a spill in the carpet, a wet floor mat, food under a seat. Find it and it's gone for good." },
+      { t: 'tipstep', kick: 'Myth 3', h: '"An air freshener fixes the smell."', body: "It covers it for a week. The smell is coming from something: a spill in the carpet, a wet floor mat, food under a seat. Clean that up and the smell goes with it." },
       { t: 'tipstep', kick: 'Myth 4', h: '"More tire shine looks better."', body: 'Extra slings off onto your paint the first time you drive. A thin coat on an applicator, then wipe off what\'s left.' },
       { t: 'tipend', h: 'Heard a different one?', body: "Tell me in the comments and I'll tell you straight whether it's true. I'm Mikey, I detail cars around Snohomish County." },
     ],
     alt: 'Six-slide carousel: four car care myths. Dish soap is not fine, ceramic coating does not mean you never wash, air fresheners only cover smells, and more tire shine slings onto paint.',
-    ig: `Four car care myths I hear every single week:
+    ig: `Four car care myths worth dropping:
 
 "Dish soap is fine." It strips your wax and sealant and leaves the paint bare.
 
 "Ceramic coating means I never have to wash it." A coating makes washing faster and easier. Dirt still lands on the car.
 
-"An air freshener fixes the smell." It covers it for a week. Something is causing it. Find that and it's gone for good.
+"An air freshener fixes the smell." It covers it for a week. Something is causing it. Clean that up and the smell goes with it.
 
 "More tire shine looks better." The extra slings off onto your paint the first time you drive.
 
@@ -182,22 +182,22 @@ Save this and do it this weekend.
   {
     id: 'P07', week: 3, pillar: 'Teach', title: 'Dog hair trick',
     slides: [
-      { t: 'tipcover', dark: true, eyebrow: 'Dog owners', h: 'The trick for dog hair <em>in car carpet.</em>', sub: "A vacuum can't grab it on its own. Here's what can." },
+      { t: 'tipcover', dark: true, eyebrow: 'Dog owners', h: 'The trick for dog hair <em>in car carpet.</em>', sub: "A vacuum can't grab it on its own. Here's what can.", photo: 'dog-hair-floor.jpg', pos: '40% 70%' },
       { t: 'tipstep', n: 1, h: 'Put on a rubber glove.', body: 'A regular dish glove, or a rubber pet brush. Drag it across the carpet and the hair starts to ball up.' },
       { t: 'tipstep', n: 2, h: 'Short strokes, one direction.', body: 'Hair weaves itself into carpet fibers. Short pulls toward you lift it out instead of pushing it deeper.' },
-      { t: 'tipstep', n: 3, h: 'Then vacuum.', body: "Now it's sitting on top in clumps, and the vacuum gets it in one pass.", why: 'Heavy shedder? This is why pet hair turns a 90 minute interior into 2 to 4 hours.' },
+      { t: 'tipstep', n: 3, h: 'Then vacuum.', body: "Now it's sitting on top in clumps, where the vacuum can actually get it.", why: 'Heavy shedder? This is why pet hair turns a 90 minute interior into 2 to 4 hours.' },
       { t: 'tipend' },
     ],
-    alt: 'Five-slide tip carousel: getting dog hair out of car carpet. Use a rubber glove or rubber pet brush, pull in short strokes in one direction to ball the hair up, then vacuum.',
+    alt: 'Five-slide tip carousel, opening on a photo of a car floor matted with dog hair: getting dog hair out of car carpet. Use a rubber glove or rubber pet brush, pull in short strokes in one direction to ball the hair up, then vacuum.',
     ig: `The trick for dog hair in car carpet: a rubber glove.
 
 A vacuum can't pull dog hair out on its own, because the hair weaves itself into the carpet fibers. So:
 
 1. Put on a regular rubber dish glove (or use a rubber pet brush).
 2. Drag it across the carpet in short strokes, one direction. The hair balls up on top.
-3. Then vacuum. It comes up in one pass.
+3. Then vacuum. Now it's in clumps on top, where the vacuum can get it.
 
-For heavy shedders, this is exactly why pet hair turns a 90 minute interior into a 2 to 4 hour job for me.
+This is why pet hair turns a 90 minute interior into a 2 to 4 hour job for me.
 
 Tag someone whose car is more dog than car.
 
@@ -208,20 +208,20 @@ Tag someone whose car is more dog than car.
     slides: [
       { t: 'tipcover', eyebrow: 'Save this one', h: 'Spilled coffee on the seat? <em>Do this first.</em>', sub: 'What you do in the first few minutes decides whether it comes out.' },
       { t: 'tipstep', n: 1, h: "Blot. Don't rub.", body: 'Rubbing pushes it deeper and spreads it wider. Press a dry towel into it and lift, over and over.' },
-      { t: 'tipstep', n: 2, h: 'A little cold water, then blot again.', body: "Dampen the spot lightly and keep blotting. You're rinsing it out of the fabric, not flooding it." },
+      { t: 'tipstep', n: 2, h: 'A little cool water, then blot again.', body: "Dampen the spot lightly and keep blotting. You're rinsing it out of the fabric, not flooding it." },
       { t: 'tipstep', n: 3, h: "Don't soak the seat.", body: 'Water that gets into the foam underneath takes days to dry and can start to smell. Less is more.' },
       { t: 'tipstep', n: 4, h: 'Leather? Wipe it now.', body: "Leather doesn't soak much up if you get it fast. Wipe it with a damp microfiber, then dry it." },
       { t: 'tipend' },
     ],
-    alt: 'Six-slide tip carousel: what to do when you spill coffee on a car seat. Blot, do not rub; use a little cold water and blot again; do not soak the seat; on leather, wipe it right away.',
+    alt: 'Six-slide tip carousel: what to do when you spill coffee on a car seat. Blot, do not rub; use a little cool water and blot again; do not soak the seat; on leather, wipe it right away.',
     ig: `Spilled coffee on the seat? What you do in the first few minutes decides whether it comes out.
 
 1. Blot, don't rub. Rubbing pushes it deeper and spreads it wider.
-2. A little cold water, then blot again. You're rinsing it out, not flooding it.
+2. A little cool water, then blot again. Never hot: it can set the stain. You're rinsing it out, not flooding it.
 3. Don't soak the seat. Water in the foam underneath takes days to dry and can start to smell.
 4. Leather? Wipe it right away with a damp microfiber, then dry it.
 
-Keep a microfiber towel in the glovebox. It's the cheapest car insurance there is.
+Keep a microfiber towel in the glovebox, so it's there when the lid pops off.
 
 #cardetailingtips #carcleaninghacks #coffee #snohomishcounty #carcaretips`,
   },
@@ -260,7 +260,7 @@ What's the worst thing that's ever happened in your car? Tell me below. I've pro
 2. Soften it, don't scrub it. Lay a soaked microfiber over it for a minute or two, then lift it off. Scrubbing a dry one grinds the grit into the paint.
 3. Tree sap works the same way. Don't pick at it with a fingernail. Soften it and lift it, or use a bug and tar remover made for paint.
 
-Parking under the trees this fall? Save this.
+Do you park under a tree? Save this.
 
 #cardetailingtips #carcaretips #paintprotection #snohomishcounty #pnw`,
   },
@@ -388,18 +388,18 @@ What's dropping on your car right now, maple or oak?
 
   // ---------------- WEEK 6 ----------------
   // W03 has to go up before the clocks go back on November 1. B07 is the month's
-  // ask: the live Rain-Ready offer, word for word as the site has it.
+  // ask until 2026-12-21, when it was deleted: Rain-Ready is off the site.
   {
     id: 'P14', week: 6, pillar: 'Teach', title: 'Wet dog season',
     slides: [
-      { t: 'tipcover', dark: true, eyebrow: 'Rain season, dog owners', h: 'Wet dog in the car? <em>Three things before you drive.</em>', sub: 'The musty car in February starts with the damp seats in October.' },
+      { t: 'tipcover', dark: true, eyebrow: 'Rain season, dog owners', h: 'Wet dog in the car? <em>Three things before you drive.</em>', sub: 'Damp seats today are a musty car next month.' },
       { t: 'tipstep', n: 1, h: 'Towel them at the door.', body: 'Keep an old towel in the car and dry paws and belly before they jump in. Most of the water and mud is on the bottom half of the dog.' },
       { t: 'tipstep', n: 2, h: 'Cover the seat.', body: 'A washable seat cover or an old blanket. Wet fur on cloth seats soaks through to the foam underneath, and that takes days to dry.' },
       { t: 'tipstep', n: 3, h: 'Dry the car out after.', body: 'Heat on fresh air, not recirculate, for the drive home. Then take the wet towel and blanket inside. A damp car shut up overnight smells musty by morning.' },
-      { t: 'tipend', h: 'Save this for the next muddy walk.', body: "Hair already woven into the carpet? A rubber dish glove pulls it out (that's an older post of mine). I'm Mikey, I detail cars around Snohomish County." },
+      { t: 'tipend', h: 'Save this for the next muddy walk.', body: "Hair already woven into the carpet? A rubber dish glove pulls it out (I posted how earlier this month). I'm Mikey, I detail cars around Snohomish County." },
     ],
     alt: 'Five-slide tip carousel: wet dog in the car. Towel the dog off at the door, cover the seat with a washable cover or blanket, and dry the car out with heat on fresh air and the wet towels taken inside.',
-    ig: `Wet dog in the car? Three things before you drive, because the musty car in February starts with damp seats in October.
+    ig: `Wet dog in the car? Three things before you drive, because damp seats today are a musty car next month.
 
 1. Towel them at the door. Paws and belly. Most of the water and mud is on the bottom half of the dog.
 2. Cover the seat. A washable seat cover or an old blanket. Wet fur on cloth seats soaks through to the foam, and that takes days to dry.
@@ -432,27 +432,6 @@ The clocks go back November 1. Do this before the dark, wet drives home.
 Save this one.
 
 #pnwrain #carcaretips #cardetailingtips #snohomishcounty #everettwa`,
-  },
-  {
-    id: 'B07', week: 6, pillar: 'Offer', title: 'Rain-Ready offer (not before week 5)', offer: true,
-    slides: [{ t: 'offer' }],
-    alt: 'Offer graphic: The Rain-Ready Full Detail, book by December 31. Full detail from $369, plus ceramic wax ($20), RainX on the outside glass ($10) and RainX Anti-Fog on the inside ($30), all free. Pick Full Detail in the quote and the extras go on by themselves. You don\'t pay until you love it.',
-    ig: `The Rain-Ready Full Detail. Book it by December 31.
-
-From October to March your car is wet more days than it's dry. So every Full Detail booked by December 31 gets the three things that help most in the rain, free:
-Ceramic wax ($20)
-RainX on the outside glass ($10)
-RainX Anti-Fog on the inside ($30)
-
-Ceramic wax on the paint, so rain beads and rolls off. RainX on the windshield, so water sheets off at speed on a dark wet night. Anti-fog on the inside, so the glass doesn't fog up when everyone climbs in wet.
-
-That's on top of the normal full detail (from $369, exact price in 60 seconds). And you don't pay anything until we've walked around the car and you love it.
-
-How to get it: pick Full Detail in the quote on my site and the extras go on by themselves. Or text me at (425) 600-7897 and say Rain-Ready.
-
-The quote on my site shows my real open times, so you can grab a day without texting back and forth.
-
-#snohomishcounty #cardetailing #mobiledetailing #pnwrain #lakestevens`,
   },
 
   // ---------------- WEEK 7 ----------------
@@ -502,17 +481,17 @@ What's the stickiest thing you've found in a cup holder?
 #halloween #carcleaninghacks #carcaretips #snohomishcounty #millcreekwa`,
   },
   {
-    id: 'P17', week: 7, pillar: 'Teach', title: 'The trunk, October to March',
+    id: 'P17', week: 7, pillar: 'Teach', title: 'What to keep in the trunk',
     slides: [
-      { t: 'tipcover', eyebrow: 'Before the first freeze', h: "What I'd keep in the trunk <em>October to March.</em>", sub: 'Four cheap things that save the glass, the paint and the carpet.' },
+      { t: 'tipcover', eyebrow: 'Winter driving', h: "What I'd keep in the trunk <em>until spring.</em>", sub: 'Four cheap things that save the glass, the paint and the carpet.' },
       { t: 'tipstep', n: 1, h: 'Winter washer fluid.', body: 'Summer fluid can freeze in the lines on a cold night, right when the road spray is worst. Get a bottle rated below freezing and top up before the tank runs dry.' },
       { t: 'tipstep', n: 2, h: 'Two microfiber towels.', body: 'One for the inside of the glass when it fogs, one for mirrors and lights. Paper towels leave lint and streaks.' },
       { t: 'tipstep', n: 3, h: 'A snow brush with a scraper.', body: 'Brush the snow off first, then scrape. A scraper dragged through snow and grit is dragging that grit across the glass.' },
       { t: 'tipstep', n: 4, h: 'A trash bag.', body: 'Wet umbrellas, wet jackets and muddy boots go in it instead of soaking into the carpet on the way home.' },
       { t: 'tipend' },
     ],
-    alt: 'Six-slide tip carousel: what to keep in the trunk from October to March. Winter washer fluid rated below freezing, two microfiber towels, a snow brush with a scraper, and a trash bag for wet gear.',
-    ig: `What I'd keep in the trunk from October to March. Four cheap things:
+    alt: 'Six-slide tip carousel: what to keep in the trunk until spring. Winter washer fluid rated below freezing, two microfiber towels, a snow brush with a scraper, and a trash bag for wet gear.',
+    ig: `What I'd keep in the trunk until spring. Four cheap things:
 
 1. Winter washer fluid. Summer fluid can freeze in the lines on a cold night, right when the road spray is worst. Get one rated below freezing and top up before it runs dry.
 2. Two microfiber towels. One for the inside of the glass when it fogs, one for mirrors and lights. Paper towels leave lint.
@@ -525,11 +504,12 @@ Save this and stock it this weekend. What's in your trunk right now?
   },
 
   // ---------------- WEEK 8 ----------------
-  // First frosts. B12 is the second and last ask of the month, six posts after B07.
+  // First frosts. B12 (Matt K.) was deleted 2026-12-21: he's a real customer but not
+  // a Google review, and the review card puts five stars and the Google count on it.
   {
     id: 'W04', week: 8, pillar: 'Myths', title: '4 winter car myths',
     slides: [
-      { t: 'tipcover', dark: true, eyebrow: 'Myths', h: '4 winter car myths <em>I hear every year.</em>', swipe: 'Swipe', sub: 'One of them can crack your windshield.' },
+      { t: 'tipcover', dark: true, eyebrow: 'Myths', h: '4 winter car myths <em>worth dropping.</em>', swipe: 'Swipe', sub: 'One of them can crack your windshield.' },
       { t: 'tipstep', kick: 'Myth 1', h: '"No point washing it in winter."', body: "Road film and de-icer sit on the paint until something takes them off, and rain doesn't. A wash every few weeks keeps them from settling in." },
       { t: 'tipstep', kick: 'Myth 2', h: '"Hot water clears a frozen windshield."', body: 'Hot water on freezing glass can crack it. Start the car, run the defroster, and use a plastic scraper.' },
       { t: 'tipstep', kick: 'Myth 3', h: '"The rain washes it for me."', body: 'Rain lands dirty and dries in spots. It moves the dust around. It does not take off the film underneath.' },
@@ -537,7 +517,7 @@ Save this and stock it this weekend. What's in your trunk right now?
       { t: 'tipend', h: 'Got a winter one I missed?', body: "Put it in the comments and I'll tell you straight whether it's true. I'm Mikey, I detail cars around Snohomish County." },
     ],
     alt: 'Six-slide carousel: four winter car myths. Washing in winter is worth it, hot water can crack a frozen windshield, rain does not wash a car, and wax matters more in the rain.',
-    ig: `Four winter car myths I hear every year:
+    ig: `Four winter car myths worth dropping:
 
 "No point washing it in winter." Road film and de-icer sit on the paint until something takes them off, and rain doesn't.
 
@@ -554,7 +534,7 @@ Got a winter one I missed? Comment it and I'll tell you straight.
   {
     id: 'P18', week: 8, pillar: 'Teach', title: 'Frozen door seals',
     slides: [
-      { t: 'tipcover', dark: true, eyebrow: 'First frosty mornings', h: 'Door frozen shut? <em>It\'s the rubber seals.</em>', sub: 'Two minutes now saves a torn seal later.' },
+      { t: 'tipcover', dark: true, eyebrow: 'Frosty mornings', h: 'Door frozen shut? <em>It\'s the rubber seals.</em>', sub: 'Two minutes now saves a torn seal later.' },
       { t: 'tipstep', n: 1, h: 'Why it sticks.', body: 'Rain sits on the rubber seals around the doors. On a frosty night that water freezes the seal to the door frame.' },
       { t: 'tipstep', n: 2, h: 'Wipe the seals clean.', body: 'Open each door and wipe the rubber with a damp microfiber, then dry it. Grit in the seal holds water and wears the rubber down.' },
       { t: 'tipstep', n: 3, h: 'Then a rubber protectant.', body: 'Silicone spray or a rubber seal conditioner, put on a towel first and wiped onto the seal. Water beads off it instead of freezing the door shut.' },
@@ -570,27 +550,13 @@ Rain sits on the seals around your doors. On a frosty night that water freezes t
 2. Put a little silicone spray or rubber seal conditioner on a towel, not straight on the car, and wipe it onto the seals. Water beads off instead of freezing.
 3. Stuck anyway? Lean on the door a few times to crack the ice, then open it. Yanking it is how seals tear.
 
-Save this for the first frost. Has a door ever beaten you?
+Save this for the next frost. Has a door ever beaten you?
 
 #pnwwinter #carcaretips #cardetailingtips #snohomishcounty #duvallwa`,
   },
-  {
-    id: 'B12', week: 8, pillar: 'Trust', title: 'Review: on time, as quoted',
-    slides: [{ t: 'review', quote: 'Mikey showed up on time, did exactly what he said, charged exactly what he quoted. That kind of service is really rare these days.' }],
-    alt: 'Five-star customer review: Mikey showed up on time, did exactly what he said, charged exactly what he quoted. That kind of service is really rare these days.',
-    ig: `"Mikey showed up on time, did exactly what he said, charged exactly what he quoted."
-
-This one means a lot, because those are the three things I actually control: when I show up, what I do, and what I charge. No upsells, no surprise add-ons at the end.
-
-5.0 across 44 Google reviews so far. Thank you to everyone who took the time.
-
-${Q}
-
-#snohomishcounty #mobiledetailing #cardetailing #snohomish #shoplocal`,
-  },
 
   // ---------------- BANK: finished posts, use when a week needs filling ----------------
-  // Reviews: no more than one every two weeks. The offer (B07) and the
+  // Reviews: no more than one every two weeks. The
   // booking/area posts are asks: only after a month of giving, and never two
   // asks in a row.
   {
@@ -620,11 +586,11 @@ ${Q}
   },
   {
     id: 'B03', week: 'bank', pillar: 'Trust', title: 'Review: never been detailed',
-    slides: [{ t: 'review', quote: 'He was so professional, well spoken, hard working and thorough. My car had never been detailed before. It looks amazing now.' }],
-    alt: 'Five-star customer review: He was so professional, well spoken, hard working and thorough. My car had never been detailed before. It looks amazing now.',
+    slides: [{ t: 'review', quote: 'He was so professional- well spoken, hard working and thorough. My car had never been detailed before. It looks amazing now.' }],
+    alt: 'Five-star customer review: He was so professional- well spoken, hard working and thorough. My car had never been detailed before. It looks amazing now.',
     ig: `"My car had never been detailed before. It looks amazing now."
 
-First details are my favorite jobs. Years of stuff comes out and you finally see what the car looks like underneath it.
+A first detail is where years of stuff comes out and you see what the car looks like underneath it.
 
 Never had yours done? ${Q}
 
@@ -641,18 +607,6 @@ Particular about your car? Good. Tell me what you care about before I start, and
 ${Q}
 
 #snohomishcounty #mobiledetailing #cardetailing #millcreekwa #shoplocal`,
-  },
-  {
-    id: 'B05', week: 'bank', pillar: 'Trust', title: 'Review: on time every time',
-    slides: [{ t: 'review', quote: "Great work, fair price, on time every time. Couldn't ask for more from a local detailer." }],
-    alt: "Five-star customer review: Great work, fair price, on time every time. Couldn't ask for more from a local detailer.",
-    ig: `"Great work, fair price, on time every time. Couldn't ask for more from a local detailer."
-
-Showing up on time is the easiest part of this job to get right, and it's the part people remember.
-
-${Q}
-
-#snohomishcounty #mobiledetailing #cardetailing #monroewa #shoplocal`,
   },
   {
     id: 'B06', week: 'bank', pillar: 'How I do it', title: 'How often to detail',
@@ -697,7 +651,7 @@ ${Q}
 1. Get your exact price in 60 seconds on my site. No "starting at" prices. Your car, your number.
 2. I text you back, usually within a couple of minutes, and we pick a day.
 3. I show up with everything. All I need from you is an outdoor spigot and a power outlet.
-4. When I'm done we walk around the car together. You pay after, not before. Cash, card or the usual apps.
+4. When I'm done we walk around the car together. You pay after, not before. Cash, check, Venmo or Zelle.
 
 No deposit, no phone tag.
 
@@ -762,6 +716,104 @@ I don't have a shop. I come to wherever your car lives: the driveway, the garage
 Where does your car live? Tell me below.
 
 #mobiledetailing #snohomishcounty #cardetailing #garagelife #pnw`,
+  },
+  // ---------------- JANUARY 2027: before/afters from the album, and a real review ----------------
+  // Built 2026-12-21. The captions say how to clean one like it, never what was
+  // done to that car beyond what the photo shows.
+  {
+    id: 'N01', week: 'january', pillar: 'Story', title: 'Mold on the steering wheel (before/after)',
+    slides: [
+      { t: 'split', dir: 'cols', slim: 'dark', h: 'Yes, that\'s mold.', sub: 'Same wheel, before and after. Swipe for the fix.',
+        before: 'steering-wheel-before-after.jpg', after: 'steering-wheel-before-after.jpg', posB: '7% 50%', posA: '93% 50%' },
+      { t: 'tipstep', n: 1, h: 'Gloves, mask, doors open.', body: 'Do it outside with every door open. Wiping mold kicks up spores, and you don\'t want to breathe them in a closed car.' },
+      { t: 'tipstep', n: 2, h: "Wipe it damp. Don't brush it dry.", body: 'Interior cleaner on a microfiber, not sprayed at the wheel. Fold to a clean side every pass, and bag the towels when you\'re done.' },
+      { t: 'tipstep', n: 3, h: 'Then find the water.', body: 'Mold needs damp. Feel the carpet under the mats, look in the spare tire well, and check the door and hatch seals after a rain.' },
+      { t: 'tipstep', n: 4, h: 'Dry it out, or it comes back.', body: 'If the car sits, drive it with the AC on and fresh air every week or so, or leave a moisture absorber on the floor.', why: 'In the seats or the vents too? That\'s a bigger job than a towel.' },
+      { t: 'tipend' },
+    ],
+    alt: 'Before and after of the same Honda steering wheel: covered in spots of mold, then clean and black. Then four steps: gloves, mask and open doors; wipe it damp instead of brushing it dry; find where the water is getting in; dry the car out so it does not come back.',
+    ig: `Yes, that's mold. Same steering wheel, before and after.
+
+A car that sits through a wet winter can grow this. If you open yours up and find it:
+
+1. Gloves, a mask, and every door open. Wiping mold kicks up spores.
+2. Wipe it damp, don't brush it dry. Interior cleaner on a microfiber, a clean side every pass, and bag the towels after.
+3. Then find the water. Feel the carpet under the mats, look in the spare tire well, check the door and hatch seals after a rain.
+4. Dry the car out, or it comes back. If it sits a lot, drive it with the AC on and fresh air every week or so, or leave a moisture absorber on the floor.
+
+If it's in the seats or the vents too, that's a bigger job than a towel.
+
+Got a car that's been sitting since fall? Go open the door and look.
+
+#pnwwinter #carcaretips #interiordetailing #snohomishcounty #beforeandafter`,
+  },
+  {
+    id: 'N02', week: 'january', pillar: 'Story', title: 'RAV4 cargo mat (before/after)',
+    slides: [
+      { t: 'split', dir: 'rows', slim: 'dark', h: 'Same RAV4.', sub: "Here's how to clean a rubber cargo mat like this one. Swipe.",
+        before: 'rav4-cargo-before.jpg', after: 'rav4-cargo-after.jpg', posB: '50% 62%', posA: '50% 62%' },
+      { t: 'tipstep', n: 1, h: 'Take it out of the car.', body: 'Fold the edges in as you lift, so the dirt stays on the mat and not in your carpet. Then shake it off outside.' },
+      { t: 'tipstep', n: 2, h: 'Scrub along the grooves.', body: 'Car wash soap and a stiff brush, in the direction the ridges run. Across them just skips over the dirt sitting in the bottom.' },
+      { t: 'tipstep', n: 3, h: 'Dry both sides.', body: "A mat that goes back in wet traps that water against the carpet, and that's where a musty smell starts." },
+      { t: 'tipstep', n: 4, h: 'Skip the shiny stuff.', body: 'Tire shine on a floor or cargo mat makes it slick. Groceries slide, and so do feet.', why: 'While the mat is out, vacuum what got under it.' },
+      { t: 'tipend' },
+    ],
+    alt: 'Before and after of the same Toyota RAV4 cargo area: the rubber mat caked in dried mud, then clean and black with the RAV4 logo showing. Then four steps: take the mat out, scrub along the grooves, dry both sides, skip tire shine.',
+    ig: `Same RAV4, before and after. You couldn't read the logo when I opened the hatch.
+
+How to clean a rubber cargo mat like this one:
+
+1. Take it out. Fold the edges in as you lift so the dirt stays on the mat, then shake it off outside.
+2. Car wash soap and a stiff brush, along the grooves. Scrubbing across them skips over the dirt at the bottom.
+3. Dry both sides before it goes back. A wet mat traps water against the carpet, and that's where a musty smell starts.
+4. Skip the shiny stuff. Tire shine on a mat makes it slick.
+
+And while it's out, vacuum what got under it.
+
+What's in the back of yours right now?
+
+#rav4 #carcaretips #interiordetailing #snohomishcounty #beforeandafter`,
+  },
+  {
+    id: 'N03', week: 'january', pillar: 'Story', title: 'Kid row floor mat (before/after)',
+    slides: [
+      { t: 'split', dir: 'cols', slim: 'dark', h: 'Found: one chicken.', sub: 'Same floor, before and after. Swipe for a ten-minute version.',
+        before: 'floor-mat-before-after.jpg', after: 'floor-mat-before-after.jpg', posB: '4% 100%', posA: '96% 100%' },
+      { t: 'tipstep', n: 1, h: 'Toys first, by hand.', body: 'Small pieces clog a vacuum hose, and somebody is going to want that chicken back.' },
+      { t: 'tipstep', n: 2, h: 'Slide the seats all the way.', body: 'Forward, vacuum, then back, vacuum. A lot of what\'s under there hides in the seat tracks.' },
+      { t: 'tipstep', n: 3, h: 'Crevice tool on the tracks.', body: 'Crumbs in a seat track get packed down every time the seat moves. The skinny attachment gets in there.' },
+      { t: 'tipstep', n: 4, h: 'Then wash the mat.', body: 'Pull it out, soap and a brush, dry it, put it back. Doing it last means nothing falls on a clean mat.' },
+      { t: 'tipend', h: 'No judgment. I\'ve seen everything.' },
+    ],
+    alt: 'Before and after of the same back seat floor mat: crumbs, a bent straw and a wooden toy chicken, then clean. Then four steps: pick up toys by hand, slide the seats both ways, crevice tool on the seat tracks, wash the mat last.',
+    ig: `Found on the floor of this one: crumbs, a straw, and one wooden chicken. Same floor, before and after.
+
+Ten minutes gets you most of the way:
+
+1. Toys first, by hand. Small pieces clog a vacuum hose, and somebody's going to want that chicken back.
+2. Slide the seats all the way forward, vacuum, then all the way back, vacuum.
+3. Crevice tool on the seat tracks. Crumbs get packed down in there every time the seat moves.
+4. Wash the mat last, so nothing falls on a clean one.
+
+No judgment at all. I've seen everything.
+
+Parents, what's the weirdest thing on your back seat floor right now?
+
+#momlife #dadlife #carcleaninghacks #snohomishcounty #beforeandafter`,
+  },
+  {
+    id: 'B15', week: 'january', pillar: 'Trust', title: 'Review: clear on process and pricing',
+    slides: [{ t: 'review', quote: 'Mikey was very punctual and informative about the work involved and was clear on process and pricing. He did a great job!' }],
+    alt: 'Five-star Google review: Mikey was very punctual and informative about the work involved and was clear on process and pricing. He did a great job!',
+    ig: `"Mikey was very punctual and informative about the work involved and was clear on process and pricing. He did a great job!"
+
+Those are the parts I control: showing up when I said, telling you what I'm going to do, and the price. You see the number before you book, and you pay after we've walked around the car together.
+
+5.0 across 44 Google reviews so far. Thank you to everyone who took the time.
+
+${Q}
+
+#snohomishcounty #mobiledetailing #cardetailing #snohomish #shoplocal`,
   },
   // ---------------- WINTER: November to December, in this order ----------------
   // W01 to W04 were scheduled into weeks 5 to 8 on 2026-10-05; these five are
@@ -849,8 +901,8 @@ Save this for when it's time to sell.
       eyebrow: 'Booked on a cold day?',
       h: 'If your spigot is <em>shut off for winter</em>',
       body: [
-        "Lots of outdoor spigots get turned off from inside for the winter so the pipe doesn't freeze. That's smart.",
-        "If yours is, turn it back on the day of the job and off again after I leave. No water, no wash.",
+        "Lots of outdoor spigots get turned off from inside for the winter so the pipe doesn't freeze.",
+        "If yours is, turn it back on the day of the job and off again after I leave. Do it before I get there and I can start right away.",
       ],
       note: 'All I need is an outdoor spigot and a power outlet. I bring the rest.',
       sign: 'Mikey',
@@ -884,7 +936,7 @@ ${Q}
 3. Then the inside. Pull the mats out that night and dry them in the house, not in the trunk.
 4. Wet ski bags and jackets go on an old towel, not straight on the seats.
 
-Save this for your first trip up this season. Stevens or Baker?
+Save this for your next trip up. Stevens or Baker?
 
 #stevenspass #pnwwinter #carcaretips #snohomishcounty #monroewa`,
   },
