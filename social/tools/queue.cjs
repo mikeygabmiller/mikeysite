@@ -44,9 +44,9 @@ const APPROVED = new Set([
   'P01', 'P02', 'P03', 'W01', 'P13', 'P06', 'W02', 'W03', 'P04', 'P15', 'P16', 'P12',
   // 2026-11-25: the gift card bonus, Black Friday (Mikey's yes to the deal).
   'W06',
-  // 2026-12-21: Mikey said "approved" to the Dec 27 to Jan 21 batch. N01 is held:
-  // he still has to confirm the steering wheel was mold.
-  'W09', 'P18', 'W08', 'P07', 'N02', 'W04', 'P11', 'B15', 'P14', 'N03', 'P08',
+  // 2026-12-21: Mikey said "approved" to the Dec 27 to Jan 21 batch, then
+  // "yes post. it was mold" (the steering wheel in N01).
+  'W09', 'N01', 'P18', 'W08', 'P07', 'N02', 'W04', 'P11', 'B15', 'P14', 'N03', 'P08',
 ]);
 
 // Google Business Profile posts, by their number in outreach/GBP-POSTS.md.
