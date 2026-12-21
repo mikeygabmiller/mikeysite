@@ -86,7 +86,7 @@ The RV post went live 2026-11-10, how to pick a detailer 2026-11-16.
 - `sitemap.xml`: same shape as above.
 - Link back: in the ceramic page's "Why Coat a Car Here" section, after "One coating protects it for 2 to 7 years.": ` <a href="/blog/wax-vs-sealant-vs-ceramic-coating/" style="color:var(--red);">Wax, sealant or coating: which one I'd pick.</a>`
 - Read before publishing: it restates the ceramic tiers (Standard $500 2 to 3 yr, Pro $850 3 to 5 yr, Elite $1,300 5 to 7 yr) and the exterior prices. If either changed, change it here.
-- Questions for Mikey: (1) The site says a spray sealant goes on at the end of
-  your Exterior Detail. Is that right, and why that one? (The call page still
-  says "clay bar" and "wax or sealant", so ask which list is true.) (2) What do you put on your own
-  car, and how long does it last on it?
+- Questions for Mikey: (1) Why a spray sealant at the end of your Exterior
+  Detail, and not a wax? (2) What do you put on your own car, and how long
+  does it last on it? (What's in an exterior is settled: spray sealant, no clay
+  bar, Mikey 2026-12-21.)
