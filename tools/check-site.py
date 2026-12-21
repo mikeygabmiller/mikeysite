@@ -600,6 +600,10 @@ UNBACKED = [
      "stale booking copy: the quote tool shows his real openings, weekday afternoons and Saturdays"),
     (re.compile(r"engine bay", re.I),
      "an add-on that isn't in the price book or the calculator"),
+    # The call page's Exterior slipped past the next rule until 2026-12-21, when
+    # Mikey said clay isn't in an Exterior. It's prep on correction and coating.
+    (re.compile(r"hand wash, (?:decontamination, )?clay|professional clay bars", re.I),
+     "clay on an Exterior or Full Detail: it isn't included (Mikey, 2026-12-21)"),
     (re.compile(r"clay bar,? (?:and )?(?:wax|treatment)|clay bar, wax or sealant|upholstery shampoo|shampoo on fabric", re.I),
      "more than the price book includes: Exterior is a spray sealant, carpet shampoo is a $20 extra"),
 ]
