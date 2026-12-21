@@ -114,7 +114,10 @@ Rules that follow from that:
   promise. No slogan headings, no "No X. No Y." pairs, no invented scenes, and
   no section that repeats another. `/lake-stevens/` and `/services/` were
   rewritten first and are the model for the rest; the homepage wasn't part of
-  that job. `REWRITE` in `check-site.py` fails the phrases that came out.
+  that job. The service pages followed the same day (interior, exterior, paint
+  correction, ceramic and its two town pages, pet hair, trucks, cost, how
+  long, vs car wash, near me). Next: the other eleven town pages, the blog,
+  About and maintenance. `REWRITE` in `check-site.py` fails the phrases that came out.
 - **"I detail every car" is the whole claim** (Mikey, 2026-12-21). Never "no
   crew", "no subcontractors", "just me" or "one-man", and nothing about who
   else is there.
