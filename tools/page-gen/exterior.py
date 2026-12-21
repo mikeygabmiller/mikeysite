@@ -3,8 +3,8 @@ from lib import *
 
 # What's in the detail is only what the old exterior page already promised
 # (hand wash and dry, wheels and tires, outside glass, spray sealant, door
-# jambs). Clay bar, iron remover and tire shine are NOT listed: other files say
-# clay is part of it, this page never did. Ask Mikey before adding any of them.
+# jambs). No clay bar: Mikey, 2026-12-21. Ask him before adding iron remover
+# or tire shine.
 
 CSS = """/* exterior page only: the wash photo beside its text, and an odd last card */
 .incl li:last-child:nth-child(odd){grid-column:1/-1}
