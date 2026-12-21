@@ -231,7 +231,7 @@ When I'm done we walk around the car together and I fix anything you point at. Y
 ```text
 I come to you. Every job happens in your driveway or your work parking lot, and I do every car myself, so it's the same detailer every time.
 
-Exterior detail, $199–$279: hand wash, decontamination, clay bar, wheels and tires, exterior glass, wax or sealant on the paint.
+Exterior detail, $199–$279: hand wash, wheels and tires, exterior glass, door jambs, spray sealant on the paint.
 
 Interior detail, $249–$329: deep vacuum, steam clean, upholstery shampoo, leather cleaned and conditioned, plastics dressed, interior glass, deodorized. About 90 minutes for a basic interior, 2–4 hours with extraction or pet hair.
 
@@ -265,7 +265,7 @@ otherwise use the line as the description.
 
 | Service name | Price | Description (under 150 characters) |
 |---|---|---|
-| Exterior Detail | $199–$279 | Hand wash, decontamination, clay bar, wheels and tires, exterior glass, wax or sealant. Sedan to van. |
+| Exterior Detail | $199–$279 | Hand wash, wheels and tires, exterior glass, door jambs, spray sealant. Sedan to van. |
 | Interior Detail | $249–$329 | Deep vacuum, steam clean, shampoo, leather cleaned and conditioned, plastics, glass. Sedan to van. |
 | Full Detail | $369–$449 | Interior and exterior together, 3–5 hours. Sedan to van. |
 | Paint Correction | from $400 | Machine polish to take out swirls and scratches. 1-step from $400, 2-step from $650. Quoted after I see the paint. |
