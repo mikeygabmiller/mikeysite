@@ -625,6 +625,11 @@ REWRITE = [
      "a refund tally that isn't backed: say what the guarantee does"),
     (re.compile(r"regular week|(?:in|there|them|Arlington) most weeks", re.I),
      "template copy: say \"I come to you in <town>\""),
+    # The eleven town pages, rewritten 2026-12-21.
+    (re.compile(r"booked in under|hand over a dollar|core service (?:area|cit)|earn their dirt|ready for a reset", re.I),
+     "template copy that came off the town pages: say what happens"),
+    (re.compile(r"\bi drive an? \w+|in a (?:regular )?pickup, not|passenger-vehicle setup", re.I),
+     "what Mikey drives: he doesn't want it on a page (2026-12-21)"),
 ]
 # (/qqc-embed/ is the homepage's calculator, copied, so it's skipped with it.)
 for rel, text in copies.items():

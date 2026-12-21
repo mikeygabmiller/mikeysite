@@ -39,7 +39,7 @@ pages disagreeing is a promise he can't keep on one of them.
 | Capacity | **no weekly number** | "12 cars a week" was retired 2026-09-29 (his real week holds about 7). Scarcity is the live "Next opening" line instead |
 | Payment | after the work, never a deposit. **Cash, check, Venmo or Zelle; no cards or Apple Pay** | a Clean Club card is saved with Stripe, not charged. Methods checked 2026-11-03 against his texts and the dashboard (no card link set); the site had said "Card, Apple Pay" |
 | **Customer provides** | **outdoor water spigot + power outlet** | using theirs is how he keeps prices low. He can bring water and power if there's truly none, "if absolutely necessary" (Mikey, 2026-10-05): copy may say so as the exception, always with that reason, never as the default and never with a price |
-| His car | **a 2005 Honda Accord** | `print/car-decal/README.md` (2026-10-05). Copy never gives him a truck, van or trailer: Mill Creek promised a "low-profile truck" and near-me "same truck" until 2026-11-30 |
+| His car | **a 2005 Honda Accord** | `print/car-decal/README.md` (2026-10-05). Copy never gives him a truck, van or trailer: Mill Creek promised a "low-profile truck" and near-me "same truck" until 2026-11-30. **And never say he drives an Accord, or anything else about his car, on a page, post, ad or text** (Mikey, 2026-12-21) |
 | Licensed / insured | **neither** | Mikey, 2026-10-05. Never claim or hint at either. `outreach/FLEET-EMAILS.md`: no dealership emails until he is |
 | Old or wrong phone numbers | **(425) 232-1355**, **360-799-9312** and **(360) 797-5831** | 232-1355 is still on Yelp and Yahoo (`outreach/DIRECTORIES.md`); 360-799-9312 was on his 2024 Hometown Values ad; 797-5831 isn't his at all, yet it was on Yellow Pages, Nextdoor, his GBP's additional phone and a Google Ads call asset (that one fixed 2026-10-16). Never use any of them |
 
@@ -116,7 +116,7 @@ Rules that follow from that:
   rewritten first and are the model for the rest; the homepage wasn't part of
   that job. The service pages followed the same day (interior, exterior, paint
   correction, ceramic and its two town pages, pet hair, trucks, cost, how
-  long, vs car wash, near me). Next: the other eleven town pages, the blog,
+  long, vs car wash, near me). The other eleven town pages followed the same day. Next: the blog,
   About and maintenance. `REWRITE` in `check-site.py` fails the phrases that came out.
 - **"I detail every car" is the whole claim** (Mikey, 2026-12-21). Never "no
   crew", "no subcontractors", "just me" or "one-man", and nothing about who
@@ -176,7 +176,7 @@ top the same way. Never shorten one into words they didn't say, add a town
 they didn't name, or put a quote under "Google review" that isn't on Google
 (the FTC's 2024 fake-review rule covers all of that). The one punctuation
 change allowed is the house em dash rule. "Matt K." (homepage, maintenance,
-seven city pages) is a real customer who told Mikey directly, not a Google
+Bothell) is a real customer who told Mikey directly, not a Google
 review (Mikey, 2026-11-29). So it's signed "Matt K., a customer": no stars,
 never under a Google label, never in the JSON-LD review data, one wording.
 On 2026-11-03 five more turned up: a "Real Review" box on the Lake Stevens,
