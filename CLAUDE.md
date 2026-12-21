@@ -671,7 +671,9 @@ same rule as the headlight hero. **Image tools:** Canva AI spends Mikey's
 credits (they ran out 2026-12-09), so ask before using it. The Zapier
 ChatGPT image edit is switched on but needs his OpenAI API key; until then
 he runs the prompt in ChatGPT himself and sends the result. Swap in real dirty-console shots when he has them. The card words come from how customers describe their cars in his
-texts; pet hair stays out of them because it's priced on its own.
+texts; pet hair stays out of them because it's priced on its own. The line
+above the cards doesn't mention it either (Mikey, 2026-12-21: too specific,
+most people don't have any); the notes box's example text does.
 
 ## The headlight page (`/headlights/`)
 
