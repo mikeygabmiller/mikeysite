@@ -566,10 +566,13 @@ rhythm, the caption shape, the photo privacy rules and the Rain-Ready offer.
   writes, and the Google Business Profile (four a week) from post 9 of
   `outreach/GBP-POSTS.md`. **Instagram/Facebook posts need their id in
   `APPROVED`; Google Updates post on their own,** and offers
-  wait for Mikey's yes. The Facebook connections expire 2026-12-08. Nextdoor
+  wait for Mikey's yes. An unapproved post is skipped silently (17 were,
+  Nov 3 to Dec 13, 2026), so ask him for the next batch before the approved
+  ones run out. The Facebook sign-ins need renewing (asked 2026-12-21, see
+  `social/AUTOPOST-PLAN.md`). Nextdoor
   has no API for a small business, so it stays a paste.
-- **The Rain-Ready offer (B07) is a promise to customers.** Don't widen it,
-  extend its window, or add a new offer without Mikey saying so.
+- **No offer is in the posts now** (the Rain-Ready one, B07, was deleted
+  2026-12-21). Don't add one without Mikey saying so.
 
 ## The site header
 

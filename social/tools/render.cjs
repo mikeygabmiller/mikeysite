@@ -112,24 +112,6 @@ em{font-style:normal;color:var(--red)}
 .review .src{margin-top:auto;padding-top:34px;border-top:3px solid rgba(0,0,0,.1);display:flex;justify-content:space-between;align-items:center;font-size:30px;font-weight:600;color:#5a5a5a}
 .review .src b{color:#151515;font-weight:800}
 
-/* offer */
-.offer{padding:64px 68px 56px;background:radial-gradient(120% 70% at 100% 0%,rgba(227,25,36,.28),rgba(227,25,36,0) 60%),var(--ink)}
-.offer .eyebrow{color:var(--gold)}
-.offer h1{font-weight:800;font-size:100px;line-height:.96;letter-spacing:-.03em;margin-top:26px}
-.offer .lede{font-size:38px;line-height:1.3;color:var(--muted);margin-top:22px}
-.offer .stack{margin-top:34px;border-radius:24px;background:var(--ink2);border:2px solid rgba(255,255,255,.08);padding:10px 34px}
-.offer .row{display:flex;justify-content:space-between;align-items:baseline;padding:19px 0;border-bottom:2px solid rgba(255,255,255,.08);font-size:36px}
-.offer .row:last-child{border-bottom:0}
-.offer .row .p{font-weight:700;white-space:nowrap}
-.offer .row s{color:rgba(255,255,255,.45);font-weight:500;margin-right:14px;text-decoration-thickness:3px;text-decoration-color:var(--red)}
-.offer .row .free{color:var(--red);font-weight:800;letter-spacing:.06em}
-.offer .row.base{font-weight:700}
-.offer .row.tot{font-weight:800;font-size:40px}
-.offer .row.tot .p{color:var(--gold)}
-.offer .code{margin-top:30px;font-size:35px;line-height:1.3}
-.offer .code b{display:inline-block;background:#fff;color:#111;font-weight:800;letter-spacing:.08em;padding:4px 16px;border-radius:8px;margin:0 4px}
-.offer .guar{margin-top:auto;font-family:'Caveat';font-weight:700;font-size:62px;line-height:1;color:#fff}
-
 /* steps */
 .steps{padding:84px 72px 60px}
 .steps h1{font-weight:800;font-size:92px;line-height:1;letter-spacing:-.03em;margin-top:26px}
@@ -272,25 +254,6 @@ const T = {
     <div class="quote" style="font-size:${quoteSize(s.quote)}px">${s.quote}</div>
     <div class="src"><span>Customer review</span><span><b>5.0</b> across 44 Google reviews</span></div></div>`,
 
-  // The Rain-Ready Full Detail as the homepage, the hanger and the postcard
-  // print it (Mikey, 2026-09-28): book a Full Detail by December 31, 2026 and
-  // ceramic wax, RainX and RainX Anti-Fog come free (anti-fog replaced the polish
-  // on 2026-10-15). Picking Full Detail in the quote
-  // puts them on by themselves, so there's no code word to type.
-  offer: () => `<div class="main offer">
-    <div class="eyebrow">Book by December 31</div>
-    <h1>The Rain-Ready<br><em>Full Detail</em></h1>
-    <div class="lede">Book a full detail and the three<br>things that help most in the rain are free.</div>
-    <div class="stack">
-      <div class="row base"><span>Full detail, inside and out</span><span class="p">from $369</span></div>
-      <div class="row"><span>Ceramic wax</span><span class="p"><s>$20</s><span class="free">FREE</span></span></div>
-      <div class="row"><span>RainX on the glass</span><span class="p"><s>$10</s><span class="free">FREE</span></span></div>
-      <div class="row"><span>RainX Anti-Fog</span><span class="p"><s>$30</s><span class="free">FREE</span></span></div>
-      <div class="row tot"><span>Extras on me</span><span class="p">$60</span></div>
-    </div>
-    <div class="code">Pick <b>Full Detail</b> in the quote. The extras go on by themselves.</div>
-    <div class="guar">You don't pay until you love it.</div></div>`,
-
   steps: () => `<div class="main steps"><div class="eyebrow">Booking with me</div>
     <h1>Four steps.<br><em>No phone tag.</em></h1>
     <ol>
@@ -334,7 +297,7 @@ if (dash) { console.error('em dash in posts.cjs, rewrite it:', dash[0]); process
 (async () => {
   const only = process.argv.slice(2);
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'mikey-social-'));
-  const browser = await chromium.launch();
+  const browser = await chromium.launch(process.env.CHROMIUM ? { executablePath: process.env.CHROMIUM } : {}); // CHROMIUM=/opt/pw-browsers/chromium in a cloud session
   const ctx = await browser.newContext({ deviceScaleFactor: 1 });
   const pg = await ctx.newPage();
 
@@ -386,6 +349,7 @@ Post order and the weekly rhythm are in \`PLAYBOOK.md\`.
     if (p.week !== week) {
       week = p.week;
       md += week === 'bank' ? `\n---\n\n## Bank (ready to go, use to fill any week)\n\n`
+        : week === 'january' ? `\n---\n\n## January 2027 (before/afters and a review)\n\n`
         : week === 'winter' ? `\n---\n\n## Winter, October to December (in this order, three a week)\n\n`
         : `\n---\n\n## Week ${week}\n\n`;
     }

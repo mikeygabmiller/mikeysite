@@ -11,7 +11,7 @@
 //   - At most one ask in any four posts, never two asks in a row.
 //   - Seasonal posts go up while they're true: wipers and headlights before the
 //     clocks go back on Nov 1, cup holders in Halloween week.
-//   - An offer or anything that sells (B07 Rain-Ready, W06 gift cards) waits for
+//   - An offer or anything that sells (W06 gift cards) waits for
 //     Mikey's yes no matter what.
 //
 // Nothing posts until its id is in APPROVED. Mikey approves in the Claude chat;
@@ -28,12 +28,14 @@ const SCHEDULE = [
   ['2026-10-13', 'W01'], ['2026-10-15', 'P13'], ['2026-10-18', 'P06'],
   ['2026-10-20', 'W02'], ['2026-10-22', 'W03'], ['2026-10-25', 'P04'],
   ['2026-10-27', 'P15'], ['2026-10-29', 'P16'], ['2026-11-01', 'P12'],
-  ['2026-11-03', 'P05'], ['2026-11-05', 'P14'], ['2026-11-08', 'P07'],
-  ['2026-11-10', 'B07'], ['2026-11-12', 'P08'], ['2026-11-15', 'W04'],
-  ['2026-11-17', 'P17'], ['2026-11-19', 'P10'], ['2026-11-22', 'B12'],
-  ['2026-11-24', 'P11'], ['2026-11-26', 'P18'], ['2026-11-29', 'P09'],
-  ['2026-12-01', 'W06'], ['2026-12-03', 'W05'], ['2026-12-06', 'W07'],
-  ['2026-12-08', 'W09'], ['2026-12-10', 'B06'], ['2026-12-13', 'W08'],
+  // Nothing was approved for November, so nothing went out until the gift card
+  // post on Dec 1. Rebuilt 2026-12-21: one before/after, one tip, one flexible a week.
+  ['2026-12-01', 'W06'],
+  ['2026-12-27', 'W09'], ['2026-12-29', 'N01'], ['2026-12-31', 'P18'],
+  ['2027-01-03', 'W08'], ['2027-01-05', 'P07'], ['2027-01-07', 'N02'],
+  ['2027-01-10', 'W04'], ['2027-01-12', 'P11'], ['2027-01-14', 'B15'],
+  ['2027-01-17', 'P14'], ['2027-01-19', 'N03'], ['2027-01-21', 'P08'],
+  // Checked and ready for after that: P05, P09, P17, W05, W07, B06. P10 waits for spring.
 ];
 
 // Ids Mikey has said yes to.
@@ -62,7 +64,7 @@ const GBP_BANNED = [
 ];
 
 // These sell something, so they need his yes even after the first month.
-const NEEDS_YES = new Set(['B07', 'W06']);
+const NEEDS_YES = new Set(['W06']);
 
 // What PLAYBOOK.md section 4 counts as an ask: the offer, the guarantee, how
 // booking works, reviews, the map, and the winter-spigot reminder.
@@ -84,7 +86,6 @@ const out = SCHEDULE.map(([date, id], i) => {
   seen.add(id);
   const d = new Date(date + 'T12:00:00Z');
   if (![0, 2, 4].includes(d.getUTCDay())) errors.push(`${id}: ${date} isn't a Tue, Thu or Sun`);
-  if (id === 'B07' && date > RR_LAST_DAY) errors.push('B07: after the Rain-Ready offer ends');
   for (const f of p.images) {
     if (!fs.existsSync(path.join(SOCIAL, 'posts', f))) errors.push(`${id}: missing image ${f}`);
   }
@@ -167,10 +168,14 @@ for (const n of GBP_APPROVED) {
   if (!gbp.some(e => e.id === `GBP${n}`)) errors.push(`GBP ${n}: approved but not in GBP-POSTS.md`);
 }
 
-// One ask in any four posts, never two in a row (launch-day posts count separately).
-for (let i = 0; i < out.length; i++) {
-  const window = out.slice(i, i + 4).filter(e => e.ask);
-  if (window.length > 1) errors.push(`asks too close: ${window.map(e => e.id).join(', ')}`);
+// Today in Pacific time, as YYYY-MM-DD.
+const todayIso = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles' }).format(new Date());
+
+// One ask in any four posts, never two in a row. Judged on what's still to come:
+// what already went out can't be moved.
+const asks = out.map((e, i) => ({ e, i })).filter(x => x.e.ask);
+for (let k = 1; k < asks.length; k++) {
+  if (asks[k].e.date >= todayIso && asks[k].i - asks[k - 1].i < 4) errors.push(`asks too close: ${asks[k - 1].e.id}, ${asks[k].e.id}`);
 }
 for (const id of APPROVED) {
   if (!seen.has(id)) errors.push(`${id}: approved but not scheduled`);
@@ -200,3 +205,11 @@ for (let d = 0; d < 14; d++) {
 console.log(empty.length ? `Google slots still empty in the next 14 days: ${empty.join(', ')}` : 'Google: every slot in the next 14 days is filled');
 const waiting = gbp.filter(e => !e.approved).map(e => e.id);
 if (waiting.length) console.log(`Google posts waiting for Mikey's yes: ${waiting.join(', ')}`);
+
+// An unapproved post is skipped without a word (17 were, Nov 3 to Dec 13, 2026),
+// so say which ones are waiting and when the approved ones run out.
+const ahead = out.filter(e => e.date >= todayIso);
+const socialWaiting = ahead.filter(e => !e.approved).map(e => `${e.id} (${e.date})`);
+if (socialWaiting.length) console.log(`Instagram/Facebook posts waiting for Mikey's yes: ${socialWaiting.join(', ')}`);
+const lastYes = ahead.filter(e => e.approved).pop();
+console.log(lastYes ? `Instagram/Facebook: approved through ${lastYes.date}` : 'Instagram/Facebook: NOTHING approved from today on, so nothing will post');
