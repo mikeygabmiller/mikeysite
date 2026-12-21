@@ -108,6 +108,20 @@ Rules that follow from that:
   book, a 1 to 1.5 hour exterior, "pet hair included" at $249, and a car he
   doesn't own. A line goes up only if the facts table, the price book or
   Mikey backs it. `UNBACKED` in `check-site.py` fails each of those patterns.
+- **Write it like his texts** (Mikey, 2026-12-21: the pages were "too ai
+  unnatural"). Plain sentences, one thing each: "I'll get it as clean as it
+  will go", "I can't guarantee how much will come up". Say what he can't
+  promise. No slogan headings, no "No X. No Y." pairs, no invented scenes, and
+  no section that repeats another. `/lake-stevens/` and `/services/` were
+  rewritten first and are the model for the rest; the homepage wasn't part of
+  that job. `REWRITE` in `check-site.py` fails the phrases that came out.
+- **"I detail every car" is the whole claim** (Mikey, 2026-12-21). Never "no
+  crew", "no subcontractors", "just me" or "one-man", and nothing about who
+  else is there.
+- **Free touch-up within 3 weeks** is for every customer (Mikey, 2026-12-21).
+  The terms page still says 48 hours: ask him before changing it.
+- **Boats, paint gauges and ladders** came off the pages on 2026-12-21 because
+  nothing backed them. Ask him before putting one back.
 - **Never an em dash.** Not `&mdash;`, not the character, not in visible copy,
   meta tags, alt text, JSON-LD, code comments or JS strings. Mikey's call: a
   dash used as punctuation is the clearest tell that a machine wrote the

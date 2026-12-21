@@ -124,7 +124,7 @@ M += faq([
  ('Do I need to be home during the service?', "No. As long as I have access to the car and a place to park, you can be at work or running errands. I'll text when I'm done."),
  ('Do you detail trucks?', 'Yes. A pickup is $239 for the outside. The <a href="/snohomish/truck-detailing.html"' + R + '>truck page</a> has the rest.'),
  ('When and how do I pay?', "You pay when I'm done and you're happy with it, not before. I take cash, check, Venmo or Zelle. No cards right now."),
- ("What if I'm not happy with the result?", "We do a walkthrough together when I'm done. Anything off gets fixed on the spot. Notice something later? I come back free. Still not 100%? Full refund."),
+ ("What if I'm not happy with the result?", "We walk around it together when I'm done, and I fix anything you point at. If something comes up in the next 3 weeks, I come back and touch it up free. Still not right? Full refund."),
 ], related=[
  ('/services/', 'Full Detail, inside and out'), ('/services/interior.html', 'Interior Detail'), ('/ceramic-coating-snohomish-county/', 'Ceramic coating'),
  ('/paint-correction-snohomish-county/', 'Paint correction'), ('/car-detailing-cost-snohomish-county/', 'What detailing costs here'), ('/reviews/', 'All my reviews'),
