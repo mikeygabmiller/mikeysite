@@ -24,8 +24,9 @@ pages disagreeing is a promise he can't keep on one of them.
 | Quote calculator takes | **60 seconds** | never 30, never 90 |
 | Full detail takes | **3–5 hours** | never 3–4 |
 | Basic interior takes | **about 90 minutes** | 2–4 hrs with extraction or pet hair |
-| Exterior detail takes | **about 1–2 hours** | set 2026-10-05 to match the calendar's 2 hr plan (pages had said 1–1.5 and 1.5–2.5); Mikey to confirm |
-| What's in an exterior | **Hand wash and dry, wheels and tires, outside glass, door jambs, spray sealant. No clay bar** | Mikey, 2026-12-21: clay is not included. The call page and `outreach/DIRECTORIES.md` had said it was. Clay stays on the paint correction and ceramic pages, where it's prep |
+| Exterior detail takes | **about 1–2 hours** | confirmed by Mikey, 2026-12-21 |
+| What's in an exterior | **Hand wash and dry, wheels and tires, outside glass, door jambs, spray sealant. No clay bar** | Mikey, 2026-12-21: clay is not included. The call page and `outreach/DIRECTORIES.md` had said it was. Clay stays on the paint correction and ceramic pages, where it's prep Tire shine is **by request**, not on the checklist (whether it costs extra: ask). The $30 exterior polish is **by hand** |
+| Rain | **He has a canopy** | Mikey, 2026-12-21. Copy never says he works through any rain: heavy rain means rescheduling, no fee |
 | Clean Club visit takes | **unconfirmed** | Mikey wasn't sure (2026-10-05). Copy says a club visit takes less than a first detail, never a number |
 | Cars detailed | **300+** | |
 | Google rating | **5.0 across 44 reviews** | what the Business Profile API shows (44 on 2026-11-16: Bryan and Yanai K. on Nov 10 made it 42 written plus 2 star-only; 42 on 2026-11-10 with John P.; 41 on 2026-11-03 with Brittany H.; Muse read 40 on 2026-10-08). `site-stats.js` first, then every hard-coded copy; `check-site.py` finds them |
