@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick Quote | Mikey's Mobile Detailing</title>
+<meta name="robots" content="noindex">
+<!-- Written by tools/qqc-embed.py from the homepage's calculator. Don't edit
+     here: change the calculator in index.html and rerun it with --apply. -->
+<script>
+(function () {
+  // Only ever shown inside another page (qqc-starter.js). Opened on its own it
+  // would have no header and no tracking, so send them to the real one.
+  if (window.top === window) { location.replace('/#booking'); return; }
+  // Everything that reports where a lead came from reads location: the consent
+  // record's page, a print piece's utm_source. Give this frame the address of
+  // the page it's on, so a lead from Everett says Everett.
+  var P = window.parent;
+  try { history.replaceState(null, '', P.location.pathname + P.location.search); } catch (e) {}
+  // One visitor, one set of tags: events go out through the page's own GA4,
+  // Ads and Journey code (site-stats.js), never through a second copy here,
+  // which would count every visit twice.
+  window.MD_VID = P.MD_VID || '';
+  window.gtag = function () {
+    try {
+      if (typeof P.gtag !== 'function') return;
+      P.gtag.apply(P, P.JSON.parse(JSON.stringify([].slice.call(arguments))));
+    } catch (e) {}
+  };
+  window.MDTrack = function (l, d) { try { if (P.MDTrack) P.MDTrack(l, d); } catch (e) {} };
+  try { if (P.MDWatch) P.MDWatch(document); } catch (e) {}
+})();
+</script>
+<style>
+{{TOKENS}}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { background: #1c1c1e; }
+body { background: #1c1c1e; color: var(--text-white); font-family: sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}
+/* The window around this frame is the card, so the card itself has no edge. */
+body #qqcCard { max-width: 520px; border: 0; border-radius: 0; box-shadow: none; padding-top: 18px; }
+@media (max-width: 420px) { body #qqcCard { padding-left: 18px; padding-right: 18px; } }
+</style>
+</head>
+<body>
+{{SPRITE}}
+<section aria-label="Quick Quote Calculator">
+{{CARD}}
+</section>
+<script>
+// The starter's buttons. A vehicle is picked by tapping the calculator's own
+// card, so it runs exactly what a visitor's tap would.
+window.QQCPick = function (v) {
+  var n = { sedan: 0, suv: 40, van: 80 }[v];
+  if (n === undefined) return;
+  var c = document.querySelector('#step1 .choice[data-value="' + n + '"]');
+  if (c && !c.classList.contains('sel')) c.click();
+};
+</script>
+</body>
+</html>

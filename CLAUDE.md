@@ -218,6 +218,32 @@ exactly as before.
   Next year's breaks are his call: add them there.
 - Anything on his Google Calendar blocks a time. That's his off switch.
 
+## The quote starter and the embedded calculator
+
+Mikey, 2026-12-21: the quote calculator should be the main thing on every
+selling page, high up, as an embed, **but the homepage is never an embed**. It
+keeps its own calculator built in and is the master copy.
+
+- **How it works.** A page carries "What are you driving?" with three vehicle
+  buttons near the top (`id="booking"`). A tap opens the calculator over that
+  page (`/qqc-starter.js`) with the car picked; every other link ending
+  `#booking` on the page opens it too. The calculator is `/qqc-embed/`: noindex,
+  loaded on the first tap, not in the sitemap or `llms.txt`.
+- **After any change to the calculator in `index.html`, run
+  `python3 tools/qqc-embed.py --apply`.** It rewrites the embed and every
+  page's starter; `check-site.py` fails until you do. Never edit
+  `qqc-embed/index.html` or a stamped starter by hand (templates:
+  `tools/qqc-embed/`).
+- **Test it:** `NODE_PATH=$(npm root -g) node tools/qqc-embed-test.cjs /everett/`.
+  It fakes the calendar and the lead form, so it never books anything.
+- **Tracking runs through the page, not the frame,** so a lead from Everett says
+  Everett and nothing counts twice. `Opened the quote calculator` in the
+  Journey and `qqc_open` in GA4 count the opens.
+- **Live on Everett only,** as the trial. Next: the other eleven town pages, then
+  Services, near-me, cost, pet hair, and Interior and Exterior. Not on paint
+  correction, headlights, maintenance or ceramic (the calculator doesn't
+  price those) or the legal pages. To add one, see the top of `tools/qqc-embed.py`.
+
 ## The call page (`/onbored/`)
 
 Built 2026-10-03 at Mikey's request. He texts it while he's on the phone with

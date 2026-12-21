@@ -213,7 +213,7 @@ window.MD_STATS = {
     if (al) return al;
     var by = el.getAttribute('aria-labelledby');
     if (by) {
-      var t = document.getElementById(by.split(/\s+/)[0]);
+      var t = el.ownerDocument.getElementById(by.split(/\s+/)[0]);
       if (t && t.textContent.trim()) return t.textContent.trim();
     }
     // innerText first: it puts a space where the page puts a line break, so a
@@ -242,7 +242,7 @@ window.MD_STATS = {
                  s.getAttribute('aria-label') || '';
           if (!name) {
             var by = s.getAttribute('aria-labelledby');
-            var t = by && document.getElementById(by.split(/\s+/)[0]);
+            var t = by && el.ownerDocument.getElementById(by.split(/\s+/)[0]);
             if (t) name = t.textContent;
           }
           if (!name) { var h = s.querySelector('h1,h2,h3'); if (h) name = h.textContent; }
@@ -251,8 +251,9 @@ window.MD_STATS = {
       }
       name = String(name).replace(/\s+/g, ' ').trim().slice(0, 28);
       var r = el.getBoundingClientRect();
-      var full = document.documentElement.scrollHeight || 1;
-      var pct = Math.max(0, Math.min(100, Math.round(((r.top + (window.scrollY || window.pageYOffset || 0)) / full) * 100)));
+      var doc = el.ownerDocument, win = doc.defaultView || window;
+      var full = doc.documentElement.scrollHeight || 1;
+      var pct = Math.max(0, Math.min(100, Math.round(((r.top + (win.scrollY || win.pageYOffset || 0)) / full) * 100)));
       return (name ? 'in ' + name + ', ' : '') + pct + '% down';
     } catch (e) { return ''; }
   }
@@ -270,7 +271,7 @@ window.MD_STATS = {
     try {
       if (el.id) {
         var esc = window.CSS && CSS.escape ? CSS.escape(el.id) : el.id;
-        var lab = document.querySelector('label[for="' + esc + '"]');
+        var lab = el.ownerDocument.querySelector('label[for="' + esc + '"]');
         if (lab) n = lab.textContent;
       }
       if (!n) { var wrap = el.closest('label'); if (wrap) n = wrap.textContent; }
@@ -284,7 +285,7 @@ window.MD_STATS = {
   // stops propagation or navigates away.
   var CLICKABLE = 'a,button,[role="button"],[role="tab"],.btn,input[type="submit"],[data-track],summary,.faq-q,[onclick]';
   var lastClick = '', lastClickAt = 0, deadTaps = 0;
-  document.addEventListener('click', function (ev) {
+  function onClick(ev) {
     try {
       var tg = ev.target;
       if (!tg || !tg.closest) return;
@@ -323,13 +324,13 @@ window.MD_STATS = {
       ga('site_click', { click_label: (what || name).slice(0, 100), click_where: where,
         click_href: href.slice(0, 100), click_kind: what ? 'contact' : (href ? 'link' : 'button') });
     } catch (e) { /* a click must never fail because of tracking */ }
-  }, true);
+  }
 
   // ---- choices and form fields --------------------------------------------
   // A dropdown, a tick box and a radio button say what was picked. A typing box
   // only says that someone started on it, once: what they typed stays theirs
   // until they send the form.
-  document.addEventListener('change', function (ev) {
+  function onChange(ev) {
     try {
       var el = ev.target;
       if (!el || !el.tagName) return;
@@ -346,10 +347,10 @@ window.MD_STATS = {
       push('c', label, w + (el.tagName === 'SELECT' ? ' · ' + fieldName(el) : ''));
       ga('site_click', { click_label: label.slice(0, 100), click_where: w, click_kind: 'choice' });
     } catch (e) { /* ignore */ }
-  }, true);
+  }
 
   var touched = {};
-  document.addEventListener('focusin', function (ev) {
+  function onFocus(ev) {
     try {
       var el = ev.target;
       if (!el || !el.tagName) return;
@@ -363,7 +364,18 @@ window.MD_STATS = {
       push('f', 'Started typing: ' + n, w);
       ga('site_field', { field_name: n, click_where: w });
     } catch (e) { /* ignore */ }
-  }, true);
+  }
+
+  // The quote calculator opened over a page is its own document (/qqc-embed/),
+  // so its taps never reach this one. It calls MDWatch(document) and they land
+  // on the same visitor's timeline, under the page they're really on.
+  function watch(doc) {
+    doc.addEventListener('click', onClick, true);
+    doc.addEventListener('change', onChange, true);
+    doc.addEventListener('focusin', onFocus, true);
+  }
+  watch(document);
+  window.MDWatch = watch;
 
   // ---- which parts of the page they actually reached -----------------------
   // A section counts as "seen" once half of it has been on screen. Reported
@@ -489,7 +501,7 @@ window.MD_STATS = {
 
   // ---- tapped call or text -------------------------------------------------
   // The GA4 and Clarity events are unchanged; the Ads conversion is new.
-  document.addEventListener('click', function (e) {
+  function onContact(e) {
     var a = e.target.closest && e.target.closest('a[href^="tel:"], a[href^="sms:"]');
     if (!a) return;
     var method = a.getAttribute('href').indexOf('sms:') === 0 ? 'text' : 'call';
@@ -515,7 +527,14 @@ window.MD_STATS = {
       if (typeof clarity === 'function') { clarity('event', 'lead_' + method); }
     } catch (err) { /* ignore */ }
     adsConvert(ADS_LEAD, 0);
-  }, true);
+  }
+  document.addEventListener('click', onContact, true);
+  // A call or text tapped inside the embedded calculator counts too (see watch above).
+  var watchTaps = window.MDWatch;
+  window.MDWatch = function (doc) {
+    if (watchTaps) watchTaps(doc);
+    doc.addEventListener('click', onContact, true);
+  };
 
   // ---- a submitted quote ---------------------------------------------------
   // The calculator already fires `qqc_submission` carrying the dollar total.
