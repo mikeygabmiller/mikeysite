@@ -39,7 +39,7 @@ incl = [
  ('Door jambs', 'The dirty edge you see every time the door opens.'),
  ('Spray sealant on the paint', 'About 2 to 3 months of water beading and easier washing.'),
 ]
-s = head2("What's in it", "Same Checklist, <em>Every Car</em>", "Everything below is in the price. Nothing gets added halfway through the job.")
+s = head2("What's in it", "What I Do <em>Outside</em>", "All of this is in the price.")
 s += '\n    <ul class="incl">\n' + ''.join('      <li>%s<span><b>%s</b><span>%s</span></span></li>\n' % (CHECK, a, b) for a, b in incl) + '    </ul>\n'
 s += ('    <div class="extras">\n      <h3>Extras, only if you want them</h3>\n      <ul>\n'
       '        <li><span>Exterior polish<small>Done by hand, for paint that has gone dull because it\'s been a while.</small></span><b>$30</b></li>\n'
@@ -50,7 +50,7 @@ M += sec(s)
 
 M += sizepicker('exterior', (199, 239, 279), 'Your price', 'Pick Your Size. <em>See Your Price.</em>',
   "Tap your vehicle. The calculator opens with the Exterior Detail already picked, asks what shape the car is in, and shows your exact price.",
-  "A car that <b>needs work</b> adds $30 and a <b>war zone</b> adds $60. No judgment at all, I've seen everything. After the price you can pick a time online or have me text you the quote. "
+  "A car that <b>needs work</b> adds $30 and a <b>war zone</b> adds $60. No judgment, I've seen it all. After the price you can pick a time online or have me text you the quote. "
   "Inside needs it too? A <a href=\"/services/\">Full Detail</a> is $369 to $449. On a sedan that's $79 less than booking the two separately.")
 
 M += sec('''    <div class="wash">
@@ -85,7 +85,7 @@ t += '''
     <p class="cc-fine"><a href="/how-long-does-car-detailing-take/" style="color:#ddd">How long every kind of detail takes</a></p>'''
 M += sec(t)
 
-d = head2('The day of', 'How It <em>Goes</em>', "No shop, no drop-off, no waiting room.")
+d = head2('The day of', 'How It <em>Goes</em>', "You don't have to drive it anywhere.")
 d += '\n' + steps([
  ('tag', '60 seconds', 'Get your price', 'Pick your size above and answer two questions. You see one price for your car, not a range.'),
  ('cal', 'Online', 'Pick a time', 'The calculator shows my real openings: weekday afternoons and Saturdays. Or have me text you the quote.'),
