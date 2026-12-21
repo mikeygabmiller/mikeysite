@@ -8,6 +8,10 @@ into `blog/`. Each was checked clean (facts, voice, em dashes, schema) on
 written and checked the same way the same night; their meta line says
 "December 2026" already.
 
+**Re-checked 2026-12-21** against the facts table, `PRICING.md` and the live
+pages, and corrected (condition pricing, headlights, what the exterior ends
+with, a coating's 24 dry hours, Teresa H.'s review).
+
 Each one only says what the site already says Mikey does. Re-read it against
 the facts table before publishing: a price or a fact may have changed since.
 
@@ -36,7 +40,10 @@ Replace `SLUG` with the folder name, then:
 1. `git mv drafts/blog/SLUG blog/SLUG`
 2. In `blog/SLUG/index.html`, set `datePublished` and `dateModified` to the
    day it goes live (they say 2026-11-03 from when they were built). If it
-   goes live after November, change "November 2026" under the headline too.
+   goes live in a different month from the one under the headline, change that
+   too. Its picture waits in `drafts/images/`: move it to
+   `images/illustrations/` and add it under the answer box the way the other
+   posts have it (no caption, not in the schema or `og:image`).
 3. Add its line to the top of the list in `blog/index.html`, `llms.txt` (Blog
    section, top) and `sitemap.xml` (above the newest post). The lines are
    below.
@@ -75,10 +82,11 @@ The RV post went live 2026-11-10, how to pick a detailer 2026-11-16.
 ### wax-vs-sealant-vs-ceramic-coating
 
 - `blog/index.html`: `<li><a href="/blog/wax-vs-sealant-vs-ceramic-coating/">Wax vs Sealant vs Ceramic Coating in Washington Rain</a><p>How long each one lasts here, what each costs, and which one is worth it for your car.</p></li>`
-- `llms.txt`: `- [Wax vs sealant vs ceramic coating](https://mikeysdetailing.com/blog/wax-vs-sealant-vs-ceramic-coating/): wax shortest, sealant months, coating 2 to 7 years by tier; Exterior Detail $199 to $279 ends with wax or sealant; ceramic from $500.`
+- `llms.txt`: `- [Wax vs sealant vs ceramic coating](https://mikeysdetailing.com/blog/wax-vs-sealant-vs-ceramic-coating/): wax shortest, sealant months, coating 2 to 7 years by tier; Exterior Detail $199 to $279 ends with a spray sealant (2 to 3 months); ceramic from $500.`
 - `sitemap.xml`: same shape as above.
-- Link back: in the ceramic page's "Why Ceramic Coating in the PNW?" section, after "waxing every 3 months barely keeps up.": ` <a href="/blog/wax-vs-sealant-vs-ceramic-coating/" style="color:var(--red);">Wax, sealant or coating: which one I'd pick.</a>`
+- Link back: in the ceramic page's "Why Coat a Car Here" section, after "One coating protects it for 2 to 7 years.": ` <a href="/blog/wax-vs-sealant-vs-ceramic-coating/" style="color:var(--red);">Wax, sealant or coating: which one I'd pick.</a>`
 - Read before publishing: it restates the ceramic tiers (Standard $500 2 to 3 yr, Pro $850 3 to 5 yr, Elite $1,300 5 to 7 yr) and the exterior prices. If either changed, change it here.
-- Questions for Mikey: (1) What goes on the paint at the end of your Exterior
-  Detail, wax or a sealant, and why that one? (2) What do you put on your own
+- Questions for Mikey: (1) The site says a spray sealant goes on at the end of
+  your Exterior Detail. Is that right, and why that one? (The call page still
+  says "clay bar" and "wax or sealant", so ask which list is true.) (2) What do you put on your own
   car, and how long does it last on it?
