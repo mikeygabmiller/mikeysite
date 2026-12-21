@@ -3,8 +3,8 @@ from lib import *
 
 # What's in the detail is only what the old exterior page already promised
 # (hand wash and dry, wheels and tires, outside glass, spray sealant, door
-# jambs). No clay bar: Mikey, 2026-12-21. Ask him before adding iron remover
-# or tire shine.
+# jambs). No clay bar: Mikey, 2026-12-21. Ask him before adding iron remover.
+# Tire shine is by request (Mikey, 2026-12-21), so it isn't in the checklist.
 
 CSS = """/* exterior page only: the wash photo beside its text, and an odd last card */
 .incl li:last-child:nth-child(odd){grid-column:1/-1}
@@ -42,7 +42,7 @@ incl = [
 s = head2("What's in it", "Same Checklist, <em>Every Car</em>", "Everything below is in the price. Nothing gets added halfway through the job.")
 s += '\n    <ul class="incl">\n' + ''.join('      <li>%s<span><b>%s</b><span>%s</span></span></li>\n' % (CHECK, a, b) for a, b in incl) + '    </ul>\n'
 s += ('    <div class="extras">\n      <h3>Extras, only if you want them</h3>\n      <ul>\n'
-      '        <li><span>Exterior polish<small>For paint that has gone dull because it\'s been a while.</small></span><b>$30</b></li>\n'
+      '        <li><span>Exterior polish<small>Done by hand, for paint that has gone dull because it\'s been a while.</small></span><b>$30</b></li>\n'
       '        <li><span>Ceramic wax<small>Rain beads up, and road grime has a harder time sticking.</small></span><b>$20</b></li>\n'
       '        <li><span>RainX on the outside glass<small>Water runs off the windshield while you drive.</small></span><b>$10</b></li>\n'
       '      </ul>\n    </div>')
@@ -120,7 +120,7 @@ M += faq([
  ('How long does the sealant last?', 'About 2 to 3 months. While it\'s on there, water beads and the car is easier to wash. If you want years of protection instead, that\'s a <a href="/ceramic-coating-snohomish-county/"' + R + '>ceramic coating</a>, from $500.'),
  ('Will an exterior detail take out scratches?', 'No. Scratches and swirls are in the clear coat, and washing can\'t reach them. Light ones polish out with <a href="/paint-correction-snohomish-county/"' + R + '>paint correction</a>, from $400. If your fingernail catches on it, polishing can make it less noticeable but it needs touch-up paint. <a href="/blog/can-scratches-be-buffed-out/"' + R + '>How to tell which one you have</a>.'),
  ('Do you need access to water and power?', "Yes. I need an outdoor water spigot and a power outlet I can reach, and a spot to park. Using yours is how I keep my prices where they are. If you really don't have one, tell me when you book: I can bring water and power if I have to."),
- ('What if it rains on my appointment day?', "Light rain isn't an issue. I work under cover, or we reschedule at no charge. If a downpour is coming I'll reach out the day before and we'll find a better time."),
+ ('What if it rains on my appointment day?', "Light rain isn't an issue. I have a canopy, or we reschedule at no charge. If a downpour is coming I'll reach out the day before and we'll find a better time."),
  ('Do I need to be home during the service?', "No. As long as I have access to the car and a place to park, you can be at work or running errands. I'll text when I'm done."),
  ('Do you detail trucks?', 'Yes. A pickup is $239 for the outside. The <a href="/snohomish/truck-detailing.html"' + R + '>truck page</a> has the rest.'),
  ('When and how do I pay?', "You pay when I'm done and you're happy with it, not before. I take cash, check, Venmo or Zelle. No cards right now."),
