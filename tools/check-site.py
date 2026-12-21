@@ -615,6 +615,25 @@ for rel, text in copies.items():
         if m_:
             fails.append(f"{rel}: \"{text[max(0, m_.start() - 30):m_.end() + 30].strip()}\" is {why_}")
 
+# 2026-12-21, the copy rewrite (Mikey: the pages read "too AI unnatural"). The
+# homepage was left out of that job, so it's skipped here until he says to
+# change it, and /reviews/ is customers' own words.
+REWRITE = [
+    (re.compile(r"\bno crew\b|subcontractor|rotating (?:crew|staff)|\bjust me\b|\bone-(?:man|person)\b|same hands|start to finish by me", re.I),
+     "more than Mikey claims: say \"I detail every car\" and stop there"),
+    (re.compile(r"\b0 refunds|ever asked for a refund", re.I),
+     "a refund tally that isn't backed: say what the guarantee does"),
+    (re.compile(r"regular week|(?:in|there|them|Arlington) most weeks", re.I),
+     "template copy: say \"I come to you in <town>\""),
+]
+for rel, text in copies.items():
+    if rel in ("index.html", "reviews/index.html") or rel.startswith(NOT_MIKEY):
+        continue
+    for rx_, why_ in REWRITE:
+        m_ = rx_.search(text)
+        if m_:
+            fails.append(f"{rel}: \"{text[max(0, m_.start() - 30):m_.end() + 30].strip()}\" is {why_}")
+
 # Meta descriptions over 155 characters get cut by Google.
 for p in pages:
     m = re.search(r'<meta name="description" content="([^"]*)"', p.read_text(encoding="utf-8"))

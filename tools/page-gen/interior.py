@@ -124,7 +124,7 @@ M += faq([
  ('Someone got sick in the car. Can you deal with that?', 'Yes. Blot up what you can, keep the windows cracked and text me. The smell lives in the carpet and the padding under it, so that is where the work goes.'),
  ('When and how do I pay?', "You pay when I'm done and you're happy with it, not before. I take cash, check, Venmo or Zelle. No cards right now."),
  ('What if it rains?', "This is the PNW, so I work around the weather all the time. If it's pouring I'll reach out to reschedule. A lot of the work is interior or done under cover anyway."),
- ("What if I'm not happy with the result?", "We do a walkthrough together when I'm done. Anything off gets fixed on the spot. Notice something later? I come back free. Still not 100%? Full refund."),
+ ("What if I'm not happy with the result?", "We walk around it together when I'm done, and I fix anything you point at. If something comes up in the next 3 weeks, I come back and touch it up free. Still not right? Full refund."),
 ], related=[
  ('/services/', 'Full Detail, inside and out'), ('/services/exterior.html', 'Exterior Detail'), ('/pet-hair-removal-car-detailing/', 'Pet hair removal'),
  ('/blog/how-to-clean-inside-of-windshield/', 'Cleaning the inside of a windshield'), ('/car-detailing-cost-snohomish-county/', 'What detailing costs here'), ('/reviews/', 'All my reviews'),
