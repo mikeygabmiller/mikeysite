@@ -256,7 +256,8 @@ keeps its own calculator built in and is the master copy.
 - **Tracking runs through the page, not the frame,** so a lead from Everett says
   Everett and nothing counts twice. `Opened the quote calculator` in the
   Journey and `qqc_open` in GA4 count the opens.
-- **Live on Everett only,** as the trial. Next: the other eleven town pages, then
+- **Live on all twelve town pages** (Everett first, the other eleven the same day
+  at Mikey's word). Next, if he says so:
   Services, near-me, cost, pet hair, and Interior and Exterior. Not on paint
   correction, headlights, maintenance or ceramic (the calculator doesn't
   price those) or the legal pages. To add one, see the top of `tools/qqc-embed.py`.
