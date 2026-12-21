@@ -256,7 +256,8 @@ keeps its own calculator built in and is the master copy.
 - **Tracking runs through the page, not the frame,** so a lead from Everett says
   Everett and nothing counts twice. `Opened the quote calculator` in the
   Journey and `qqc_open` in GA4 count the opens.
-- **Live on Everett only,** as the trial. Next: the other eleven town pages, then
+- **Live on all twelve town pages** (Everett first, the other eleven the same day
+  at Mikey's word). Next, if he says so:
   Services, near-me, cost, pet hair, and Interior and Exterior. Not on paint
   correction, headlights, maintenance or ceramic (the calculator doesn't
   price those) or the legal pages. To add one, see the top of `tools/qqc-embed.py`.
@@ -671,7 +672,9 @@ same rule as the headlight hero. **Image tools:** Canva AI spends Mikey's
 credits (they ran out 2026-12-09), so ask before using it. The Zapier
 ChatGPT image edit is switched on but needs his OpenAI API key; until then
 he runs the prompt in ChatGPT himself and sends the result. Swap in real dirty-console shots when he has them. The card words come from how customers describe their cars in his
-texts; pet hair stays out of them because it's priced on its own.
+texts; pet hair stays out of them because it's priced on its own. The line
+above the cards doesn't mention it either (Mikey, 2026-12-21: too specific,
+most people don't have any); the notes box's example text does.
 
 ## The headlight page (`/headlights/`)
 
