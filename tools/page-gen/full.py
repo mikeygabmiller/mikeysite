@@ -54,7 +54,7 @@ s += '\n    <div class="both">\n      <div><h3>Inside</h3>%s</div>\n      <div><
 s += '    <p class="cc-fine">More on each half: <a href="/services/interior.html" style="color:#ddd">the interior</a> and <a href="/services/exterior.html" style="color:#ddd">the exterior</a>.</p>\n'
 s += ('    <div class="extras">\n      <h3>Extras, only if you want them</h3>\n      <ul>\n' + ''.join(
       '        <li><span>%s</span><b>%s</b></li>\n' % x for x in [
-        ('Carpet shampoo', '$20'), ('Exterior polish', '$30'), ('Ceramic wax', '$20'), ('RainX on the outside glass', '$10'),
+        ('Carpet shampoo', '$20'), ('Exterior polish, by hand', '$30'), ('Ceramic wax', '$20'), ('RainX on the outside glass', '$10'),
         ('RainX Anti-Fog on the inside glass', '$30'), ('<a href="/pet-hair-removal-car-detailing/">Heavy pet hair removal</a>', '$50 to $80')]) +
       '      </ul>\n    </div>')
 M += sec(s)
