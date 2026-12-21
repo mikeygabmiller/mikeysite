@@ -605,6 +605,11 @@ paint correction are next, the same way (`reports/2026-11-16-money-pages-handoff
 What a basic interior includes is the list the old page already promised;
 ask Mikey before adding to it.
 
+**Exterior** followed on 2026-12-21 (`tools/page-gen/exterior.py`; Mikey read
+the copy and said yes). It has no before and after pair because there isn't a
+cleared exterior one yet. The Full Detail page is `/services/` itself: rebuild
+it there, never as a second page.
+
 ## The condition photos (quote calculator, step 3)
 
 Since 2026-12-09 each condition card has a photo (`images/cond-*.webp`) and
