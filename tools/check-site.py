@@ -626,8 +626,9 @@ REWRITE = [
     (re.compile(r"regular week|(?:in|there|them|Arlington) most weeks", re.I),
      "template copy: say \"I come to you in <town>\""),
 ]
+# (/qqc-embed/ is the homepage's calculator, copied, so it's skipped with it.)
 for rel, text in copies.items():
-    if rel in ("index.html", "reviews/index.html") or rel.startswith(NOT_MIKEY):
+    if rel in ("index.html", "qqc-embed/index.html", "reviews/index.html") or rel.startswith(NOT_MIKEY):
         continue
     for rx_, why_ in REWRITE:
         m_ = rx_.search(text)
