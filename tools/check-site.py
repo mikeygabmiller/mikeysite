@@ -626,8 +626,9 @@ REWRITE = [
     (re.compile(r"regular week|(?:in|there|them|Arlington) most weeks", re.I),
      "template copy: say \"I come to you in <town>\""),
 ]
+# (/qqc-embed/ is the homepage's calculator, copied, so it's skipped with it.)
 for rel, text in copies.items():
-    if rel in ("index.html", "reviews/index.html") or rel.startswith(NOT_MIKEY):
+    if rel in ("index.html", "qqc-embed/index.html", "reviews/index.html") or rel.startswith(NOT_MIKEY):
         continue
     for rx_, why_ in REWRITE:
         m_ = rx_.search(text)
@@ -744,6 +745,16 @@ for p in pages:
     for a_ in sorted(set(re.findall(r'href="/#([^"]+)"', p.read_text(encoding="utf-8")))):
         if a_ not in _home_ids:
             fails.append(f"{p.relative_to(ROOT)}: links to /#{a_}, which isn't an id on the homepage")
+
+# --- the embedded quote calculator ------------------------------------------------
+# Added 2026-12-21: /qqc-embed/ is made from the homepage's calculator, and the
+# "What are you driving?" starter from one template. A calculator change that
+# isn't rerun would leave a town page quoting a different price than the homepage.
+_spec = _ilu.spec_from_file_location("qqc_embed", ROOT / "tools" / "qqc-embed.py")
+qqc_embed = _ilu.module_from_spec(_spec); _spec.loader.exec_module(qqc_embed)
+for p, want in qqc_embed.wanted().items():
+    if not p.exists() or p.read_text(encoding="utf-8") != want:
+        fails.append(f"{p.relative_to(ROOT)}: quote calculator embed is out of date, run tools/qqc-embed.py --apply")
 
 # --- report -----------------------------------------------------------------
 print("=" * 72)
