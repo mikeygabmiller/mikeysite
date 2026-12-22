@@ -1795,6 +1795,26 @@ header li a[href="#booking"],
 
   <div class="qq-ticker" id="qqTicker"><span class="qq-ticker-label">Running total</span><span class="qq-ticker-amount" id="qqTickerAmt">$0</span></div>
 
+  <!-- They saw a price here before and left without sending it (2026-12-22).
+       Offered on the first two screens, never jumped to: see QUOTE_KEY. -->
+  <style>
+    #qqcCard .qq-back { display:flex; align-items:center; gap:12px; margin:0 0 16px; padding:12px 14px; border:1.5px solid var(--accent); border-radius:14px; background:rgba(var(--accent-rgb), .08); }
+    #qqcCard .qq-back[hidden] { display:none; }
+    #qqcCard .qq-back-tx { flex:1; min-width:0; font-size:15px; font-weight:700; line-height:1.35; color:var(--text); }
+    #qqcCard .qq-back-tx small { display:block; margin-top:2px; font-size:12.5px; font-weight:500; color:var(--text-2); }
+    #qqcCard .qq-back-act { flex:none; display:flex; flex-direction:column; align-items:center; gap:2px; }
+    #qqcCard .qq-back-go { border:0; border-radius:999px; padding:11px 16px; background:var(--accent); color:#fff; font:inherit; font-size:14px; font-weight:800; cursor:pointer; }
+    #qqcCard .qq-back-x { border:0; background:none; padding:6px 10px; color:var(--text-2); font:inherit; font-size:12.5px; text-decoration:underline; cursor:pointer; }
+    #qqcCard .qq-back button:focus-visible { outline:3px solid #fff; outline-offset:2px; }
+  </style>
+  <div class="qq-back" id="qqBack" hidden>
+    <div class="qq-back-tx">Your quote&rsquo;s still here: <span id="qqBackAmt"></span><small id="qqBackWhat"></small></div>
+    <div class="qq-back-act">
+      <button type="button" class="qq-back-go" data-role="back-to-quote">See my quote</button>
+      <button type="button" class="qq-back-x" data-role="forget-quote">Start over</button>
+    </div>
+  </div>
+
   <!-- STEP 1: VEHICLE -->
   <div class="step show" id="step1">
     <h3 class="q-title">What are we detailing?</h3>
@@ -2337,6 +2357,74 @@ header li a[href="#booking"],
     return parts.join(' ');
   }
 
+  // ===== The quote they left behind =====
+  // Once someone has seen a price it's kept on their own device for 30 days, so
+  // coming back to "think about it" isn't starting over. Only the choices and
+  // the car's notes are kept, never a name, number or street, and never the
+  // price: that's worked out again from today's PRICE. Sending it clears it.
+  var QUOTE_KEY = 'md_quote', QUOTE_DAYS = 30, LEFT = null;
+  function forgetQuote(){ LEFT = null; showLeft(false); try { localStorage.removeItem(QUOTE_KEY); } catch (e) {} }
+  function keepQuote(){
+    LEFT = null;
+    if (!S.vehicle || !S.condition) return;
+    try {
+      localStorage.setItem(QUOTE_KEY, JSON.stringify({ at: Date.now(), v: S.vehicle.value, c: S.condition.value,
+        s: Object.keys(S.services), a: Object.keys(S.addons).filter(function(n){ return S.addons[n] > 0; }),
+        rr: rrOn() ? 1 : 0, ymm: val('qqYmm'), notes: val('qqNotes'), also: val('qqAddonNote') }));
+    } catch (e) {} // private window or storage off: they just start fresh
+  }
+  function choiceFor(step, v){ return document.querySelector('#' + step + ' .choice[data-value="' + parseInt(v, 10) + '"]'); }
+  // Read it back, dropping anything that isn't on today's menu.
+  function readLeft(){
+    try {
+      var d = JSON.parse(localStorage.getItem(QUOTE_KEY) || 'null');
+      if (!d || !(Date.now() - d.at < QUOTE_DAYS * 86400000)) return null;
+      d.s = d.s.filter(function(n){ return PRICE[n]; });
+      d.a = d.a.filter(function(n){ return addonPrice(n); });
+      if (!d.s.length || !choiceFor('step1', d.v) || !choiceFor('step3', d.c)) return null;
+      // They saw the hanger's or postcard's free extras, so they still get them.
+      if (d.rr && Date.now() < RR_END){ d.a = d.a.filter(function(n){ return !RR_FREE[n]; }); }
+      d.total = d.v + d.c;
+      d.s.forEach(function(n){ d.total += PRICE[n]; });
+      d.a.forEach(function(n){ d.total += addonPrice(n); });
+      return d;
+    } catch (e) { return null; }
+  }
+  function showLeft(on){ var b = $('qqBack'); if (b) b.hidden = !(on && LEFT); }
+  function offerLeft(){
+    LEFT = readLeft();
+    if (!LEFT) return;
+    $('qqBackAmt').textContent = '$' + LEFT.total;
+    $('qqBackWhat').textContent = LEFT.s.join(' + ') + ' \u00b7 ' + choiceFor('step1', LEFT.v).getAttribute('data-label');
+    showLeft(true);
+  }
+  function reopenLeft(){
+    var d = LEFT; if (!d) return;
+    if (d.rr && Date.now() < RR_END){
+      rrPrinted = true;
+      try { sessionStorage.setItem('md_rr', '1'); } catch (e) {}
+    }
+    var pickOne = function(step, v){
+      var n = choiceFor(step, v);
+      deselect(step, '.choice'); n.classList.add('sel'); n.setAttribute('aria-pressed', 'true');
+      return { value: parseInt(n.getAttribute('data-value'), 10), label: n.getAttribute('data-label') };
+    };
+    S.vehicle = pickOne('step1', d.v); S.condition = pickOne('step3', d.c);
+    var n3 = $('qqNext3'); if (n3) n3.disabled = false;
+    deselect('services', '[data-role="service"]'); S.services = {}; S.addons = {};
+    d.s.forEach(function(n){
+      S.services[n] = PRICE[n];
+      var el = document.querySelector('#services [data-name="' + n + '"]');
+      if (el){ el.classList.add('sel'); el.setAttribute('aria-pressed', 'true'); }
+    });
+    d.a.forEach(function(n){ S.addons[n] = addonPrice(n); });
+    [['qqYmm', d.ymm], ['qqNotes', d.notes], ['qqAddonNote', d.also]].forEach(function(x){ var el = $(x[0]); if (el && x[1]) el.value = x[1]; });
+    refreshNudge(); refreshContinue();
+    if (typeof gtag === 'function') gtag('event', 'qqc_resume', { value: d.total, currency: 'USD' });
+    if (typeof window.MDTrack === 'function') window.MDTrack('Came back to their quote', '$' + d.total + ' \u00b7 ' + d.s.join(' + '));
+    calcQuote();
+  }
+
   function liveTotal(){
     var t=0;
     var sk=Object.keys(S.services); for(var i=0;i<sk.length;i++) t+=PRICE[sk[i]];
@@ -2373,6 +2461,7 @@ header li a[href="#booking"],
     // both of which are chosen after this markup would otherwise have rendered.
     if (n === 4) renderAddons();
     if (n === 2) refreshCardPrices();
+    showLeft(n <= 2);
     var t = $('step'+n); if (t) t.classList.add('show');
     setProgress(n);
     // The masthead (logo, "Quick Quote", subhead, star row) is worth ~200px and is
@@ -2593,6 +2682,7 @@ header li a[href="#booking"],
         (items.length ? ' · ' + items.join(', ') : ''));
     }
     bkPrepare();
+    keepQuote();
     goStep(5);
     animateAmount(total);
   }
@@ -2784,6 +2874,7 @@ header li a[href="#booking"],
   }
   function bkBooked(status, when, city){
     CARS_DONE.push(carLine(when ? 'held for ' + when : ''));
+    forgetQuote();
     var instant = status === 'confirmed';
     var box = $('qqSuccessQuote');
     if (box){
@@ -2856,6 +2947,8 @@ header li a[href="#booking"],
       if (el.disabled) return;
       calcQuote();
     }
+    else if (role === 'back-to-quote') reopenLeft();
+    else if (role === 'forget-quote') forgetQuote();
     else if (role === 'swap-full'){
       var was = S.total;
       unselectService('Interior Detail'); unselectService('Exterior Detail');
@@ -2892,6 +2985,7 @@ header li a[href="#booking"],
       }
     }, false);
 
+    offerLeft();
     var pick = $('qqPickTime');
     if (pick) pick.addEventListener('click', function(){ bkShowTimes(); }, false);
     // Phones only: on a laptop an sms: link opens nothing useful, if anything.
@@ -3022,6 +3116,7 @@ header li a[href="#booking"],
   var SUCCESS_HEAD = ($('qqSuccessHead') || {}).textContent || '', SUCCESS_TIME = ($('qqSuccessTime') || {}).textContent || '';
   function showSuccess(name, phone){
     CARS_DONE.push(carLine('quote by text'));
+    forgetQuote();
     var sh = $('qqSuccessHead'); if (sh && SUCCESS_HEAD) sh.textContent = SUCCESS_HEAD;
     var stm = $('qqSuccessTime'); if (stm && SUCCESS_TIME) stm.textContent = SUCCESS_TIME;
     var box = $('qqSuccessQuote');

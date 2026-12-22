@@ -745,11 +745,15 @@ for p in pages:
 # Added 2026-11-07: nine "/#contact" links (the ceramic page's two Get My Quote
 # buttons among them) and three each of "/#guarantee" and "/#faq" pointed at
 # ids the homepage doesn't have, so they dropped people at the top of it.
-_home_ids = set(re.findall(r'\bid="([^"]+)"', (ROOT / "index.html").read_text(encoding="utf-8")))
+# 2026-12-22: "/#services" is an id, but it's a hidden step inside the calculator,
+# so it dropped people at the top too. Ids in the calculator card don't count.
+_home = (ROOT / "index.html").read_text(encoding="utf-8")
+_card = _home[_home.index('id="qqcCard"') + len('id="qqcCard"'):_home.index("<!-- /qqc-card-col -->")]
+_home_ids = set(re.findall(r'\bid="([^"]+)"', _home.replace(_card, "")))
 for p in pages:
     for a_ in sorted(set(re.findall(r'href="/#([^"]+)"', p.read_text(encoding="utf-8")))):
         if a_ not in _home_ids:
-            fails.append(f"{p.relative_to(ROOT)}: links to /#{a_}, which isn't an id on the homepage")
+            fails.append(f"{p.relative_to(ROOT)}: links to /#{a_}, which isn't a section on the homepage")
 
 # --- the embedded quote calculator ------------------------------------------------
 # Added 2026-12-21: /qqc-embed/ is made from the homepage's calculator, and the

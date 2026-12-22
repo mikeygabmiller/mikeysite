@@ -1943,6 +1943,28 @@ header li a[href="#booking"],
     padding: 16px 28px;
   }
   .mko__btn--ghost:hover { border-color: #fff; background: rgba(255,255,255,0.06); }
+  /* A text link does nothing on most computers (2026-12-22), so a computer gets
+     this form and a phone keeps the one-tap text. */
+  .mko__form, .mko__done { display: none; width: 100%; max-width: 560px; text-align: left; }
+  @media (hover: hover) and (pointer: fine) {
+    .mko__sms { display: none; }
+    .mko__form { display: grid; gap: 12px; }
+    .mko__form[hidden] { display: none; }
+    .mko__done:not([hidden]) { display: block; }
+  }
+  .mko__two { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 520px) { .mko__two { grid-template-columns: 1fr; } }
+  .mko__f { display: grid; gap: 6px; font-size: 14px; font-weight: 700; color: #c9cccf; }
+  .mko__f input { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; font-weight: 500; color: #fff; background: #0d0d0d; border: 1px solid #3a3a3a; border-radius: 12px; padding: 14px 15px; }
+  .mko__f input:focus { outline: 2px solid var(--red-bright, #E23744); outline-offset: 1px; border-color: transparent; }
+  .mko__form .mko__btn { border: 0; }
+  .mko__form .mko__btn[disabled] { opacity: .7; cursor: default; transform: none; }
+  .mko__err { margin: 0; font-size: 14px; color: #ff8a8a; }
+  .mko__err:empty { display: none; }
+  .mko__consent { margin: 0; font-size: 12px; line-height: 1.5; color: #9a9aa0; }
+  .mko__consent a { color: #c0c0c6; }
+  .mko__done { padding: 20px; box-sizing: border-box; border-radius: 14px; border: 1px solid rgba(255,255,255,.3); background: rgba(255,255,255,.05); font-size: 16px; line-height: 1.55; color: #d6d8da; }
+  .mko__done b { color: #fff; }
   .mko__finehint {
     font-size: 13px;
     color: var(--muted);
@@ -2356,7 +2378,19 @@ header li a[href="#booking"],
 
     <!-- CTA -->
     <div class="mko__cta">
-      <a class="mko__btn mko__btn--primary"
+      <form class="mko__form" id="mkoForm" novalidate>
+        <div class="mko__two">
+          <label class="mko__f"><span>Your name</span><input type="text" id="mkoName" autocomplete="name"></label>
+          <label class="mko__f"><span>Your cell, so I can text you</span><input type="tel" id="mkoPhone" inputmode="tel" autocomplete="tel" aria-required="true"></label>
+        </div>
+        <label class="mko__f"><span>Year, make and model</span><input type="text" id="mkoCar" autocomplete="off"></label>
+        <p class="mko__err" id="mkoErr" role="alert" aria-live="assertive"></p>
+        <input type="text" id="mkoHp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+        <p class="mko__consent" id="mkoConsent">By tapping below you agree to receive text messages about your oil change from Mikey&rsquo;s Mobile Detailing at the number above. Msg &amp; data rates may apply. Msg frequency varies. Reply STOP to opt out, HELP for help. <a href="/sms-opt-in/">SMS Terms</a> &middot; <a href="/privacy-policy/">Privacy Policy</a></p>
+        <button type="submit" class="mko__btn mko__btn--primary" id="mkoSend">Lock It In &rarr;</button>
+      </form>
+      <div class="mko__done" id="mkoDone" role="status" hidden><b>Got it.</b> I'll text you from <b>(425) 600-7897</b> to set up a time.</div>
+      <a class="mko__btn mko__btn--primary mko__sms"
          href="sms:+14256007897?&body=Hi%20Mikey!%20I'd%20like%20to%20book%20a%20mobile%20oil%20change%20with%20the%20free%2030-point%20inspection%20this%20week.%20When's%20your%20next%20opening%3F">
         Text Mikey to Lock It In &rarr;
       </a>
@@ -2376,6 +2410,50 @@ header li a[href="#booking"],
     </div>
 
   </div>
+
+  <!-- The computer form. Same path as the gift card form on the homepage: no
+       total and smsConsent false, so the dashboard alerts Mikey and texts
+       nobody on its own. He texts them himself. -->
+  <script>
+  (function(){
+    function $(id){ return document.getElementById(id); }
+    $('mkoForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      var err = $('mkoErr'), btn = $('mkoSend'); err.textContent = '';
+      function done(){ $('mkoForm').hidden = true; $('mkoDone').hidden = false; }
+      if ($('mkoHp').value) return done();
+      var phone = $('mkoPhone').value.trim(), d = phone.replace(/\D/g,'').slice(-10);
+      if (d.length !== 10){ err.textContent = 'Enter a valid cell number so I can text you.'; $('mkoPhone').focus(); return; }
+      var name = $('mkoName').value.trim(), car = $('mkoCar').value.trim();
+      var line = 'Mobile Oil & Filter Change, free 30-point inspection';
+      btn.disabled = true; btn.textContent = 'Sending\u2026';
+      var payload = { name:name, phone:'+1'+d, email:'', location:'', vehicle:car, condition:'', services:line,
+        notes:'Oil change request from the maintenance page, not a booking. Wants a Friday or Saturday slot.',
+        smsConsent:false, type:'quote',
+        consent:{ text:($('mkoConsent').textContent||'').replace(/\s+/g,' ').trim(), at:new Date().toISOString(), source:'maintenance_offer', page:location.href },
+        vid: window.MD_VID || '' };
+      var fd = new FormData();
+      fd.append('access_key','aa7076da-8d1c-427b-979f-03c238686a8e');
+      fd.append('subject','New Oil Change Request: ' + (name || phone));
+      fd.append('from_name','Mikeys Maintenance');
+      fd.append('name', name || '(not given)'); fd.append('phone', phone);
+      fd.append('message', [line, 'Vehicle: ' + (car || '(not given)')].join('\n'));
+      Promise.allSettled([
+        fetch('https://api.web3forms.com/submit',{method:'POST',body:fd}).then(function(r){return r.json();}),
+        fetch('https://texting.mikeysdetailingsnohomish.workers.dev/submit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)}).then(function(r){return r.json();})
+      ]).then(function(rs){
+        if ((rs[0].value && rs[0].value.success) || (rs[1].value && rs[1].value.ok)){
+          if (typeof gtag === 'function') gtag('event','maintenance_request',{});
+          if (typeof window.MDTrack === 'function') window.MDTrack('Oil change request SENT', car || 'no car given');
+          done();
+        } else {
+          btn.disabled = false; btn.innerHTML = 'Lock It In &rarr;';
+          err.textContent = "That didn't go through. Text or call me at (425) 600-7897 instead.";
+        }
+      });
+    });
+  })();
+  </script>
 
   <!-- Offer active Fri 12:00am, Mon 11:59:59pm local. Off Tue/Wed/Thu. -->
   <script>
