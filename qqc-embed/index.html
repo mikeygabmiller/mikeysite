@@ -1,0 +1,1734 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quick Quote | Mikey's Mobile Detailing</title>
+<meta name="robots" content="noindex">
+<!-- Written by tools/qqc-embed.py from the homepage's calculator. Don't edit
+     here: change the calculator in index.html and rerun it with --apply. -->
+<script>
+(function () {
+  // Only ever shown inside another page (qqc-starter.js). Opened on its own it
+  // would have no header and no tracking, so send them to the real one.
+  if (window.top === window) { location.replace('/#booking'); return; }
+  // Everything that reports where a lead came from reads location: the consent
+  // record's page, a print piece's utm_source. Give this frame the address of
+  // the page it's on, so a lead from Everett says Everett.
+  var P = window.parent;
+  try { history.replaceState(null, '', P.location.pathname + P.location.search); } catch (e) {}
+  // One visitor, one set of tags: events go out through the page's own GA4,
+  // Ads and Journey code (site-stats.js), never through a second copy here,
+  // which would count every visit twice.
+  window.MD_VID = P.MD_VID || '';
+  window.gtag = function () {
+    try {
+      if (typeof P.gtag !== 'function') return;
+      P.gtag.apply(P, P.JSON.parse(JSON.stringify([].slice.call(arguments))));
+    } catch (e) {}
+  };
+  window.MDTrack = function (l, d) { try { if (P.MDTrack) P.MDTrack(l, d); } catch (e) {} };
+  try { if (P.MDWatch) P.MDWatch(document); } catch (e) {}
+})();
+</script>
+<style>
+:root {
+  /* Primary brand red - reserved for CTAs, key accents, focus states */
+  --brand-red: #C8102E;
+  --brand-red-dark: #A00C24;
+  --brand-red-glow: rgba(200,16,46,0.30);
+  /* Premium secondary accent (membership / value highlights) */
+  --brand-gold: #C9A24B;
+  --brand-gold-bright: #E4CD8B;
+  --brand-gold-deep: #8C6D2F;
+  --brand-gold-soft: rgba(201,162,75,0.12);
+  --brand-gold-line: rgba(201,162,75,0.34);
+  --bg-black: #0a0a0a;
+  --bg-card: #141414;
+  --bg-card-light: #1a1a1a;
+  --border-dark: #2a2a2a;
+  /* Text scale - all pass WCAG AA on the dark surfaces used here */
+  --text-white: #fff;
+  --text-gray: #c2c2c2;
+  --text-muted: #9a9a9a;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { background: #1c1c1e; }
+body { background: #1c1c1e; color: var(--text-white); font-family: sans-serif; -webkit-font-smoothing: antialiased; overflow-x: hidden; }
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; scroll-behavior: auto !important; }
+}
+/* The window around this frame is the card, so the card itself has no edge. */
+body #qqcCard { max-width: 520px; border: 0; border-radius: 0; box-shadow: none; padding-top: 18px; }
+@media (max-width: 420px) { body #qqcCard { padding-left: 18px; padding-right: 18px; } }
+</style>
+</head>
+<body>
+<style>svg.ic{fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}</style>
+<svg aria-hidden="true" style="display:none">
+<symbol id="sv-ck" class="ic" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+<symbol id="sv-redo" class="ic" viewBox="0 0 24 24"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></symbol>
+<symbol id="sv-back" class="ic" viewBox="0 0 24 24"><path d="m12 19-7-7 7-7"/><path d="M19 12H5"/></symbol>
+<symbol id="sv-pencil" class="ic" viewBox="0 0 24 24"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/><path d="m15 5 4 4"/></symbol>
+<symbol id="sv-eye" class="ic" viewBox="0 0 24 24"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="sv-wand" class="ic" viewBox="0 0 24 24"><path d="m21.64 3.64-1.28-1.28a1.21 1.21 0 0 0-1.72 0L2.36 18.66a1.21 1.21 0 0 0 0 1.72l1.28 1.28a1.2 1.2 0 0 0 1.72 0L21.64 5.36a1.2 1.2 0 0 0 0-1.72"/><path d="m14 7 3 3"/><path d="M5 6v4"/><path d="M19 14v4"/><path d="M10 2v2"/><path d="M7 8H3"/><path d="M21 16h-4"/><path d="M11 3H9"/></symbol>
+<symbol id="sv-car" class="ic" viewBox="0 0 24 24"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></symbol>
+<symbol id="sv-truck" class="ic" viewBox="0 0 24 24"><path d="M14 18V6a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2v11a1 1 0 0 0 1 1h2"/><path d="M15 18H9"/><path d="M19 18h2a1 1 0 0 0 1-1v-3.65a1 1 0 0 0-.22-.624l-3.48-4.35A1 1 0 0 0 17.52 8H14"/><circle cx="17" cy="18" r="2"/><circle cx="7" cy="18" r="2"/></symbol>
+<symbol id="sv-bus" class="ic" viewBox="0 0 24 24"><path d="M8 6v6"/><path d="M15 6v6"/><path d="M2 12h19.6"/><path d="M18 18h3s.5-1.7.8-2.8c.1-.4.2-.8.2-1.2 0-.4-.1-.8-.2-1.2l-1.4-5C20.1 6.8 19.1 6 18 6H4a2 2 0 0 0-2 2v10h3"/><circle cx="7" cy="18" r="2"/><path d="M9 18h5"/><circle cx="16" cy="18" r="2"/></symbol>
+<symbol id="sv-armchair" class="ic" viewBox="0 0 24 24"><path d="M19 9V6a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v3"/><path d="M3 11v5a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5a2 2 0 0 0-4 0v2H7v-2a2 2 0 0 0-4 0Z"/><path d="M5 18v2"/><path d="M19 18v2"/></symbol>
+<symbol id="sv-carfront" class="ic" viewBox="0 0 24 24"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"/><path d="M7 14h.01"/><path d="M17 14h.01"/><rect width="18" height="8" x="3" y="10" rx="2"/><path d="M5 18v2"/><path d="M19 18v2"/></symbol>
+<symbol id="sv-sparkles" class="ic" viewBox="0 0 24 24"><path d="M9.937 15.5A2 2 0 0 0 8.5 14.063l-6.135-1.582a.5.5 0 0 1 0-.962L8.5 9.936A2 2 0 0 0 9.937 8.5l1.582-6.135a.5.5 0 0 1 .963 0L14.063 8.5A2 2 0 0 0 15.5 9.937l6.135 1.581a.5.5 0 0 1 0 .964L15.5 14.063a2 2 0 0 0-1.437 1.437l-1.582 6.135a.5.5 0 0 1-.963 0z"/><path d="M20 3v4"/><path d="M22 5h-4"/><path d="M4 17v2"/><path d="M5 18H3"/></symbol>
+<symbol id="sv-clean" class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="sv-work" class="ic" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+<symbol id="sv-rough" class="ic" viewBox="0 0 24 24"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+<symbol id="sv-droplet" class="ic" viewBox="0 0 24 24"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5C6 11.1 5 13 5 15a7 7 0 0 0 7 7z"/></symbol>
+<symbol id="sv-shield" class="ic" viewBox="0 0 24 24"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></symbol>
+<symbol id="sv-rain" class="ic" viewBox="0 0 24 24"><path d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242"/><path d="M16 14v6"/><path d="M8 14v6"/><path d="M12 16v6"/></symbol>
+</svg>
+<section aria-label="Quick Quote Calculator">
+<style>
+#qqcCard {
+  --accent: #C8102E; --accent-rgb: 200,16,46; --accent-press: #e11533;
+  --gold: #d8b25c; --gold-ink: #2a1e02; --success: #2fb358;
+  --surface: #1c1c1e; --surface-2: #262629; --surface-3: #38383b;
+  --text: #f5f5f7; --text-2: #b0b0b6; --text-3: #8e8e93;
+  --border: rgba(255,255,255,0.12); --border-2: rgba(255,255,255,0.24);
+  --shadow: 0 16px 56px rgba(0,0,0,0.6); --shadow-sm: 0 1px 3px rgba(0,0,0,0.4);
+  position: relative;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  max-width: 480px; margin: 0 auto;
+  background: var(--surface); color: var(--text);
+  border-radius: 28px; border: 1px solid var(--border); box-shadow: var(--shadow);
+  /* clip, not just hidden: a hidden box can still be scrolled sideways inside
+     itself (the glow overhangs it by ~70px), and once that cut off the card's
+     right edge. hidden stays as the fallback for older Safari. */
+  padding: 30px 26px 26px; overflow: hidden; overflow: clip;
+  -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale;
+  letter-spacing: -0.01em; box-sizing: border-box;
+}
+#qqcCard * { box-sizing: border-box; }
+#qqcCard::before {
+  content: ''; position: absolute; top: -90px; right: -70px; width: 230px; height: 230px; border-radius: 50%;
+  background: radial-gradient(circle, rgba(var(--accent-rgb), .16), transparent 70%); pointer-events: none;
+}
+#qqcCard .qq-brand { position: relative; display: inline-flex; align-items: center; gap: 7px; font-size: 12px; font-weight: 680; letter-spacing: 0.05em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; }
+#qqcCard .qq-brand .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 3px rgba(var(--accent-rgb), .22); }
+#qqcCard h2.qq-h { position: relative; font-size: 30px; line-height: 1.08; font-weight: 700; letter-spacing: -0.03em; margin: 0 0 6px; }
+#qqcCard .sub { position: relative; font-size: 16px; color: var(--text-2); margin: 0 0 22px; font-weight: 400; }
+
+#qqcCard .progress { position: relative; margin-bottom: 26px; }
+#qqcCard .progress-track { display: flex; gap: 6px; }
+#qqcCard .progress-seg { flex: 1; height: 4px; border-radius: 980px; background: var(--surface-3); overflow: hidden; }
+#qqcCard .progress-seg i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--accent), var(--accent-press)); border-radius: 980px; transition: width .5s cubic-bezier(.4,0,.2,1); }
+#qqcCard .progress-seg.done i, #qqcCard .progress-seg.active i { width: 100%; }
+#qqcCard .progress-label { margin-top: 10px; font-size: 12.5px; font-weight: 560; color: var(--text-3); }
+
+#qqcCard .step { display: none; }
+#qqcCard .step.show { display: block; animation: qqcStepIn .45s cubic-bezier(.22,1,.36,1) both; }
+@keyframes qqcStepIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: none; } }
+#qqcCard .q-title { font-size: 21px; font-weight: 650; letter-spacing: -0.02em; margin: 0 0 4px; }
+#qqcCard .q-hint { font-size: 14px; color: var(--text-2); margin: 0 0 18px; }
+
+#qqcCard .ic-tile { width: 54px; height: 54px; border-radius: 16px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: linear-gradient(140deg, var(--surface-3), var(--surface-2)); color: var(--text-2); transition: background .3s ease, color .3s ease, transform .35s cubic-bezier(.34,1.4,.64,1), box-shadow .3s ease; }
+#qqcCard .ic-tile svg { width: 30px; height: 30px; }
+#qqcCard .sel .ic-tile { background: linear-gradient(140deg, rgb(var(--accent-rgb)), var(--accent-press)); color: #fff; transform: scale(1.05); box-shadow: 0 10px 22px -8px rgba(var(--accent-rgb), .7); }
+
+#qqcCard .grid { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; }
+#qqcCard .choice { position: relative; background: var(--surface-2); border: 1.5px solid var(--border); border-radius: 18px; padding: 16px 8px 13px; text-align: center; cursor: pointer; transition: border-color .22s ease, background .22s ease, transform .18s cubic-bezier(.34,1.3,.64,1), box-shadow .22s ease; -webkit-tap-highlight-color: transparent; }
+#qqcCard .choice .ic-tile { margin: 0 auto 10px; }
+#qqcCard .choice:hover { border-color: var(--border-2); transform: translateY(-2px); }
+#qqcCard .choice:focus-visible { outline: none; box-shadow: 0 0 0 4px rgba(var(--accent-rgb), .2); border-color: var(--accent); }
+#qqcCard .choice.sel { border-color: var(--accent); background: rgba(var(--accent-rgb), .08); box-shadow: 0 8px 22px -10px var(--accent); }
+#qqcCard .choice .nm { display: block; font-size: 14px; font-weight: 600; letter-spacing: -0.01em; }
+#qqcCard .choice .ds { display: block; font-size: 11.5px; color: var(--text-3); margin-top: 4px; line-height: 1.3; }
+#qqcCard .cond-grid { grid-template-columns: 1fr; gap: 10px; }
+#qqcCard .choice.cond { display: flex; align-items: center; gap: 14px; text-align: left; padding: 10px 40px 10px 10px; }
+#qqcCard .choice.cond:hover { transform: none; }
+#qqcCard .cond-ph { width: 108px; height: 108px; flex: 0 0 108px; border-radius: 12px; object-fit: cover; background: var(--surface-3); }
+#qqcCard .cond-tx { display: block; min-width: 0; }
+#qqcCard .choice.cond .nm { font-size: 16px; }
+#qqcCard .choice.cond .ds { font-size: 13.5px; color: var(--text-2); line-height: 1.35; }
+#qqcCard .qq-dur { display: flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 600; color: var(--text); margin: -6px 0 18px; }
+#qqcCard .qq-dur[hidden] { display: none; }
+#qqcCard .qq-dur::before { content: ""; flex: 0 0 18px; height: 18px; background: var(--accent); -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E") center/contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.4' stroke-linecap='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 7v5l3 2'/%3E%3C/svg%3E") center/contain no-repeat; }
+
+#qqcCard .badge { position: absolute; top: 9px; right: 9px; width: 21px; height: 21px; border-radius: 50%; background: var(--accent); color: #fff; display: flex; align-items: center; justify-content: center; opacity: 0; transform: scale(.4); transition: opacity .25s ease, transform .3s cubic-bezier(.34,1.5,.64,1); }
+#qqcCard .badge svg { width: 12px; height: 12px; }
+#qqcCard .sel > .badge, #qqcCard .sel > .hero-main .badge { opacity: 1; transform: scale(1); }
+
+#qqcCard .hero { position: relative; display: block; width: 100%; text-align: left; cursor: pointer; margin: 12px 0 0; border: 1.8px solid var(--border-2); border-radius: 20px; padding: 18px; background: linear-gradient(150deg, rgba(var(--accent-rgb), .12), var(--surface-2) 70%); transition: border-color .25s ease, box-shadow .25s ease, transform .2s ease, background .3s ease; -webkit-tap-highlight-color: transparent; }
+#qqcCard .hero:hover { border-color: var(--accent); transform: translateY(-2px); }
+#qqcCard .hero:focus-visible { outline: none; box-shadow: 0 0 0 4px rgba(var(--accent-rgb), .22); }
+#qqcCard .hero.sel { border-color: var(--accent); background: linear-gradient(150deg, rgba(var(--accent-rgb), .2), var(--surface-2) 75%); box-shadow: 0 14px 34px -14px var(--accent); }
+#qqcCard .ribbon { position: absolute; top: 0; left: 18px; transform: translateY(-50%); display: inline-flex; align-items: center; gap: 4px; background: linear-gradient(135deg, var(--gold), #a9802c); color: var(--gold-ink); font-size: 10.5px; font-weight: 760; letter-spacing: .04em; padding: 5px 11px; border-radius: 980px; box-shadow: 0 5px 14px rgba(0,0,0,.35); overflow: hidden; }
+#qqcCard .ribbon svg { width: 11px; height: 11px; }
+#qqcCard .ribbon::after { content: ''; position: absolute; inset: 0; background: linear-gradient(110deg, transparent 35%, rgba(255,255,255,.5) 50%, transparent 65%); transform: translateX(-130%); animation: qqcShimmer 4s ease-in-out infinite; }
+@keyframes qqcShimmer { 0%, 55% { transform: translateX(-130%); } 100% { transform: translateX(130%); } }
+#qqcCard .hero-main { display: flex; align-items: center; gap: 14px; }
+#qqcCard .hero .ic-tile { width: 58px; height: 58px; border-radius: 17px; }
+#qqcCard .hero .ic-tile svg { width: 33px; height: 33px; }
+#qqcCard .hero-info { flex: 1; min-width: 0; }
+#qqcCard .hero-info .t { display: block; font-weight: 700; font-size: 18px; letter-spacing: -0.02em; }
+#qqcCard .hero-info .d { display: block; font-size: 13px; color: var(--text-2); margin-top: 2px; }
+#qqcCard .hero-info .save { display: block; margin-top: 6px; font-size: 12px; font-weight: 680; line-height: 1.3; color: var(--accent); }
+#qqcCard .hero-price { display: flex; flex-direction: column; align-items: flex-end; gap: 9px; flex-shrink: 0; }
+#qqcCard .hero-price .amt { font-weight: 800; font-size: 25px; letter-spacing: -0.03em; }
+#qqcCard .hero .badge { position: static; opacity: .3; transform: scale(1); width: 24px; height: 24px; background: transparent; border: 2px solid var(--border-2); color: var(--accent); }
+#qqcCard .hero .badge svg { width: 13px; height: 13px; opacity: 0; transition: opacity .2s; }
+#qqcCard .hero.sel .badge { opacity: 1; background: var(--accent); border-color: var(--accent); color: #fff; }
+#qqcCard .hero.sel .badge svg { opacity: 1; }
+#qqcCard .hero.suggest { border-color: var(--accent); animation: qqcSuggest 1.7s ease-in-out infinite; }
+@keyframes qqcSuggest { 0%, 100% { box-shadow: 0 0 0 0 rgba(var(--accent-rgb), 0); } 50% { box-shadow: 0 0 0 6px rgba(var(--accent-rgb), .16); } }
+
+#qqcCard .or-divider { display: flex; align-items: center; gap: 12px; margin: 18px 2px 14px; color: var(--text-3); font-size: 12px; font-weight: 560; }
+#qqcCard .or-divider::before, #qqcCard .or-divider::after { content: ''; flex: 1; height: 1px; background: var(--border); }
+
+#qqcCard .duo { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+#qqcCard .svc-card { position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 10px; background: var(--surface-2); border: 1.5px solid var(--border); border-radius: 18px; padding: 16px; cursor: pointer; transition: border-color .22s ease, background .22s ease, transform .18s ease, box-shadow .22s ease; -webkit-tap-highlight-color: transparent; }
+#qqcCard .svc-card .ic-tile { width: 46px; height: 46px; border-radius: 13px; }
+#qqcCard .svc-card .ic-tile svg { width: 27px; height: 27px; }
+#qqcCard .svc-card:hover { border-color: var(--border-2); transform: translateY(-2px); }
+#qqcCard .svc-card:focus-visible { outline: none; box-shadow: 0 0 0 4px rgba(var(--accent-rgb), .2); border-color: var(--accent); }
+#qqcCard .svc-card.sel { border-color: var(--accent); background: rgba(var(--accent-rgb), .08); box-shadow: 0 8px 22px -12px var(--accent); }
+#qqcCard .svc-card .t { font-size: 15px; font-weight: 620; letter-spacing: -0.01em; }
+#qqcCard .svc-card .price { font-size: 18px; font-weight: 740; letter-spacing: -0.02em; }
+
+#qqcCard .group-label { font-size: 12px; font-weight: 640; letter-spacing: 0.04em; text-transform: uppercase; color: var(--text-3); margin: 22px 4px 10px; }
+/* Was `1fr 1fr`. A bare `1fr` is `minmax(auto, 1fr)`, so each track floors at the
+   chip's min-content (~153px), on a phone, where the card is only 264px wide
+   inside, the two tracks plus the gap came to 316px and the card's overflow:hidden
+   sliced the whole right-hand column off mid-word. It read as a row of cards you
+   were meant to swipe, and no amount of swiping moved it. auto-fit + a min track
+   drops to one column whenever two won't genuinely fit, so nothing is ever half
+   shown; min() keeps the track itself from overflowing a very narrow card. */
+#qqcCard .addon-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 10px; }
+/* Grid items default to min-width:auto, which is what let the chips push their
+   tracks wider than the grid in the first place. */
+#qqcCard .addon-grid .chip { min-width: 0; }
+#qqcCard .chip { position: relative; display: flex; align-items: center; gap: 11px; background: var(--surface-2); border: 1.5px solid var(--border); border-radius: 14px; padding: 11px 12px; cursor: pointer; transition: border-color .2s ease, background .2s ease, transform .15s ease; -webkit-tap-highlight-color: transparent; }
+#qqcCard .chip:hover { border-color: var(--border-2); }
+#qqcCard .chip:focus-visible { outline: none; box-shadow: 0 0 0 4px rgba(var(--accent-rgb), .18); border-color: var(--accent); }
+#qqcCard .chip .ic-mini { width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0; display: flex; align-items: center; justify-content: center; background: var(--surface-3); color: var(--text-2); transition: background .25s, color .25s, transform .3s cubic-bezier(.34,1.4,.64,1); }
+#qqcCard .chip .ic-mini svg { width: 21px; height: 21px; }
+#qqcCard .chip .ctext { flex: 1; min-width: 0; line-height: 1.2; }
+#qqcCard .chip .ct { display: block; font-size: 13.5px; font-weight: 580; }
+#qqcCard .chip .cp { display: block; font-size: 12px; color: var(--text-3); margin-top: 1px; }
+#qqcCard .chip.sel { border-color: var(--accent); background: rgba(var(--accent-rgb), .09); }
+#qqcCard .chip.sel .ic-mini { background: linear-gradient(140deg, rgb(var(--accent-rgb)), var(--accent-press)); color: #fff; transform: scale(1.06); }
+
+#qqcCard .notes-label { display: block; font-size: 13.5px; font-weight: 580; color: var(--text); margin: 24px 2px 9px; }
+#qqcCard .notes-label span { color: var(--text-3); font-weight: 400; }
+
+#qqcCard .nav { display: flex; gap: 10px; margin-top: 22px; }
+#qqcCard .btn { appearance: none; border: 0; cursor: pointer; font: inherit; font-weight: 600; font-size: 17px; letter-spacing: -0.01em; padding: 15px 20px; border-radius: 14px; width: 100%; display: flex; align-items: center; justify-content: center; gap: 6px; transition: background .2s ease, color .2s, transform .12s ease, opacity .2s, box-shadow .2s; }
+#qqcCard .btn:active { transform: scale(.985); }
+#qqcCard .btn-primary { background: var(--accent); color: #fff; box-shadow: 0 10px 24px -12px var(--accent); }
+#qqcCard .btn-primary:hover { background: var(--accent-press); }
+#qqcCard .btn-primary:disabled { background: var(--surface-3); color: var(--text-3); cursor: not-allowed; box-shadow: none; }
+#qqcCard .btn-ghost { background: transparent; color: var(--text-2); flex: 0 0 auto; width: auto; padding: 15px 18px; }
+#qqcCard .btn-ghost:hover { color: var(--text); background: var(--surface-2); }
+#qqcCard .nav .btn-primary { flex: 1; }
+/* Steps 2 to 4 are taller than an iPhone SE or a 360px Android even with the
+   masthead folded away, so on phones their Back / Continue row sticks to the
+   bottom of the screen until the step's own end scrolls up to meet it. Needs
+   the card's overflow:clip: overflow:hidden would make the card the sticky
+   container and the row would never pin (older Safari gets the plain row). */
+@media (max-width: 600px) {
+  #qqcCard #step2 .nav, #qqcCard #step3 .nav, #qqcCard #step4 .nav {
+    position: sticky; bottom: 0; z-index: 2;
+    padding: 14px 0 calc(10px + env(safe-area-inset-bottom, 0px));
+    background: linear-gradient(to bottom, rgba(28,28,30,0), var(--surface) 14px);
+  }
+}
+
+#qqcCard .amount { text-align: center; font-size: 64px; font-weight: 700; letter-spacing: -0.04em; margin: 6px 0 2px; font-variant-numeric: tabular-nums; }
+#qqcCard .amount.lit { animation: qqcAmountPop .45s cubic-bezier(.34,1.5,.64,1); }
+@keyframes qqcAmountPop { 0% { transform: scale(.88); } 100% { transform: scale(1); } }
+#qqcCard .amount-sub { text-align: center; font-size: 13.5px; color: var(--text-3); margin: 0 0 13px; }
+#qqcCard .breakdown { background: var(--surface-2); border: 1px solid var(--border); border-radius: 18px; padding: 8px 16px 14px; margin-bottom: 14px; }
+#qqcCard .bd-head { font-size: 12px; font-weight: 640; text-transform: uppercase; letter-spacing: .04em; color: var(--text-3); padding: 8px 0 4px; }
+#qqcCard .inc-row { display: flex; align-items: center; gap: 11px; padding: 9px 0; font-size: 15px; font-weight: 520; }
+#qqcCard .inc-row + .inc-row { border-top: 1px solid var(--border); }
+#qqcCard .inc-check { width: 21px; height: 21px; border-radius: 50%; background: rgba(var(--accent-rgb), .18); color: var(--accent); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+#qqcCard .inc-check svg { width: 12px; height: 12px; }
+#qqcCard .inc-ctx { margin-top: 8px; padding-top: 11px; border-top: 1px solid var(--border); font-size: 13px; color: var(--text-3); }
+#qqcCard .inc-note { margin-top: 11px; padding: 11px 13px; font-size: 13.5px; color: var(--text-2); background: var(--surface-3); border-radius: 12px; line-height: 1.45; }
+#qqcCard .inc-note b { color: var(--text-3); font-weight: 600; display: block; font-size: 11px; text-transform: uppercase; letter-spacing: .04em; margin-bottom: 3px; }
+
+#qqcCard .form { display: grid; grid-template-columns: minmax(0, 1fr); gap: 10px; margin-bottom: 6px; }
+#qqcCard .field { position: relative; }
+#qqcCard .field input, #qqcCard .field textarea { width: 100%; font: inherit; font-size: 16px; background: var(--surface-2); color: var(--text); border: 1.5px solid var(--border); border-radius: 13px; padding: 12px 16px; transition: border-color .2s ease, box-shadow .2s ease, background .2s; }
+#qqcCard .field textarea { resize: vertical; min-height: 76px; line-height: 1.45; padding: 14px 16px; }
+#qqcCard .field input::placeholder, #qqcCard .field textarea::placeholder { color: var(--text-3); }
+#qqcCard .field input:focus, #qqcCard .field textarea:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 4px rgba(var(--accent-rgb), .16); }
+#qqcCard .field input.err { border-color: var(--accent); box-shadow: 0 0 0 4px rgba(var(--accent-rgb), .16); }
+#qqcCard .field .msg { font-size: 12px; color: var(--accent); margin: 5px 4px 0; display: none; }
+#qqcCard .field.bad .msg { display: block; }
+/* Required-field highlight: only Name + Phone need filling, so make that obvious */
+/* The text-me fields are drawn like step 8's: red only after a send that's
+   missing something (.bad / .err). Red borders and REQUIRED badges before
+   anyone had typed read as "you already did this wrong". */
+#qqcCard .consent { font-size: 11.5px; color: var(--text-3); line-height: 1.45; margin: 14px 2px 16px; text-align: center; }
+/* Masthead collapse: from step 2 on, the brand/title/subhead/star row stop
+   earning their ~200px and start pushing each step's button off the screen. */
+#qqcCard.compact .qq-brand,
+#qqcCard.compact h2.qq-h,
+#qqcCard.compact .sub,
+#qqcCard.compact .qq-cardproof { display: none; }
+#qqcCard.compact { padding-top: 22px; }
+#qqcCard.compact .progress { margin-bottom: 20px; }
+
+#qqcCard .hero-info .rr-line { display: block; margin-top: 6px; font-size: 12px; font-weight: 640; color: var(--gold); }
+#qqcCard .hero-info .rr-line[hidden] { display: none; }
+#qqcCard .inc-row.is-free .inc-price s { opacity: .6; margin-right: 3px; }
+#qqcCard .inc-row.is-free .inc-price { color: var(--gold); }
+#qqcCard .save-tip { display: none; margin: 12px 2px 0; font-size: 13px; font-weight: 640; color: var(--accent); }
+
+/* Compact optional extras on step 3 */
+#qqcCard .duo-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-top: 9px; }
+/* Side by side down to 340px: at 375 each box is 143px, same as on a 390 phone,
+   and stacking them is what pushed step 3's Continue off an iPhone SE. */
+@media (max-width: 340px) { #qqcCard .duo-fields { grid-template-columns: 1fr; } }
+#qqcCard .trust { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; font-size: 12px; color: var(--text-3); margin-top: 14px; }
+#qqcCard .trust span { display: inline-flex; align-items: center; gap: 5px; }
+#qqcCard .trust svg { width: 13px; height: 13px; color: var(--success); }
+
+#qqcCard .qq-error { display: none; background: rgba(var(--accent-rgb), 0.08); border: 1px solid rgba(var(--accent-rgb), 0.45); border-radius: 12px; padding: 16px; margin: 14px 0; text-align: center; }
+#qqcCard .qq-error p { margin: 0 0 12px; font-size: 13.5px; color: #f0c4c4; line-height: 1.55; }
+#qqcCard .qq-error a { display: inline-block; background: var(--accent); color: #fff; padding: 13px 20px; border-radius: 9px; font-weight: 800; font-size: 14.5px; text-decoration: none; }
+
+#qqcCard .success { text-align: center; padding: 18px 0 8px; }
+#qqcCard .qq-another { display:block; width:100%; min-height:50px; margin:4px 0 16px; background:transparent; color:var(--text); border:1.5px solid var(--border-2); font-size:16px; font-weight:700; }
+#qqcCard .qq-another:hover { border-color:var(--text-2); }
+#qqcCard .success .ring { position: relative; width: 78px; height: 78px; margin: 0 auto 18px; border-radius: 50%; background: linear-gradient(140deg, #38c46a, var(--success)); display: flex; align-items: center; justify-content: center; box-shadow: 0 14px 32px -8px var(--success); animation: qqcRingPop .55s cubic-bezier(.34,1.56,.64,1) both; }
+#qqcCard .success .ring svg { width: 40px; height: 40px; color: #fff; position: relative; z-index: 1; }
+#qqcCard .success .ring::before, #qqcCard .success .ring::after { content: ''; position: absolute; inset: 0; border-radius: 50%; border: 2px solid var(--success); animation: qqcRipple 1.9s ease-out infinite; }
+#qqcCard .success .ring::after { animation-delay: .7s; }
+@keyframes qqcRingPop { 0% { transform: scale(0); opacity: 0; } 60% { transform: scale(1.12); } 100% { transform: scale(1); opacity: 1; } }
+@keyframes qqcRipple { 0% { transform: scale(1); opacity: .45; } 100% { transform: scale(2.1); opacity: 0; } }
+#qqcCard .success h3 { font-size: 24px; font-weight: 680; letter-spacing: -0.02em; margin: 0 0 8px; }
+#qqcCard .success p { font-size: 15px; color: var(--text-2); line-height: 1.5; margin: 0 0 6px; }
+#qqcCard .success a.call { color: var(--accent); font-weight: 680; text-decoration: none; }
+#qqcCard .success .sig { color: var(--text-3); font-size: 13px; margin-top: 14px; }
+#qqcCard .qq-success-quote { display: inline-block; margin: 0 0 14px; padding: 11px 20px; border-radius: 14px; background: rgba(var(--accent-rgb), .1); border: 1px solid rgba(var(--accent-rgb), .3); }
+#qqcCard .qq-success-quote .sq-amt { display: block; font-size: 32px; font-weight: 800; letter-spacing: -.03em; color: var(--text); font-variant-numeric: tabular-nums; line-height: 1.1; }
+#qqcCard .qq-success-quote .sq-svc { display: block; font-size: 12.5px; color: var(--text-2); margin-top: 3px; }
+
+#qqcCard .qq-ticker { display:none; align-items:center; justify-content:space-between; background:rgba(var(--accent-rgb),.08); border:1px solid rgba(var(--accent-rgb),.22); border-radius:12px; padding:10px 16px; margin-bottom:20px; }
+#qqcCard .qq-ticker-label { font-size:12px; font-weight:640; letter-spacing:.04em; text-transform:uppercase; color:var(--text-3); }
+#qqcCard .qq-ticker-amount { font-size:22px; font-weight:780; letter-spacing:-.03em; color:var(--text); font-variant-numeric:tabular-nums; }
+#qqcCard .inc-row { justify-content:space-between; }
+#qqcCard .inc-price { margin-left:auto; font-size:14px; font-weight:640; color:var(--text-2); white-space:nowrap; }
+#qqcCard .inc-name { min-width:0; }
+#qqcCard .inc-ctxline { display:block; font-size:11.5px; font-weight:500; color:var(--text-3); margin-top:2px; }
+@media (max-width: 380px) {
+  #qqcCard { padding: 26px 18px 22px; }
+  #qqcCard h2.qq-h { font-size: 26px; }
+  #qqcCard .sub { margin-bottom: 16px; }
+  #qqcCard .progress { margin-bottom: 20px; }
+  #qqcCard .amount { font-size: 54px; }
+  /* .duo (Interior / Exterior) stays two across: at 375 each card is 142px, the
+     same as on a 390 phone, and stacking them cost 150px and step 2's Continue. */
+}
+@media (prefers-reduced-motion: reduce) {
+  #qqcCard *, #qqcCard *::before, #qqcCard *::after { animation-duration: .001ms !important; animation-iteration-count: 1 !important; transition-duration: .001ms !important; }
+}
+</style>
+
+<div id="qqcCard">
+
+  <span class="qq-brand"><span class="dot"></span> Mikey's Detailing</span>
+  <h2 class="qq-h">Quick Quote</h2>
+  <p class="sub">Build your detail. Get a price in 60 seconds.</p>
+
+  <!-- Mobile-only social proof (desktop shows the side panel instead) -->
+  <style>
+    #qqcCard .qq-cardproof{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 9px;margin:-2px 0 6px;font-size:12.5px;color:#b0b0b6;line-height:1.3;text-align:center;}
+    #qqcCard .qq-cardproof .qq-cp-stars{color:#d8b25c;letter-spacing:1px;font-size:13px;}
+    #qqcCard .qq-cardproof strong{color:#f5f5f7;font-weight:700;}
+    @media (min-width:980px){ #qqcCard .qq-cardproof{display:none;} }
+  </style>
+  <div class="qq-cardproof" aria-label="Customer rating">
+    <span class="qq-cp-stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+    <span><strong data-md-rating>5.0</strong> on Google &middot; <strong data-md-reviews="{n}">44</strong> reviews &middot; <strong data-md-cars>300</strong>+ cars detailed</span>
+  </div>
+
+  <div class="progress">
+    <div class="progress-track">
+      <div class="progress-seg active" data-seg="1"><i></i></div>
+      <div class="progress-seg" data-seg="2"><i></i></div>
+      <div class="progress-seg" data-seg="3"><i></i></div>
+      <div class="progress-seg" data-seg="4"><i></i></div>
+      <div class="progress-seg" data-seg="5"><i></i></div>
+    </div>
+    <div class="progress-label" id="qqProgLabel">Step 1 of 5 &middot; Your vehicle</div>
+  </div>
+
+  <div class="qq-ticker" id="qqTicker"><span class="qq-ticker-label">Running total</span><span class="qq-ticker-amount" id="qqTickerAmt">$0</span></div>
+
+  <!-- STEP 1: VEHICLE -->
+  <div class="step show" id="step1">
+    <h3 class="q-title">What are we detailing?</h3>
+    <p class="q-hint">Pick your vehicle size.</p>
+    <div class="grid">
+      <div class="choice" data-role="vehicle" data-value="0" data-label="Sedan / Compact" tabindex="0" role="button" aria-pressed="false">
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <span class="ic-tile"><svg class="ic"><use href="#sv-car"/></svg></span>
+        <span class="nm">Sedan</span><span class="ds">Compact / coupe</span>
+      </div>
+      <div class="choice" data-role="vehicle" data-value="40" data-label="SUV / Truck" tabindex="0" role="button" aria-pressed="false">
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <span class="ic-tile"><svg class="ic"><use href="#sv-truck"/></svg></span>
+        <span class="nm">SUV / Truck</span><span class="ds">Crossover / pickup</span>
+      </div>
+      <div class="choice" data-role="vehicle" data-value="80" data-label="Van / XL SUV" tabindex="0" role="button" aria-pressed="false">
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <span class="ic-tile"><svg class="ic"><use href="#sv-bus"/></svg></span>
+        <span class="nm">Van / XL</span><span class="ds">Minivan / 3-row</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- STEP 2: SERVICES -->
+  <div class="step" id="step2">
+    <h3 class="q-title">Choose your detail</h3>
+    <p class="q-hint">Grab the full package, or build your own.</p>
+    <div id="services">
+      <div class="hero" id="qqHeroFull" data-role="service" data-name="Full Detail" data-value="369" tabindex="0" role="button" aria-pressed="false">
+        <span class="ribbon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.5l2.9 6 6.6.7-4.9 4.4 1.4 6.4L12 17.8 5.9 20l1.5-6.4L2.5 9.2l6.6-.7z"/></svg> Most Popular</span>
+        <div class="hero-main">
+          <span class="ic-tile"><svg class="ic"><use href="#sv-sparkles"/></svg></span>
+          <div class="hero-info">
+            <span class="t">Full Detail</span>
+            <span class="d">Inside &amp; out, the complete works</span>
+            <span class="save">Save $79 vs. buying separately</span>
+            <span class="rr-line" data-rr hidden>+ ceramic wax, RainX &amp; anti-fog free until Dec 31</span>
+          </div>
+          <div class="hero-price">
+            <span class="amt">$369</span>
+            <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+          </div>
+        </div>
+      </div>
+      <div class="or-divider">or build your own</div>
+      <div class="duo">
+        <div class="svc-card" data-role="service" data-name="Interior Detail" data-value="249" tabindex="0" role="button" aria-pressed="false">
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span class="ic-tile"><svg class="ic"><use href="#sv-armchair"/></svg></span>
+          <span class="t">Interior</span><span class="price">$249</span>
+        </div>
+        <div class="svc-card" data-role="service" data-name="Exterior Detail" data-value="199" tabindex="0" role="button" aria-pressed="false">
+          <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+          <span class="ic-tile"><svg class="ic"><use href="#sv-carfront"/></svg></span>
+          <span class="t">Exterior</span><span class="price">$199</span>
+        </div>
+      </div>
+    </div>
+    <p class="save-tip" id="qqSaveTip"></p>
+    <div class="nav">
+      <button type="button" class="btn btn-ghost" data-role="go" data-step="1">&lsaquo; Back</button>
+      <button type="button" class="btn btn-primary" id="qqNext2" data-role="go" data-step="3" disabled>Continue</button>
+    </div>
+  </div>
+
+  <!-- STEP 3: CONDITION + NOTES -->
+  <div class="step" id="step3">
+    <h3 class="q-title">What condition is it in?</h3>
+    <p class="q-hint">Inside and out. Just pick the closest one.</p>
+    <!-- Real before photos from his jobs (Mikey, 2026-12-09: "take the three
+         best"), so people match their car to a picture, not a word. Stacked
+         rows so a photo is big enough to read on a phone. Pretty Clean is his
+         real before shot of one console. Needs Work and War Zone are that
+         same console made dirty with AI in ChatGPT (Mikey's idea,
+         2026-12-09), so the three read as one car getting worse: examples of
+         a condition, never captioned or used anywhere as his work. -->
+    <div class="grid cond-grid">
+      <div class="choice cond" data-role="condition" data-value="0" data-label="Pretty Clean" tabindex="0" role="button" aria-pressed="false">
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <img class="cond-ph" src="/images/cond-clean-240.webp" srcset="/images/cond-clean-240.webp 240w, /images/cond-clean-360.webp 360w" sizes="108px" width="108" height="108" alt="A center console with a little dust on it" loading="lazy" decoding="async" />
+        <span class="cond-tx"><span class="nm">Pretty Clean</span><span class="ds">Just dusty. Nothing gross</span></span>
+      </div>
+      <div class="choice cond" data-role="condition" data-value="30" data-label="Needs Work" tabindex="0" role="button" aria-pressed="false">
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <img class="cond-ph" src="/images/cond-work-240.webp" srcset="/images/cond-work-240.webp 240w, /images/cond-work-360.webp 360w" sizes="108px" width="108" height="108" alt="The same center console with crumbs, a dried spill, coins and a napkin in the cupholders" loading="lazy" decoding="async" />
+        <span class="cond-tx"><span class="nm">Needs Work</span><span class="ds">Been a while. Crumbs and a few stains</span></span>
+      </div>
+      <div class="choice cond" data-role="condition" data-value="60" data-label="War Zone" tabindex="0" role="button" aria-pressed="false">
+        <span class="badge"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></span>
+        <img class="cond-ph" src="/images/cond-rough-240.webp" srcset="/images/cond-rough-240.webp 240w, /images/cond-rough-360.webp 360w" sizes="108px" width="108" height="108" alt="The same center console, filthy, with an old cup and napkins stuffed in the cupholders" loading="lazy" decoding="async" />
+        <span class="cond-tx"><span class="nm">War Zone</span><span class="ds">Spills, trash on the floor, sand in everything</span></span>
+      </div>
+    </div>
+    <label class="notes-label" for="qqYmm">A couple of details <span>(optional, but they speed things up)</span></label>
+    <div class="duo-fields">
+      <div class="field">
+        <input type="text" id="qqYmm" placeholder="Year &amp; model" aria-label="Year, make and model" autocomplete="off" />
+      </div>
+      <div class="field">
+        <input type="text" id="qqLocation" placeholder="City or ZIP" aria-label="City or ZIP" autocomplete="address-level2" />
+      </div>
+    </div>
+    <label class="notes-label" for="qqNotes">Anything specific I should know? <span>(optional)</span></label>
+    <div class="field">
+      <textarea id="qqNotes" placeholder="Tree sap, bug splatter, mold, pet hair, deep stains, scratches&hellip; anything at all"></textarea>
+    </div>
+    <div class="nav">
+      <button type="button" class="btn btn-ghost" data-role="go" data-step="2">&lsaquo; Back</button>
+      <button type="button" class="btn btn-primary" id="qqNext3" data-role="go" data-step="4" disabled>Continue</button>
+    </div>
+  </div>
+
+
+  <!-- STEP 4: ADD-ONS
+       Deliberately after the service and the condition, not bundled into the
+       service screen. Two reasons: choosing the detail is the decision, and
+       burying four upsell chips under it made step 2 tall enough that Continue
+       fell off the phone; and an add-on reads as an add-on once there's
+       something to add it to. Only the ones that apply to the chosen service
+       are rendered, the rest aren't greyed out, they're not built. -->
+  <style>
+    #qqcCard .addon-empty { font-size: 14px; color: var(--text-2); margin: 0 0 4px; }
+    #qqcCard .chip { padding-right: 34px; }
+    #qqcCard .chip .rec { position: absolute; top: -8px; right: 10px; background: linear-gradient(135deg, var(--gold), #a9802c); color: var(--gold-ink); font-size: 9.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 2px 7px; border-radius: 999px; white-space: nowrap; }
+    #qqcCard .chip.is-rec { border-color: rgba(216,178,92,.55); }
+    #qqcCard .chip.is-rec.sel { border-color: var(--accent); }
+    #qqcCard .addon-why { font-size: 12.5px; color: var(--text-3); margin: 12px 2px 0; line-height: 1.45; }
+    /* An odd number of extras used to strand the last chip in the left column with
+       a hole beside it, and a hole on the right edge of a row of cards reads as
+       "there's more, swipe". People went looking for a carousel that was never
+       there. A lone trailing chip takes the whole row instead, so the list always
+       ends flush and visibly ends. */
+    #qqcCard .addon-grid .chip:last-child:nth-child(odd) { grid-column: 1 / -1; }
+    /* Says out loud that the grid is the whole menu, and gives anything not on it
+       somewhere to go, this step is where people go looking for an extra, and the
+       notes box is a step behind them. */
+    #qqcCard .addon-more { margin: 16px 2px 0; }
+    #qqcCard .addon-more label { display: block; font-size: 13px; font-weight: 580; color: var(--text-2); margin-bottom: 7px; }
+    #qqcCard .addon-more label span { color: var(--text-3); font-weight: 400; }
+    /* The Rain-Ready extras are one line, not three chips. They're locked on, so
+       a chip each was about 400px of phone for no decision, and it put "See my
+       quote" below the screen even on an iPhone 14. The price screen still
+       names them, and S.addons still carries all three to Mikey's text. */
+    #qqcCard .addon-free { display: flex; align-items: flex-start; gap: 9px; margin: 0 0 14px; padding: 11px 13px; border-radius: 14px; border: 1px solid rgba(216,178,92,.6); background: rgba(216,178,92,.08); font-size: 13.5px; font-weight: 600; line-height: 1.4; color: var(--text); }
+    #qqcCard .addon-free[hidden] { display: none; }
+    #qqcCard .addon-free .free-tag { flex-shrink: 0; margin-top: 1px; background: linear-gradient(135deg, var(--gold), #a9802c); color: var(--gold-ink); font-size: 9.5px; font-weight: 800; letter-spacing: .04em; text-transform: uppercase; padding: 3px 7px; border-radius: 999px; }
+  </style>
+  <div class="step" id="step4">
+    <h3 class="q-title">Want anything extra?</h3>
+    <p class="q-hint" id="qqAddonHint">Totally optional. Skip straight to your price if not.</p>
+    <p class="addon-free" id="qqAddonFree" hidden><span class="free-tag">Free</span><span>On me with a Full Detail until Dec 31: ceramic wax, RainX and anti-fog.</span></p>
+    <div class="addon-grid" id="qqAddons"></div>
+    <p class="addon-why" id="qqAddonWhy"></p>
+    <div class="addon-more">
+      <label for="qqAddonNote">That&rsquo;s the whole menu. Want something that isn&rsquo;t on it? <span>(I&rsquo;ll price it when I call)</span></label>
+      <div class="field">
+        <input type="text" id="qqAddonNote" placeholder="Headliner, engine bay, ozone treatment&hellip;" autocomplete="off" />
+      </div>
+    </div>
+    <div class="nav">
+      <button type="button" class="btn btn-ghost" data-role="go" data-step="3">&lsaquo; Back</button>
+      <button type="button" class="btn btn-primary" id="qqNext4" data-role="calc">See my quote</button>
+    </div>
+  </div>
+
+  <!-- STEP 5: QUOTE + CAPTURE
+       The whole job of this slide is the number and ONE big button under it.
+       With the calendar reachable that button is "Pick my time" (steps 7 and 8);
+       without it, the phone form below is the button, exactly as before.
+       Nothing else goes between the amount and the button, so they land on one
+       screen together, that's where the motivation is. -->
+  <style>
+    #qqcCard .qq-send{margin-top:6px;text-align:left;min-width:0;}
+    /* Consent lives in the button, not a checkbox. Tapping it IS the opt-in, so the
+       disclosure has to sit immediately above it and stay visible, do not collapse
+       this into a toggle or move it below the fold. */
+    #qqcCard .qq-consent{font-size:11.5px;line-height:1.5;color:#8e8e93;margin:2px 2px 11px;}
+    #qqcCard .qq-consent a{color:#b0b0b6;text-decoration:underline;text-underline-offset:2px;padding:6px 0;}
+    #qqcCard .qq-send-btn{width:100%;min-height:54px;font-size:17px;font-weight:700;}
+    #qqcCard .qq-reassure{display:flex;justify-content:center;gap:7px;flex-wrap:wrap;font-size:12px;color:var(--text-3);margin-top:11px;}
+    #qqcCard .qq-reassure span{display:inline-flex;align-items:center;gap:5px;}
+    #qqcCard .qq-reassure svg{width:13px;height:13px;color:var(--success);flex-shrink:0;}
+    #qqcCard .qq-smsme{margin-top:16px;text-align:center;}
+    #qqcCard .qq-smsme[hidden]{display:none;}
+    #qqcCard .qq-sms-or{display:block;font-size:12.5px;color:var(--text-3);margin-bottom:8px;}
+    #qqcCard .qq-sms-btn{min-height:50px;background:transparent;color:var(--text);border:1.5px solid var(--border-2);text-decoration:none;font-size:16px;}
+    #qqcCard .qq-sms-btn:hover{border-color:var(--text-2);}
+    #qqcCard .qq-edit{display:block;width:100%;min-height:44px;margin-top:14px;background:none;border:none;color:var(--text-3);font-size:13.5px;font-weight:600;cursor:pointer;padding:8px;font-family:inherit;-webkit-tap-highlight-color:transparent;}
+    #qqcCard .qq-edit:hover{color:var(--text);}
+    /* Online booking, the second road off the price. The phone form is still
+       here and is what shows if the calendar can't be reached; when it can,
+       "Pick my time" takes the form's place and the form is one tap away. */
+    #qqcCard .qq-bookcta{display:none;margin-top:6px;}
+    #qqcCard #step5.has-booking .qq-bookcta{display:block;}
+    #qqcCard #step5.has-booking #qqForm{display:none;}
+    #qqcCard #step5.has-booking.show-form #qqForm{display:grid;}
+    #qqcCard #step5.has-booking.show-form .qq-bookcta{display:none;}
+    /* Chosen "Text me this quote instead": they read the breakdown one tap ago,
+       so a one-line summary stands in for it and the send button lands on the
+       screen. With the calendar down the form is the first price screen and
+       keeps the full breakdown. */
+    #qqcCard .qq-sumline{display:none;text-align:center;font-size:13.5px;line-height:1.45;color:var(--text-2);margin:-4px 0 14px;}
+    #qqcCard #step5.has-booking.show-form .qq-sumline{display:block;}
+    #qqcCard #step5.has-booking.show-form #qqBreakdown,
+    #qqcCard #step5.has-booking.show-form #qqFullSwap{display:none;}
+    #qqcCard .qq-next{font-size:13.5px;color:var(--text-3);text-align:center;margin:10px 0 0;}
+    #qqcCard .qq-next b{color:var(--text);font-weight:640;}
+    #qqcCard .qq-textlink{display:block;width:100%;min-height:44px;margin-top:8px;background:none;border:none;color:var(--text-3);font:inherit;font-size:13.5px;font-weight:600;text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:9px;-webkit-tap-highlight-color:transparent;}
+    #qqcCard .qq-textlink:hover{color:var(--text);}
+    #qqcCard .qq-fullswap{margin-top:16px;padding:14px 16px;border:1px solid rgba(var(--accent-rgb),.45);border-radius:16px;background:rgba(var(--accent-rgb),.08);text-align:center;}
+    #qqcCard .qq-fullswap[hidden]{display:none;}
+    #qqcCard .qq-fullswap p{margin:0 0 10px;font-size:14px;line-height:1.45;color:var(--text);}
+    #qqcCard .qq-fullswap-btn{width:100%;}
+    #qqcCard .qq-opens{display:grid;gap:10px;margin-top:4px;}
+    #qqcCard .qq-open{display:flex;justify-content:space-between;align-items:center;gap:12px;width:100%;min-height:60px;padding:13px 16px;border:1.5px solid var(--border);border-radius:14px;background:var(--surface-2);color:var(--text);font:inherit;text-align:left;cursor:pointer;transition:border-color .18s,background .18s,transform .12s;-webkit-tap-highlight-color:transparent;}
+    #qqcCard .qq-open:hover,#qqcCard .qq-open:focus-visible{border-color:var(--accent);outline:none;}
+    #qqcCard .qq-open:active{transform:scale(.985);}
+    #qqcCard .qq-open .od{font-size:16.5px;font-weight:680;}
+    #qqcCard .qq-open .op{display:block;font-size:12.5px;color:var(--text-3);font-weight:500;margin-top:2px;}
+    #qqcCard .qq-open .ot{font-size:16.5px;font-weight:700;color:var(--accent);white-space:nowrap;}
+    #qqcCard .qq-opens-more{display:none;margin-top:10px;}
+    #qqcCard .qq-opens-more.on{display:grid;}
+    /* Off for the holidays (Mikey, 2026-11-27). The worker says which breaks
+       are ahead (`away` on /api/next-openings); these only show while one is. */
+    #qqcCard .qq-hol{position:relative;overflow:hidden;margin:0 0 14px;padding:22px 16px 14px;border-radius:14px;border:1.5px solid #2f6b3f;background:linear-gradient(160deg,#123a22 0%,#0f2a1a 60%,#3a1214 100%);color:#f4efe6;}
+    #qqcCard .qq-hol-lights{position:absolute;top:0;left:0;right:0;height:16px;display:flex;justify-content:space-around;align-items:flex-start;border-top:2px solid #1d1d1d;}
+    #qqcCard .qq-hol-lights i{display:block;width:8px;height:11px;margin-top:2px;border-radius:50% 50% 50% 50%/40% 40% 60% 60%;background:#e23b3b;box-shadow:0 0 8px #e23b3b;animation:qqHolTw 1.6s ease-in-out infinite;}
+    #qqcCard .qq-hol-lights i:nth-child(4n+2){background:#f5c542;box-shadow:0 0 8px #f5c542;animation-delay:.4s;}
+    #qqcCard .qq-hol-lights i:nth-child(4n+3){background:#3fbf6a;box-shadow:0 0 8px #3fbf6a;animation-delay:.8s;}
+    #qqcCard .qq-hol-lights i:nth-child(4n+4){background:#4aa3ff;box-shadow:0 0 8px #4aa3ff;animation-delay:1.2s;}
+    @keyframes qqHolTw{0%,100%{opacity:1}50%{opacity:.35}}
+    #qqcCard .qq-hol-t{font-size:17px;font-weight:750;letter-spacing:.2px;margin:4px 0 4px;}
+    #qqcCard .qq-hol-p{font-size:14px;line-height:1.45;color:#e6dfd2;margin:0;}
+    #qqcCard .qq-hol-snow{position:absolute;right:12px;bottom:6px;font-size:34px;opacity:.18;pointer-events:none;}
+    #qqcCard .qq-hol-gap{display:flex;align-items:center;gap:10px;padding:10px 14px;border-radius:12px;border:1.5px dashed #2f6b3f;background:rgba(47,107,63,.12);color:var(--text-2);font-size:14px;}
+    #qqcCard .qq-hol-gap b{color:var(--text);font-weight:680;}
+    @media (prefers-reduced-motion:reduce){#qqcCard .qq-hol-lights i{animation:none;}}
+    #qqcCard .qq-opens-msg{font-size:13.5px;color:var(--text-2);background:var(--surface-2);border:1px solid var(--border);border-radius:12px;padding:11px 13px;margin-bottom:12px;}
+    #qqcCard .qq-booksum{background:var(--surface-2);border:1px solid var(--border);border-radius:16px;padding:11px 16px;margin:2px 0 10px;}
+    #qqcCard .qq-booksum .bs-rr{font-size:12.5px;color:var(--gold);margin-top:2px;}
+    #qqcCard .qq-booksum .bw{font-size:17px;font-weight:700;}
+    #qqcCard .qq-booksum .bs{font-size:13.5px;color:var(--text-3);margin-top:3px;}
+    #qqcCard .field select{width:100%;font:inherit;font-size:16px;background:var(--surface-2);color:var(--text);border:1.5px solid var(--border);border-radius:13px;padding:12px 16px;appearance:none;-webkit-appearance:none;background-image:linear-gradient(45deg,transparent 50%,var(--text-3) 50%),linear-gradient(135deg,var(--text-3) 50%,transparent 50%);background-position:calc(100% - 20px) 50%,calc(100% - 15px) 50%;background-size:5px 5px;background-repeat:no-repeat;}
+    #qqcCard .field select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 4px rgba(var(--accent-rgb),.16);}
+    #qqcCard .field select.err{border-color:var(--accent);}
+    /* Rating and one real review at the price, on phones. Desktop has them in
+       the side panel; below 980px that panel is gone, and phones are most of
+       the traffic. Under the buttons, never between the price and them. */
+    #qqcCard .qq-proof{margin:18px 0 0;padding:14px 16px;border:1px solid var(--border);border-radius:16px;background:var(--surface-2);}
+    #qqcCard .qq-proof-top{display:flex;align-items:center;flex-wrap:wrap;gap:4px 8px;font-size:13px;color:var(--text-2);}
+    #qqcCard .qq-proof-top .st{color:var(--gold);letter-spacing:1px;}
+    #qqcCard .qq-proof-top strong{color:var(--text);font-weight:700;}
+    #qqcCard .qq-proof blockquote{margin:9px 0 0;font-size:14px;line-height:1.5;color:var(--text);font-style:italic;}
+    #qqcCard .qq-proof figcaption{margin-top:7px;font-size:12.5px;font-weight:600;color:var(--text-3);}
+    @media (min-width:980px){ #qqcCard .qq-proof{display:none;} }
+    #qqcCard .qq-street-hint{font-size:12.5px;color:var(--text-3);margin:-3px 4px 2px;line-height:1.45;}
+  </style>
+  <div class="step" id="step5">
+    <h3 class="q-title" style="text-align:center;" id="qqPriceTitle">Your estimate</h3>
+    <div class="amount" id="qqAmount">$0</div>
+    <!-- Guarantee, place 2 of 4 (CLAUDE.md): here, where people hesitate, not on
+         the success screen after they've decided. -->
+    <p class="amount-sub" id="qqAmountSub">No hidden fees. You don&rsquo;t pay until you love it.</p>
+    <p class="qq-sumline" id="qqSumLine"></p>
+    <div class="breakdown" id="qqBreakdown"></div>
+    <div class="qq-bookcta" id="qqBookCta">
+      <button type="button" class="btn btn-primary qq-send-btn" id="qqPickTime">Pick my time &rarr;</button>
+      <p class="qq-next" id="qqNextLine"></p>
+      <div class="qq-reassure">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Just me, every time</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Pay after the work, no deposit</span>
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> You provide an outdoor spigot and an outlet</span>
+      </div>
+      <button type="button" class="qq-textlink" data-role="text-instead">Not ready? Text me this quote instead</button>
+    </div>
+    <form class="form" id="qqForm" novalidate>
+      <!-- Only the number is required: the worker's /submit takes a lead with no
+           name, and the first text asks for it. -->
+      <div class="field" id="qqfName">
+        <input type="text" id="qqName" placeholder="Your name (optional)" aria-label="Your name (optional)" autocomplete="name" enterkeyhint="next" />
+      </div>
+      <div class="field" id="qqfPhone">
+        <input type="tel" id="qqPhone" placeholder="Your cell, so I can text you" aria-label="Your cell number" autocomplete="tel" inputmode="tel" enterkeyhint="send" aria-required="true" />
+        <span class="msg">Enter a valid phone number so I can text you.</span>
+      </div>
+      <input type="text" id="qqCompany" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" />
+      <div class="qq-send">
+        <p class="qq-consent" id="qqConsentText">By tapping below you agree to receive text messages about your quote and appointment from Mikey&rsquo;s Mobile Detailing at the number above. Msg &amp; data rates may apply. Msg frequency varies. Reply STOP to opt out, HELP for help. <a href="/sms-opt-in/">SMS Terms</a> &middot; <a href="/privacy-policy/">Privacy Policy</a></p>
+        <button class="btn btn-primary qq-send-btn" type="submit" id="qqSubmitBtn">Lock in my price &rarr;</button>
+        <div class="qq-reassure">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Just me, every time</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Pay after the work, no deposit</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Price held 30 days</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> You provide an outdoor spigot and an outlet</span>
+        </div>
+        <!-- One tap opens their own messages app with the quote filled in. They
+             send it, so it's a conversation they started: nothing goes out from
+             here. Phones only (shown in attach()); an sms: link does nothing on a laptop. -->
+        <div class="qq-smsme" id="qqSmsMe" hidden>
+          <span class="qq-sms-or">or send it yourself</span>
+          <a class="btn qq-sms-btn" id="qqSmsLink" href="sms:+14256007897">Send it from my phone</a>
+        </div>
+      </div>
+    </form>
+    <div class="qq-error" id="qqError" role="alert" aria-live="assertive"></div>
+    <div class="qq-fullswap" id="qqFullSwap" hidden>
+      <p id="qqFullSwapText"></p>
+      <button type="button" class="btn btn-ghost qq-fullswap-btn" id="qqFullSwapBtn" data-role="swap-full">Switch to Full Detail</button>
+    </div>
+    <!-- A real Google review, word for word from /reviews/, credited the way
+         that page credits it. Change it only to another one copied from there. -->
+    <figure class="qq-proof">
+      <div class="qq-proof-top"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span><strong data-md-rating>5.0</strong> on Google &middot; <span data-md-reviews="{n}">44</span> reviews</span></div>
+      <blockquote>&ldquo;Mikey was very punctual and informative about the work involved and was clear on process and pricing. He did a great job!&rdquo;</blockquote>
+      <figcaption>Vijay M. &middot; Google review</figcaption>
+    </figure>
+    <button type="button" class="qq-edit" data-role="go" data-step="4">&lsaquo; Edit my details</button>
+  </div>
+
+  <!-- STEP 7: PICK A TIME
+       Real openings from his calendar (the dashboard worker's /api/next-openings):
+       his weekday 1:00 and Saturday 7:00 / 1:00, minus anything booked, anything
+       on his Google Calendar, and any slot where this job wouldn't finish before
+       dark. Three to start, because three get tapped and a wall of days gets
+       thought about. -->
+  <div class="step" id="step7">
+    <h3 class="q-title">Pick a time</h3>
+    <p class="q-hint" id="qqTimeHint">I come to you. Tap the time you want and I&rsquo;ll hold it while I text you to confirm.</p>
+    <p class="qq-dur" id="qqDur" hidden></p>
+    <div class="qq-hol" id="qqHoliday" style="display:none;"></div>
+    <div class="qq-opens-msg" id="qqOpensMsg" style="display:none;"></div>
+    <div class="qq-opens" id="qqOpens"></div>
+    <div class="qq-opens qq-opens-more" id="qqOpensMore"></div>
+    <button type="button" class="qq-textlink" id="qqMoreTimes">See more days</button>
+    <button type="button" class="qq-textlink" data-role="text-instead">None of these work? Text me this quote instead</button>
+    <div class="nav">
+      <button type="button" class="btn btn-ghost" data-role="go" data-step="5">&lsaquo; Back to my price</button>
+    </div>
+  </div>
+
+  <!-- STEP 8: HOLD THIS TIME
+       A request, not a confirmed booking (Mikey, 2026-11-13): nearly everyone
+       who sees a price picks a time, and often he can't do that exact one, so
+       the time is held and he texts them himself before anything is set.
+       Nothing texts them automatically. Name, number, where. The street can be just the street: people who don't
+       want to hand a stranger their house number yet still get to book, and
+       Mikey's alert tells him to ask for it. -->
+  <div class="step" id="step8">
+    <h3 class="q-title">Hold this time</h3>
+    <div class="qq-booksum" id="qqBookSum"></div>
+    <form class="form" id="qqBookForm" novalidate>
+      <div class="field" id="qqbfName">
+        <input type="text" id="qqBName" placeholder="Your name" aria-label="Your name" autocomplete="name" enterkeyhint="next" aria-required="true" />
+        <span class="msg">Please enter your name.</span>
+      </div>
+      <div class="field" id="qqbfPhone">
+        <input type="tel" id="qqBPhone" placeholder="Phone number" aria-label="Phone number" autocomplete="tel" inputmode="tel" enterkeyhint="next" aria-required="true" />
+        <span class="msg">Enter a valid phone number so I can text you the confirmation.</span>
+      </div>
+      <div class="field" id="qqbfTown">
+        <select id="qqBTown" aria-required="true" aria-label="Town" autocomplete="address-level2">
+          <option value="">Which town?</option>
+          <option>Snohomish</option><option>Lake Stevens</option><option>Everett</option><option>Monroe</option>
+          <option>Mill Creek</option><option>Marysville</option><option>Bothell</option><option>Duvall</option>
+          <option>Mukilteo</option><option>Woodinville</option><option>Granite Falls</option><option>Arlington</option>
+          <option value="other">Somewhere else</option>
+        </select>
+        <span class="msg">Pick your town so I know where I&rsquo;m headed.</span>
+      </div>
+      <div class="field" id="qqbfOther" style="display:none;">
+        <input type="text" id="qqBOther" placeholder="Which town?" aria-label="Which town" autocomplete="address-level2" enterkeyhint="next" />
+        <span class="msg">Tell me the town.</span>
+      </div>
+      <div class="field" id="qqbfStreet">
+        <input type="text" id="qqBStreet" placeholder="Street address" aria-label="Street address" autocomplete="street-address" enterkeyhint="send" aria-required="true" />
+        <span class="msg">Your street is enough if you&rsquo;d rather not give the number yet.</span>
+      </div>
+      <p class="qq-street-hint">Rather not give the house number yet? Just the street or the nearest cross street is fine. I&rsquo;ll get the rest by text.</p>
+      <input type="text" id="qqBCompany" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;" />
+      <div class="qq-send">
+        <p class="qq-consent" id="qqBConsentText">By tapping below you agree to receive text messages about your appointment from Mikey&rsquo;s Mobile Detailing at the number above. Msg &amp; data rates may apply. Msg frequency varies. Reply STOP to opt out, HELP for help. <a href="/sms-opt-in/">SMS Terms</a> &middot; <a href="/privacy-policy/">Privacy Policy</a></p>
+        <button class="btn btn-primary qq-send-btn" type="submit" id="qqBookBtn">Request this time &rarr;</button>
+        <div class="qq-reassure">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Just me, every time</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Pay after the work, no deposit</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> Price held 30 days</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg> You provide an outdoor spigot and an outlet</span>
+        </div>
+      </div>
+    </form>
+    <div class="qq-error" id="qqBookError" role="alert" aria-live="assertive"></div>
+    <button type="button" class="qq-edit" data-role="go" data-step="7">&lsaquo; Pick a different time</button>
+  </div>
+
+  <!-- STEP 6: SUCCESS -->
+  <div class="step" id="step6">
+    <div class="success">
+      <div class="ring"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>
+      <h3 id="qqSuccessHead">Quote locked in!</h3>
+      <!-- The price is repeated here on purpose. They just watched it appear, then
+           it vanished behind a form; seeing it confirmed is what makes the text
+           they're about to get feel expected rather than cold. -->
+      <div class="qq-success-quote" id="qqSuccessQuote"></div>
+      <!-- The worker sends the first text 2 to 4 minutes after a send, and holds
+           anything between 11 PM and 5 AM until 5 (firstReachoutAt). -->
+      <p id="qqSuccessTime">I&rsquo;ll text you in a few minutes. If it&rsquo;s late at night, first thing in the morning.</p>
+      <!-- A second car (Mikey, 2026-11-13). The calculator prices one car, and
+           before this the only way to book another was to reload the page and
+           type everything again. This starts over at the car, keeps their name,
+           number and address, and tells Mikey the two go together. -->
+      <button type="button" class="btn qq-another" id="qqAnotherCar">+ Add another car</button>
+      <p style="color:#9a9aa2;font-size:0.9rem;">No deposit. You pay when the job&rsquo;s done.</p>
+      <p style="margin-top:10px;">In a hurry? <a class="call" href="tel:+14256007897">Call or text (425) 600-7897</a></p>
+      <p class="sig">Mikey</p>
+    </div>
+  </div>
+
+</div>
+
+<script>
+(function(){
+  // ===== Mikey's Quick Quote Calculator =====
+  // Show a real price, then two roads off it: "Pick my time" (book online, no
+  // talking to anyone) or "Text me this quote" (the phone form). The first
+  // calendar died because it sat between the price and the button and pushed the
+  // button off a phone screen. This one lives on its own screens (7 and 8), so
+  // the price screen is still the price, the breakdown and one big button. If
+  // the calendar can't be reached, the price screen is exactly the phone form it
+  // was before, so booking can add bookings but never cost a lead.
+
+  var S = { vehicle:null, condition:null, services:{}, addons:{}, notes:'', total:0, items:[] };
+  var PRICE = { 'Full Detail':369, 'Interior Detail':249, 'Exterior Detail':199 };
+  var FULL_SAVING = PRICE['Interior Detail'] + PRICE['Exterior Detail'] - PRICE['Full Detail'];
+  var stepNames = { 1:'vehicle', 2:'services', 3:'condition', 4:'addons', 5:'quote', 6:'success', 7:'pick_time', 8:'book_details' };
+  var progLabels = {
+    1: 'Step 1 of 5 · Your vehicle',
+    2: 'Step 2 of 5 · Choose your detail',
+    3: 'Step 3 of 5 · Condition',
+    4: 'Step 4 of 5 · Extras (optional)',
+    // Not "Step 5 of 5", that reads as finished, and people stopped on the quote
+    // thinking they were done when there was still a name, a number and a button.
+    5: 'Almost done · Your quote',
+    // "Last step" once. It used to be on 7 and 8, and the second one read as a
+    // broken promise right before the screen that asks for a number and street.
+    7: 'Almost done · Pick your time',
+    8: 'Last step · Where I\u2019m headed'
+  };
+  // The add-on menu. `fits` is which services an add-on can apply to at all, // ceramic wax on an interior-only detail was quotable before this, and produced
+  // prices Mikey had to walk back. `rec` decides whether it gets the Recommended
+  // flag for this particular car, given the condition they just told us about.
+  var ADDONS = [
+    { name:'Carpet Shampoo', price:20, icon:'sv-droplet', fits:{ 'Full Detail':1, 'Interior Detail':1 },
+      rec:function(){ return condValue() >= 30; },
+      why:'carpets take the worst of it on a car that\u2019s overdue' },
+    { name:'Exterior Polish', price:30, icon:'sv-sparkles', fits:{ 'Full Detail':1, 'Exterior Detail':1 },
+      rec:function(){ return condValue() >= 30; },
+      why:'polish is what brings paint back when it\u2019s been a while' },
+    { name:'Ceramic Wax',   price:20, icon:'sv-shield', fits:{ 'Full Detail':1, 'Exterior Detail':1 },
+      rec:function(){ return condValue() === 0; },
+      why:'the cheapest time to protect paint is while it still looks good' },
+    { name:'RainX Windows', price:10, icon:'sv-rain',   fits:{ 'Full Detail':1, 'Exterior Detail':1 },
+      rec:function(){ return false; }, why:'' },
+    // The inside of the glass, so it goes with the interior, not the exterior.
+    { name:'RainX Anti-Fog', price:30, icon:'sv-eye',  fits:{ 'Full Detail':1, 'Interior Detail':1 },
+      rec:function(){ return false; }, why:'' }
+  ];
+  function condValue(){ return S.condition ? S.condition.value : -1; }
+
+  // The Rain-Ready Full Detail: book a Full Detail by December 31, 2026 and the
+  // ceramic wax, RainX and RainX Anti-Fog come free (anti-fog took the polish's
+  // place on 2026-10-15, Mikey). Same stack as the door hanger. The
+  // extras sit in S.addons at $0 rather than being left off, so the breakdown,
+  // the email and the text Mikey gets all say what he owes the customer, not
+  // just what they pay. The cutoff is midnight Pacific going into January 1
+  // (08:00 UTC, PST), and past it this whole thing goes quiet on its own: a
+  // January visitor never sees a deal that has already ended.
+  var RR_END = Date.UTC(2027, 0, 1, 8);
+  var RR_FREE = { 'Ceramic Wax':1, 'RainX Windows':1, 'RainX Anti-Fog':1 };
+  // How the one free-extras row on the price screen names them.
+  var RR_SHORT = { 'Ceramic Wax':'Ceramic wax', 'RainX Windows':'RainX', 'RainX Anti-Fog':'anti-fog' };
+  // Since 2026-11-25 (Mikey) the gift card bonus replaced Rain-Ready on the
+  // site, but door hangers, postcards (his and the shared one) and the Treat
+  // Street cards printed it until Dec 31, so it's still honored for anyone who
+  // arrives from one of their QR codes. The source is kept for the visit, so a
+  // reload or a second car still gets it.
+  var RR_PRINT = { doorhanger:1, postcard:1, sharedcard:1, treatstreet:1 };
+  var rrPrinted = (function(){
+    var src = '';
+    try { src = new URLSearchParams(location.search).get('utm_source') || ''; } catch (e) {}
+    if (RR_PRINT[src]) { try { sessionStorage.setItem('md_rr', '1'); } catch (e) {} return true; }
+    try { return sessionStorage.getItem('md_rr') === '1'; } catch (e) { return false; }
+  })();
+  function rrLive(){ return Date.now() < RR_END && rrPrinted; }
+  if (rrLive()) {
+    var rrTagged = document.querySelectorAll('[data-rr]');
+    for (var ri = 0; ri < rrTagged.length; ri++) rrTagged[ri].removeAttribute('hidden');
+  }
+  function rrOn(){ return rrLive() && !!S.services['Full Detail']; }
+  // Called before anything reads S.addons. Switching from Full Detail to an
+  // Exterior (or an Interior) has to take the free extras back off, because the
+  // wax and RainX fit an Exterior and the anti-fog fits an Interior, and would
+  // otherwise ride along at $0.
+  function syncRainReady(){
+    var on = rrOn();
+    for (var n in RR_FREE){
+      if (on) S.addons[n] = 0;
+      else if (S.addons[n] === 0) delete S.addons[n];
+    }
+  }
+  function addonPrice(name){
+    for (var i=0;i<ADDONS.length;i++) if (ADDONS[i].name === name) return ADDONS[i].price;
+    return 0;
+  }
+
+  // What this exact car would cost as a Full Detail instead: same size, same
+  // condition, same extras, minus the ones Rain-Ready makes free on a Full.
+  function fullAltTotal(){
+    var t = PRICE['Full Detail'] + (S.vehicle ? S.vehicle.value : 0) + (S.condition ? S.condition.value : 0);
+    Object.keys(S.addons).forEach(function(n){ if (!(rrLive() && RR_FREE[n])) t += addonPrice(n); });
+    return t;
+  }
+  function $(id){ return document.getElementById(id); }
+  function escapeHtml(s){ return s.replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function val(id){ var el=$(id); return el ? (el.value||'').trim() : ''; }
+  // Two boxes, one note. Step 3 asks what's wrong with the car; step 4 catches the
+  // extra that isn't on the menu. Both have to land in the same place, because the
+  // email, the SMS payload and the breakdown all read one Notes line.
+  // Cars already sent in this visit, one line each, so a second car's request
+  // tells Mikey it goes with the first (same person, maybe the same day).
+  var CARS_DONE = [];
+  function carLine(when){
+    return Object.keys(S.services).join(' + ') + (S.vehicle && S.vehicle.label ? ', ' + S.vehicle.label : '') +
+      (val('qqYmm') ? ' (' + val('qqYmm') + ')' : '') + ', $' + S.total + (when ? ', ' + when : '');
+  }
+  function collectNotes(){
+    var parts = [];
+    if (CARS_DONE.length) parts.push('Car ' + (CARS_DONE.length + 1) + ' for the same person. Already sent: ' + CARS_DONE.join('; ') + '.');
+    var n = val('qqNotes'); if (n) parts.push(/[.!?]$/.test(n) ? n : n + '.');
+    var a = val('qqAddonNote'); if (a) parts.push('Also wants: ' + a);
+    return parts.join(' ');
+  }
+
+  function liveTotal(){
+    var t=0;
+    var sk=Object.keys(S.services); for(var i=0;i<sk.length;i++) t+=PRICE[sk[i]];
+    var ak=Object.keys(S.addons); for(var j=0;j<ak.length;j++) t+=S.addons[ak[j]];
+    if(S.vehicle) t+=S.vehicle.value;
+    if(S.condition) t+=S.condition.value;
+    return t;
+  }
+  function refreshTicker(){
+    var tick=$('qqTicker'), amt=$('qqTickerAmt');
+    // Gate on a service, not on the total. Picking an SUV first used to surface
+    // "Running total $20" before anything had been chosen, which reads as a fee.
+    var hasService = Object.keys(S.services).length > 0;
+    if(tick) tick.style.display = hasService ? 'flex' : 'none';
+    if(amt) amt.textContent='$'+liveTotal();
+  }
+  function setProgress(n){
+    var to = (n >= 5) ? 5 : n;
+    var segs = document.querySelectorAll('#qqcCard .progress-seg');
+    for (var i=0;i<segs.length;i++){
+      var idx = parseInt(segs[i].getAttribute('data-seg'));
+      segs[i].classList.toggle('done', idx < to);
+      segs[i].classList.toggle('active', idx === to);
+    }
+    var lbl = $('qqProgLabel'); if (lbl) lbl.textContent = progLabels[n] || progLabels[4];
+  }
+  function goStep(n){
+    for (var i=1;i<=8;i++){ var s=$('step'+i); if(s) s.classList.remove('show'); }
+    // The car and the service are known from step 3 on, so the openings are
+    // fetched while they're still answering questions and are usually there
+    // before the price is.
+    if (n === 3 || n === 4) bkFetch();
+    // Built on entry, not on load: it depends on the service and the condition,
+    // both of which are chosen after this markup would otherwise have rendered.
+    if (n === 4) renderAddons();
+    if (n === 2) refreshCardPrices();
+    var t = $('step'+n); if (t) t.classList.add('show');
+    setProgress(n);
+    // The masthead (logo, "Quick Quote", subhead, star row) is worth ~200px and is
+    // only doing work on the first screen. Collapsing it from step 2 on is what
+    // gets each step's button above the fold on a phone.
+    var card = $('qqcCard');
+    if (card) card.classList.toggle('compact', n > 1);
+    // The progress bar has nothing left to say once they've submitted, and
+    // "Almost done" over a green tick reads like something is still pending.
+    var prog = document.querySelector('#qqcCard .progress');
+    if (prog) prog.style.display = (n === 6) ? 'none' : '';
+    if (typeof gtag === 'function') gtag('event', 'qqc_step', { step: n, step_name: stepNames[n] || ('step'+n) });
+    // Same beat, second audience: the Journey timeline in the dashboard. This is
+    // what turns "a quote never came in" into "they got to step 3 and stopped."
+    if (typeof window.MDTrack === 'function') window.MDTrack('Quote form, step ' + n, stepNames[n] || ('step' + n));
+    // No ticker on the quote slide, the estimate is already 64px tall there, and
+    // printing the same number twice made both of them look like a mistake. It
+    // matters most on the add-on step, where each tap moves it.
+    if(n >= 2 && n <= 4) refreshTicker(); else { var tk=$('qqTicker'); if(tk) tk.style.display='none'; }
+    if (card) card.scrollIntoView({ behavior:'smooth', block:'start' });
+  }
+
+  function deselect(scope, sel){
+    var els = document.querySelectorAll('#'+scope+' '+sel);
+    for (var i=0;i<els.length;i++){ els[i].classList.remove('sel'); els[i].setAttribute('aria-pressed','false'); }
+  }
+  function unselectService(name){
+    var node = document.querySelector('#services [data-name="'+name+'"]');
+    if (node){ node.classList.remove('sel'); node.setAttribute('aria-pressed','false'); }
+    delete S.services[name];
+  }
+  function refreshNudge(){
+    var both = S.services['Interior Detail'] && S.services['Exterior Detail'];
+    $('qqHeroFull').classList.toggle('suggest', !!both);
+    // The card used to just pulse. A pulse doesn't say "you're leaving $79 on the
+    // table", so say it.
+    var tip = $('qqSaveTip');
+    if (tip){
+      tip.textContent = both ? ('Switch to Full Detail and save $' + FULL_SAVING +
+        (rrLive() ? ', and the Rain-Ready ceramic wax, RainX and anti-fog come free.' : '.')) : '';
+      tip.style.display = both ? 'block' : 'none';
+    }
+  }
+  function addonApplies(a){
+    var chosen = Object.keys(S.services);
+    if (!chosen.length) return false;
+    return chosen.some(function(sv){ return !!a.fits[sv]; });
+  }
+  // Build the add-on step from scratch each time it's shown, so it always matches
+  // the service and condition they just picked. Anything that no longer applies is
+  // dropped from the running total too, otherwise switching from Full Detail to
+  // Interior left a ceramic wax on the quote.
+  function renderAddons(){
+    var wrap = $('qqAddons'); if (!wrap) return;
+    var list = ADDONS.filter(addonApplies);
+
+    // Prune selections that no longer apply after a service change.
+    var live = {}; list.forEach(function(a){ live[a.name] = 1; });
+    Object.keys(S.addons).forEach(function(n){ if (!live[n]) delete S.addons[n]; });
+    syncRainReady();
+    var rr = rrOn();
+
+    var recs = [];
+    var html = '';
+    // The free extras are the one gold line above the grid, not chips: they're
+    // on and can't be tapped off (nobody turns down free wax on purpose, and a
+    // tap that did it by accident would cost them).
+    var freeLine = $('qqAddonFree'); if (freeLine) freeLine.hidden = !rr;
+    list.forEach(function(a){
+      if (rr && RR_FREE[a.name]) return;
+      var isRec = a.rec(), on = S.addons[a.name] !== undefined;
+      if (isRec && a.why) recs.push(a.why);
+      html += '<div class="chip' + (on?' sel':'') + (isRec?' is-rec':'') + '" data-role="addon" data-name="' + a.name +
+              '" data-value="' + a.price + '" tabindex="0" role="button" aria-pressed="' + (on?'true':'false') + '">' +
+              (isRec ? '<span class="rec">Recommended</span>' : '') +
+              '<span class="ic-mini"><svg class="ic"><use href="#' + a.icon + '"/></svg></span>' +
+              '<span class="ctext"><span class="ct">' + a.name + '</span><span class="cp">+$' + a.price + '</span></span>' +
+              '</div>';
+    });
+    wrap.innerHTML = html;
+
+    var hint = $('qqAddonHint');
+    if (hint){
+      var svc = Object.keys(S.services)[0] || 'your detail';
+      hint.textContent = rr
+        ? 'Totally optional. Skip straight to your price if not.'
+        : list.length
+        ? ('These pair with the ' + svc + '. Totally optional. Skip straight to your price if not.')
+        : 'Nothing to add here. Straight to your price.';
+    }
+    var why = $('qqAddonWhy');
+    if (why){
+      why.textContent = recs.length
+        ? ('Flagged for you because ' + recs.join(', and ') + '.')
+        : '';
+      why.style.display = recs.length ? 'block' : 'none';
+    }
+  }
+  // Step 2's cards say what each service costs for the size picked one tap
+  // earlier. They used to print the sedan's $369 / $249 / $199 to everyone, so
+  // the first thing a van owner saw was the running total jumping $80 past the
+  // card. Display only: the size was always in the total. Condition isn't asked
+  // yet, so it stays out.
+  function refreshCardPrices(){
+    var add = S.vehicle ? S.vehicle.value : 0;
+    var nodes = document.querySelectorAll('#services [data-name]');
+    for (var i=0;i<nodes.length;i++){
+      var amt = nodes[i].querySelector('.amt, .price');
+      if (amt) amt.textContent = '$' + (PRICE[nodes[i].getAttribute('data-name')] + add);
+    }
+  }
+  function refreshContinue(){ $('qqNext2').disabled = Object.keys(S.services).length === 0; }
+
+  function calcQuote(){
+    // book() lands here without passing the add-on step, so the free extras are
+    // settled here too, not only when that step renders.
+    syncRainReady();
+    var total = 0, items = [];
+    var sk = Object.keys(S.services); for (var i=0;i<sk.length;i++){ total += PRICE[sk[i]]; items.push(sk[i]); }
+    // "(free, Rain-Ready)" is what tells Mikey, in the text and the email, that he
+    // owes this car the extras without charging for them.
+    var ak = Object.keys(S.addons); for (var j=0;j<ak.length;j++){ total += S.addons[ak[j]]; items.push(ak[j] + (S.addons[ak[j]] === 0 ? ' (free, Rain-Ready)' : '')); }
+    if (S.vehicle) total += S.vehicle.value;
+    if (S.condition) total += S.condition.value;
+    S.notes = collectNotes();
+    S.total = total; S.items = items;
+    // Say their car back to them (Mikey, 2026-12-09, after Safelite's flow),
+    // only when they typed one. textContent, so whatever they typed stays text.
+    var pt = $('qqPriceTitle'), ymmT = val('qqYmm').replace(/\s+/g, ' ').trim();
+    if (pt) pt.textContent = ymmT ? 'Your estimate for the ' + (ymmT.length > 40 ? ymmT.slice(0, 40).trim() : ymmT) : 'Your estimate';
+    // How long he'll be there, on the time picker: the facts table's numbers
+    // (CLAUDE.md), never the calendar's longest times.
+    var dur = $('qqDur'), svcK = bkService(), dTxt = '';
+    if (svcK === 'full') dTxt = 'A Full Detail takes 3–5 hours.';
+    else if (svcK === 'interior') dTxt = (S.condition && S.condition.value > 0)
+      ? 'An interior like this takes 2–4 hours, depending on stains and pet hair.'
+      : 'A basic interior takes about 90 minutes.';
+    else if (svcK === 'exterior') dTxt = 'An exterior takes about 1–2 hours.';
+    if (dur){ dur.textContent = dTxt; dur.hidden = !dTxt; }
+
+    // Vehicle size and condition are priced into the service line rather than
+    // itemised as "+$40 / +$30" surcharges, Mikey's call, and it's how a normal
+    // quote reads. The line total still reconciles to the number on screen, so
+    // nothing here is unaccounted for.
+    var svcAdjust = (S.vehicle ? S.vehicle.value : 0) + (S.condition ? S.condition.value : 0);
+    var CHECK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+    var context = [];
+    if (S.vehicle && S.vehicle.label) context.push(S.vehicle.label);
+    if (S.condition && S.condition.label) context.push(S.condition.label);
+
+    var html = '<div class="bd-head">What\'s included</div>';
+    var sk2=Object.keys(S.services);
+    for(var k=0;k<sk2.length;k++){
+      // The size/condition adjustment rides on the first service line.
+      var linePrice = PRICE[sk2[k]] + (k===0 ? svcAdjust : 0);
+      html += '<div class="inc-row"><span class="inc-check">'+CHECK_SVG+'</span><span class="inc-name">' + sk2[k] +
+              (k===0 && context.length ? '<span class="inc-ctxline">'+escapeHtml(context.join(' · '))+'</span>' : '') +
+              '</span><span class="inc-price">$'+linePrice+'</span></div>';
+    }
+    // The free Rain-Ready extras are one row here, not three: three rows pushed
+    // the text form's button off every screen, a laptop's included. Only the
+    // screen folds them; S.items still names each one "(free, Rain-Ready)" for
+    // Mikey's text and email.
+    var ak2=Object.keys(S.addons), freeN=[], freeWas=0;
+    for(var m=0;m<ak2.length;m++){
+      if (S.addons[ak2[m]] === 0){ freeN.push(RR_SHORT[ak2[m]] || ak2[m]); freeWas += addonPrice(ak2[m]); continue; }
+      html += '<div class="inc-row"><span class="inc-check">'+CHECK_SVG+'</span><span class="inc-name">' + ak2[m] + '</span>' +
+              '<span class="inc-price">+$' + S.addons[ak2[m]] + '</span></div>';
+    }
+    if (freeN.length){
+      html += '<div class="inc-row is-free"><span class="inc-check">'+CHECK_SVG+'</span><span class="inc-name">' +
+              escapeHtml(freeN.join(', ')) +
+              '<span class="inc-ctxline">Rain-Ready, book by Dec 31</span></span>' +
+              '<span class="inc-price"><s>$' + freeWas + '</s> Free</span></div>';
+    }
+    if (S.notes) html += '<div class="inc-note"><b>Your note</b>' + escapeHtml(S.notes) + '</div>';
+    $('qqBreakdown').innerHTML = html;
+    var paidN = ak2.filter(function(n){ return S.addons[n] > 0; });
+    $('qqSumLine').textContent = sk2.concat(paidN).join(' + ') + (context.length ? ' · ' + context.join(' · ') : '') +
+      (freeN.length ? ' · Rain\u2011Ready extras free' : '');
+
+    // Interior + Exterior picked separately costs more than the Full Detail that
+    // is the same work, and step 2's tip is easy to scroll past. Say it once more
+    // here, with this car's real number, before they book the dearer one.
+    var swap = $('qqFullSwap');
+    if (swap){
+      var both = S.services['Interior Detail'] && S.services['Exterior Detail'];
+      var alt = both ? fullAltTotal() : 0;
+      if (both && alt < total){
+        $('qqFullSwapText').textContent = 'A Full Detail is the same inside and out for $' + alt + ', $' + (total - alt) + ' less' +
+          (rrLive() ? ', and the ceramic wax, RainX and anti-fog come free until Dec 31.' : '.');
+        $('qqFullSwapBtn').textContent = 'Switch to Full Detail for $' + alt;
+        swap.hidden = false;
+      } else swap.hidden = true;
+    }
+
+    var btn = $('qqSubmitBtn');
+    if (btn) btn.innerHTML = 'Lock in $' + total + ' &rarr;';
+    // "Send it from my phone": their messages app, his number, this quote in
+    // their words. They press Send, so it's a text they started.
+    var sms = $('qqSmsLink');
+    if (sms){
+      var paid = Object.keys(S.addons).filter(function(n){ return S.addons[n] > 0; });
+      var car = [S.vehicle && S.vehicle.label, S.condition && S.condition.label].filter(Boolean).join(', ');
+      sms.href = 'sms:+14256007897?&body=' + encodeURIComponent('Hi Mikey, I got a quote on your site: $' + total + ' for ' +
+        Object.keys(S.services).concat(paid).join(' + ') + (car ? ', ' + car : '') + '. Can you fit me in?');
+    }
+
+    if (typeof gtag === 'function') gtag('event', 'qqc_quote', { value: total, currency: 'USD', services: Object.keys(S.services).join(', ') });
+    // The dashboard starts a two-minute clock on this one. Everybody who stops
+    // between seeing the number and typing their name is a lead that never
+    // existed anywhere, no thread, no phone, nothing. Send the money and the
+    // car along with it, because "someone left" is not worth an email and
+    // "$420, full-size truck, full detail" is.
+    if (typeof window.MDTrack === 'function'){
+      window.MDTrack('Saw their quote',
+        '$' + total + (S.vehicle && S.vehicle.label ? ' · ' + S.vehicle.label : '') +
+        (items.length ? ' · ' + items.join(', ') : ''));
+    }
+    bkPrepare();
+    goStep(5);
+    animateAmount(total);
+  }
+
+  // ===== Online booking =====
+  // Openings come from the dashboard worker, the same engine his own Bookings
+  // screen and his texts use, so the site can't offer a time he doesn't have.
+  var BK_API = 'https://texting.mikeysdetailingsnohomish.workers.dev';
+  var BK = { key:'', opens:null, pending:null, pick:null, away:[] };
+  function bkService(){
+    // Interior + Exterior picked separately is a Full Detail's worth of time.
+    if (S.services['Full Detail'] || (S.services['Interior Detail'] && S.services['Exterior Detail'])) return 'full';
+    if (S.services['Interior Detail']) return 'interior';
+    if (S.services['Exterior Detail']) return 'exterior';
+    return '';
+  }
+  function bkSize(){ var v = S.vehicle ? S.vehicle.value : 40; return v >= 80 ? 'truck' : (v >= 40 ? 'suv' : 'sedan'); }
+  function bkKey(){ return bkService() + '|' + bkSize(); }
+  // Fetch once per service and size. A slow or dead worker just means no
+  // booking button; it never holds anything up.
+  function bkFetch(){
+    var key = bkKey();
+    if (!bkService() || key === BK.key) return BK.pending;
+    BK.key = key; BK.opens = null;
+    var mine = BK.pending = new Promise(function(resolve){
+      // A failure forgets the key, so the next step (or the price screen) asks
+      // again. Without that, one dropped request on a patchy phone signal meant
+      // no booking button for the rest of the visit.
+      var done = false;
+      var giveUp = function(){ if (done) return; done = true; clearTimeout(t); if (BK.key === key) BK.key = ''; resolve(null); };
+      var t = setTimeout(giveUp, 4500);
+      try {
+        fetch(BK_API + '/api/next-openings?n=12&service=' + bkService() + '&size=' + bkSize())
+          .then(function(r){ return r.ok ? r.json() : null; })
+          .then(function(j){ if (done) return;
+            if (!(j && j.ok && j.openings)) { giveUp(); return; }
+            done = true; clearTimeout(t);
+            if (BK.key === key) { BK.opens = j.openings; BK.away = j.away || []; }
+            resolve(j.openings); })
+          .catch(giveUp);
+      } catch (e) { giveUp(); }
+    });
+    return mine;
+  }
+  function bkPrepare(){
+    var st = $('step5'); if (!st) return;
+    st.classList.remove('has-booking', 'show-form');
+    var apply = function(){
+      if (!BK.opens || !BK.opens.length) return;
+      // Late answer: never yank the form out from under someone already typing.
+      var typing = val('qqName') || val('qqPhone') ||
+        (document.activeElement && /^(qqName|qqPhone)$/.test(document.activeElement.id || ''));
+      if (st.classList.contains('show') && typing) return;
+      var o = BK.opens[0], hb = bkHolBefore(o.date, {});
+      $('qqNextLine').innerHTML = 'Next opening: <b>' + escapeHtml(o.label + ' at ' + o.time) + '</b>' +
+        (hb.length ? ' (I&rsquo;m off ' + escapeHtml(hb[0].note) + ' for ' + escapeHtml(hb[0].name) + ')' : '');
+      st.classList.add('has-booking');
+    };
+    if (BK.opens && BK.key === bkKey()) apply();
+    else { var p = bkFetch(); if (p) p.then(apply); }
+  }
+  function bkPart(hm){ return (+String(hm).split(':')[0]) < 12 ? 'Morning' : 'Afternoon'; }
+  function bkOpenBtn(o, i){
+    return '<button type="button" class="qq-open" data-bk="' + i + '"><span><span class="od">' + escapeHtml(o.label) +
+      '</span><span class="op">' + bkPart(o.slot) + '</span></span><span class="ot">' + escapeHtml(o.time) + '</span></button>';
+  }
+  // Holiday breaks (from the worker) that fall before this opening and
+  // haven't been shown yet. The worker only sends breaks still ahead.
+  function bkHolBefore(date, shown){
+    var out = [], a = BK.away || [];
+    for (var k=0;k<a.length;k++){ if (!shown[a[k].from] && a[k].from < date){ shown[a[k].from] = 1; out.push(a[k]); } }
+    return out;
+  }
+  function bkHolGap(h){
+    return '<div class="qq-hol-gap" role="note"><span aria-hidden="true">' + (/^New/.test(h.name) ? '&#127878;' : '&#127876;') +
+      '</span><span><b>' + escapeHtml(h.note) + '</b>: off for ' + escapeHtml(h.name) + '</span></div>';
+  }
+  function bkHolCard(){
+    var a = BK.away || [], el = $('qqHoliday'); if (!el) return;
+    if (!a.length){ el.style.display = 'none'; el.innerHTML = ''; return; }
+    var parts = a.map(function(h){ return escapeHtml(h.name) + ' (' + escapeHtml(h.note) + ')'; });
+    var bulbs = ''; for (var k=0;k<14;k++) bulbs += '<i></i>';
+    el.innerHTML = '<div class="qq-hol-lights" aria-hidden="true">' + bulbs + '</div>' +
+      '<div class="qq-hol-t">Gone for the holidays</div>' +
+      '<p class="qq-hol-p">I&rsquo;m taking ' + parts.join(' and ') + ' off, so you won&rsquo;t see those days below. Happy holidays!</p>' +
+      '<div class="qq-hol-snow" aria-hidden="true">&#10052;</div>';
+    el.style.display = 'block';
+  }
+  function bkShowTimes(msg){
+    var list = BK.opens || [];
+    var first = '', more = '', shown = {};
+    for (var i=0;i<list.length;i++){
+      var gaps = bkHolBefore(list[i].date, shown).map(bkHolGap).join('');
+      if (i < 3) first += gaps + bkOpenBtn(list[i], i); else more += gaps + bkOpenBtn(list[i], i);
+    }
+    bkHolCard();
+    $('qqOpens').innerHTML = first || '<div class="qq-opens-msg">Nothing open online right now. Text me and I&rsquo;ll find you a time.</div>';
+    var mo = $('qqOpensMore'); mo.innerHTML = more; mo.classList.remove('on');
+    $('qqMoreTimes').style.display = more ? 'block' : 'none';
+    var m = $('qqOpensMsg'); m.textContent = msg || ''; m.style.display = msg ? 'block' : 'none';
+    goStep(7);
+    if (typeof window.MDTrack === 'function') window.MDTrack('Opened the booking times', (list[0] ? 'first: ' + list[0].label + ' ' + list[0].time : 'none open') + ' · $' + S.total);
+  }
+  function bkPickTime(i){
+    var o = (BK.opens || [])[+i]; if (!o) return;
+    BK.pick = o;
+    var svc = Object.keys(S.services).join(' + ') || 'Your detail';
+    // The free extras are why a lot of people picked the Full Detail, so they
+    // stay in view right up to the Book button.
+    $('qqBookSum').innerHTML = '<div class="bw">' + escapeHtml(o.label + ' at ' + o.time) + '</div>' +
+      '<div class="bs">' + escapeHtml(svc + (S.vehicle && S.vehicle.label ? ' · ' + S.vehicle.label : '') + ' · $' + S.total) + '</div>' +
+      (rrOn() ? '<div class="bs bs-rr">+ ceramic wax, RainX, anti-fog: free</div>' : '');
+    // No arrow: "Book Thu, Oct 1 at 1:00 PM" already fills a phone-width button.
+    $('qqBookBtn').textContent = 'Request ' + o.label + ' at ' + o.time;
+    // Carry over anything they already typed, and the town from step 3.
+    if (!val('qqBName') && val('qqName')) $('qqBName').value = val('qqName');
+    if (!val('qqBPhone') && val('qqPhone')) $('qqBPhone').value = val('qqPhone');
+    var town = $('qqBTown');
+    if (town && !town.value){
+      var loc = val('qqLocation').toLowerCase();
+      for (var k=0;k<town.options.length;k++){
+        var t = town.options[k].text.toLowerCase();
+        if (town.options[k].value !== '' && town.options[k].value !== 'other' && loc && loc.indexOf(t) >= 0){ town.value = town.options[k].text; break; }
+      }
+    }
+    goStep(8);
+    if (typeof window.MDTrack === 'function') window.MDTrack('Picked a time', o.label + ' ' + o.time + ' · $' + S.total);
+  }
+  function bkTown(){ var t = $('qqBTown').value; return t === 'other' ? val('qqBOther') : t; }
+  function bkSubmit(e){
+    e.preventDefault();
+    var hp = $('qqBCompany'); if (hp && hp.value){ bkBooked('pending'); return; }
+    var bad = function(w, i, on){ $(w).classList.toggle('bad', on); $(i).classList.toggle('err', on); return on; };
+    var digits = val('qqBPhone').replace(/\D/g, '');
+    var firstBad = null;
+    if (bad('qqbfName', 'qqBName', !val('qqBName'))) firstBad = firstBad || 'qqBName';
+    if (bad('qqbfPhone', 'qqBPhone', digits.length < 10)) firstBad = firstBad || 'qqBPhone';
+    if (bad('qqbfTown', 'qqBTown', !$('qqBTown').value)) firstBad = firstBad || 'qqBTown';
+    if ($('qqBTown').value === 'other' && bad('qqbfOther', 'qqBOther', !val('qqBOther'))) firstBad = firstBad || 'qqBOther';
+    if (bad('qqbfStreet', 'qqBStreet', val('qqBStreet').length < 3)) firstBad = firstBad || 'qqBStreet';
+    if (firstBad){ $(firstBad).focus(); return; }
+
+    var o = BK.pick; if (!o){ bkShowTimes(); return; }
+    var name = val('qqBName'), phoneE164 = '+1' + digits.slice(-10);
+    var ymm = val('qqYmm'), city = bkTown(), street = val('qqBStreet');
+    var cond = (S.condition && S.condition.label) ? S.condition.label : '';
+    var btn = $('qqBookBtn'); btn.disabled = true; btn.textContent = 'Sending…';
+    var errBox = $('qqBookError'); errBox.style.display = 'none';
+    var consentEl = $('qqBConsentText');
+    var extras = Object.keys(S.addons).map(function(n){ return n + (S.addons[n] === 0 ? ' (free, Rain-Ready)' : ''); });
+    if (S.services['Interior Detail'] && S.services['Exterior Detail']) extras.unshift('Booked as Interior + Exterior');
+    var payload = {
+      service: bkService(), size: bkSize(), sizeLabel: S.vehicle ? S.vehicle.label : '', vehicle: ymm, condition: cond,
+      date: o.date, slot: o.slot, dateLabel: o.label, name: name, phone: phoneE164,
+      address: street, city: city, estimate: S.total, addons: extras, notes: collectNotes(),
+      smsConsent: true, website: '',
+      consent: { text: consentEl ? (consentEl.textContent || '').replace(/\s+/g, ' ').trim() : '', at: new Date().toISOString(),
+        source: 'qqc_booking_button', page: window.location ? window.location.href : '' },
+      vid: window.MD_VID || ''
+    };
+    var when = o.label + ' at ' + o.time;
+    function fail(){
+      btn.disabled = false; btn.textContent = 'Request ' + when;
+      var body = "Hi Mikey! I'd like to book " + when + ".\nName: " + name + "\nWhere: " + street + ', ' + city +
+        '\nQuote: $' + S.total + ' (' + Object.keys(S.services).join(' + ') + (S.vehicle ? ', ' + S.vehicle.label : '') + ')';
+      errBox.innerHTML = "<p>That didn’t go through, but your time isn’t lost. Tap below to send it straight to me by text and I’ll lock you in.</p>" +
+        '<a href="sms:+14256007897?&body=' + encodeURIComponent(body) + '">💬 Text My Booking to Mikey</a>';
+      errBox.style.display = 'block';
+      if (typeof gtag === 'function') gtag('event', 'qqc_booking_error', {});
+    }
+    fetch(BK_API + '/api/book', { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify(payload) })
+      .then(function(r){ return r.json().then(function(j){ return { status: r.status, j: j }; }); })
+      .then(function(res){
+        if (res.j && res.j.ok){
+          if (typeof gtag === 'function'){
+            gtag('event', 'qqc_submission', { source: 'qqc_booking', value: S.total, currency: 'USD' });
+            gtag('event', 'qqc_booking', { value: S.total, currency: 'USD', status: res.j.status || '' });
+          }
+          if (typeof window.MDTrack === 'function') window.MDTrack('BOOKED online', when + ' · $' + S.total + ' · ' + city);
+          bkBooked(res.j.status, when, city);
+        } else if (res.status === 409){
+          // Someone got there first. Show what's left rather than an error.
+          btn.disabled = false; BK.key = '';
+          var p = bkFetch();
+          (p || Promise.resolve(null)).then(function(){ bkShowTimes('Someone just grabbed that one. Here’s what’s still open.'); });
+        } else { fail(); }
+      })
+      .catch(fail);
+  }
+  function bkBooked(status, when, city){
+    CARS_DONE.push(carLine(when ? 'held for ' + when : ''));
+    var instant = status === 'confirmed';
+    var box = $('qqSuccessQuote');
+    if (box){
+      var line = Object.keys(S.services).join(' + ') + (S.vehicle && S.vehicle.label ? ' · ' + S.vehicle.label : '');
+      box.innerHTML = '<span class="sq-amt">$' + S.total + '</span><span class="sq-svc">' + escapeHtml((when ? when + ' · ' : '') + line) + '</span>';
+    }
+    // 'confirmed' only comes back if Mikey switches automatic texts back on in
+    // his dashboard (Bookings → Settings). Since 2026-11-13 a booking is held
+    // as a request and he texts them first himself, so the words say exactly
+    // that: the time is held, nothing's set until he texts.
+    var h = $('qqSuccessHead'); if (h) h.textContent = instant ? 'You’re booked!' : 'Your time’s held!';
+    var p = $('qqSuccessTime');
+    if (p) p.textContent = instant
+      ? 'It’s on my schedule. I just texted you the confirmation, and I’ll send a reminder the day before. All I need there is an outdoor spigot and an outlet I can reach.'
+      // Only a town typed under "Somewhere else" is outside his twelve; the
+      // dropdown's towns are all his, so they never hear that line.
+      : (city && $('qqBTown') && $('qqBTown').value === 'other' ? city + ' is a little outside my usual towns, so I’m holding ' + (when || 'that time') + ' while I check the drive. I’ll text you myself to confirm, usually the same day.'
+              : 'I’m holding ' + (when || 'that time') + ' for you. I’ll text you myself to confirm it, usually the same day. If that time doesn’t work on my end, I’ll text you one that does.');
+    goStep(6);
+  }
+  function animateAmount(target){
+    var el = $('qqAmount'); el.classList.remove('lit');
+    var cur = 0, inc = Math.max(1, Math.ceil(target/22));
+    var iv = setInterval(function(){
+      cur = Math.min(cur+inc, target);
+      el.textContent = '$'+cur;
+      if (cur >= target){ clearInterval(iv); void el.offsetWidth; el.classList.add('lit'); }
+    }, 28);
+  }
+
+  function findRole(el, stop){ while (el && el !== stop){ if (el.getAttribute && el.getAttribute('data-role')) return el; el = el.parentNode; } return null; }
+
+  function handle(e){
+    var card = $('qqcCard');
+    var el = findRole(e.target, card);
+    if (!el) return;
+    var role = el.getAttribute('data-role');
+
+    if (role === 'vehicle'){
+      deselect('step1','.choice'); el.classList.add('sel'); el.setAttribute('aria-pressed','true');
+      S.vehicle = { value: parseInt(el.getAttribute('data-value')), label: el.getAttribute('data-label') };
+      setTimeout(function(){ goStep(2); }, 280);
+    }
+    else if (role === 'condition'){
+      deselect('step3','.choice'); el.classList.add('sel'); el.setAttribute('aria-pressed','true');
+      S.condition = { value: parseInt(el.getAttribute('data-value')), label: el.getAttribute('data-label') };
+      $('qqNext3').disabled = false; refreshTicker();
+    }
+    else if (role === 'service'){
+      var on = el.classList.toggle('sel'); el.setAttribute('aria-pressed', on?'true':'false');
+      var name = el.getAttribute('data-name');
+      if (on){
+        S.services[name] = PRICE[name];
+        if (name === 'Full Detail'){ unselectService('Interior Detail'); unselectService('Exterior Detail'); S.services['Full Detail'] = PRICE['Full Detail']; }
+        else { unselectService('Full Detail'); }
+      } else { delete S.services[name]; }
+      refreshNudge(); refreshContinue(); refreshTicker();
+    }
+    else if (role === 'addon'){
+      var ao = el.classList.toggle('sel'); el.setAttribute('aria-pressed', ao?'true':'false');
+      var an = el.getAttribute('data-name');
+      if (ao) S.addons[an] = parseInt(el.getAttribute('data-value')); else delete S.addons[an];
+      refreshTicker();
+    }
+    else if (role === 'go'){
+      if (el.disabled) return;
+      goStep(parseInt(el.getAttribute('data-step')));
+    }
+    else if (role === 'calc'){
+      if (el.disabled) return;
+      calcQuote();
+    }
+    else if (role === 'swap-full'){
+      var was = S.total;
+      unselectService('Interior Detail'); unselectService('Exterior Detail');
+      S.services = { 'Full Detail': PRICE['Full Detail'] };
+      var hf = $('qqHeroFull'); if (hf){ hf.classList.add('sel'); hf.setAttribute('aria-pressed', 'true'); }
+      refreshNudge(); refreshContinue();
+      if (typeof gtag === 'function') gtag('event', 'qqc_swap_full', { value: was, currency: 'USD' });
+      if (typeof window.MDTrack === 'function') window.MDTrack('Switched to Full Detail on the price', 'was $' + was);
+      calcQuote();
+    }
+    else if (role === 'text-instead'){
+      // Back to the price with the phone form open: the old road, one tap away.
+      var st5 = $('step5'); if (st5) st5.classList.add('show-form');
+      // Whatever they typed on step 8 comes with them, the way it goes the
+      // other way in bkPickTime.
+      if (!val('qqName') && val('qqBName')) $('qqName').value = val('qqBName');
+      if (!val('qqPhone') && val('qqBPhone')) $('qqPhone').value = val('qqBPhone');
+      goStep(5);
+      if (typeof window.MDTrack === 'function') window.MDTrack('Chose text instead of booking', '$' + S.total);
+      setTimeout(function(){ var n = $('qqName'); if (n) n.focus(); }, 350);
+    }
+  }
+
+  function attach(){
+    var card = $('qqcCard');
+    if (!card) return false;
+    card.addEventListener('click', handle, false);
+    card.addEventListener('keydown', function(e){
+      if (e.key==='Enter' || e.key===' ' || e.key==='Spacebar'){
+        var el = findRole(e.target, card);
+        if (el && (el.classList.contains('choice') || el.classList.contains('hero') || el.classList.contains('svc-card') || el.classList.contains('chip'))){
+          e.preventDefault(); handle(e);
+        }
+      }
+    }, false);
+
+    var pick = $('qqPickTime');
+    if (pick) pick.addEventListener('click', function(){ bkShowTimes(); }, false);
+    // Phones only: on a laptop an sms: link opens nothing useful, if anything.
+    var smsMe = $('qqSmsMe'), smsLink = $('qqSmsLink');
+    if (smsMe && window.matchMedia && window.matchMedia('(pointer: coarse)').matches) smsMe.hidden = false;
+    if (smsLink) smsLink.addEventListener('click', function(){
+      if (typeof gtag === 'function') gtag('event', 'qqc_sms_self', { value: S.total, currency: 'USD' });
+      if (typeof window.MDTrack === 'function') window.MDTrack('Texted the quote from their phone', '$' + S.total);
+    }, false);
+    var more = $('qqMoreTimes');
+    if (more) more.addEventListener('click', function(){ $('qqOpensMore').classList.add('on'); more.style.display = 'none'; }, false);
+    card.addEventListener('click', function(e){
+      var b = e.target.closest ? e.target.closest('[data-bk]') : null;
+      if (b) bkPickTime(b.getAttribute('data-bk'));
+    }, false);
+    var town = $('qqBTown');
+    if (town) town.addEventListener('change', function(){ $('qqbfOther').style.display = town.value === 'other' ? '' : 'none'; }, false);
+    var bform = $('qqBookForm');
+    if (bform){
+      bform.addEventListener('submit', bkSubmit, false);
+      // Clear a field's complaint as soon as they fix it, not on the next tap.
+      var clear = function(e){ var f = e.target.closest && e.target.closest('.field'); if (f){ f.classList.remove('bad'); e.target.classList.remove('err'); } };
+      bform.addEventListener('input', clear, false); bform.addEventListener('change', clear, false);
+    }
+
+    var form = $('qqForm');
+    form.addEventListener('submit', function(e){
+      e.preventDefault();
+      // Honeypot: bots fill this hidden field - silently "succeed" without sending.
+      var hp = $('qqCompany'); if (hp && hp.value) { goStep(6); return; }
+
+      // The name is optional: the worker takes a number on its own and the first
+      // text asks for the name. Only the phone can stop a send.
+      var nE = $('qqName');
+      var pW = $('qqfPhone'), pE = $('qqPhone');
+      var phone = (pE.value || '').trim();
+      var digits = phone.replace(/\D/g,'');
+      if (digits.length < 10){ pW.classList.add('bad'); pE.classList.add('err'); pE.focus(); return; }
+      pW.classList.remove('bad'); pE.classList.remove('err');
+
+      var name = nE.value.trim();
+      var ymm = val('qqYmm');
+      var location = val('qqLocation');
+      var notes = collectNotes();
+      var cond = (S.condition && S.condition.label) ? S.condition.label : 'Pretty Clean';
+      var veh = S.vehicle ? S.vehicle.label : 'vehicle';
+      var vehicleLine = ymm ? (ymm + ' (' + veh + ')') : veh;
+
+      var errBox = $('qqError'); if (errBox) errBox.style.display = 'none';
+      var btn = $('qqSubmitBtn'); if (btn){ btn.disabled = true; btn.textContent = 'Sending…'; }
+
+      var msgBody = 'New Quote from QQC\n---\nName: ' + (name || '(not given)') + '\nPhone: ' + phone +
+        (location ? '\nLocation: ' + location : '') +
+        '\nQuote: $' + S.total + '\nVehicle: ' + vehicleLine + '\nCondition: ' + cond +
+        '\nServices: ' + S.items.join(', ') + (notes ? '\nNotes: ' + notes : '');
+
+      function showSubmitError(){
+        if (btn){ btn.disabled = false; btn.innerHTML = 'Lock in $' + S.total + ' &rarr;'; }
+        if (errBox){
+          var smsHref = 'sms:+14256007897?&body=' + encodeURIComponent("Hi Mikey! Here's my quote request:\n" + msgBody);
+          errBox.innerHTML = "<p>That didn’t go through, but your quote isn’t lost. Tap below to send it straight to me by text and I’ll lock you in.</p>" +
+            "<a href=\"" + smsHref + "\">💬 Text My Quote to Mikey</a>";
+          errBox.style.display = 'block';
+        }
+        if (typeof gtag === 'function') gtag('event', 'qqc_submit_error', {});
+      }
+
+      var fd = new FormData();
+      fd.append('access_key', 'aa7076da-8d1c-427b-979f-03c238686a8e');
+      fd.append('subject', 'New Quote: $' + S.total + ', ' + (name || phone));
+      fd.append('from_name', 'Mikeys QQC');
+      fd.append('name', name || '(not given)');
+      fd.append('phone', phone);
+      if (location) fd.append('location', location);
+      if (notes) fd.append('notes', notes);
+      fd.append('message', msgBody);
+
+      // Normalize phone to E.164 (+1XXXXXXXXXX) so the SMS automation can text it
+      // directly without reformatting on its end.
+      var smsDigits = (phone || '').replace(/\D/g, '').slice(-10);
+      var phoneE164 = smsDigits.length === 10 ? '+1' + smsDigits : (phone || '');
+
+      // Consent is the tap itself, not a checkbox. The old optional checkbox sat
+      // unticked by default, so most people never opted in and the worker skipped
+      // their text entirely, they were promised a text and got silence. The
+      // disclosure now sits directly above the button, which makes pressing it the
+      // affirmative opt-in, and every submitter gets the message they were told
+      // about. Ship the exact wording shown plus a timestamp so the opt-in can be
+      // evidenced if a carrier or Twilio ever audits the campaign.
+      var consentEl = $('qqConsentText');
+      var smsPayload = {
+        name: name, phone: phoneE164, email: '', location: location || '',
+        total: S.total, vehicle: vehicleLine, condition: cond,
+        services: Array.isArray(S.items) ? S.items.join(', ') : (S.items || ''),
+        notes: notes || '',
+        smsConsent: true,
+        consent: {
+          text: consentEl ? (consentEl.textContent || '').replace(/\s+/g,' ').trim() : '',
+          at: new Date().toISOString(),
+          source: 'qqc_step4_button',
+          page: (location && window.location) ? window.location.href : (window.location ? window.location.href : '')
+        },
+        // Ties this lead to the anonymous path they walked to get here (set in
+        // site-stats.js). It's what turns "a quote came in" into "they read the
+        // ceramic page twice, then quoted."
+        vid: window.MD_VID || ''
+      };
+      var LEAD_URL = 'https://texting.mikeysdetailingsnohomish.workers.dev/submit';
+      Promise.allSettled([
+        fetch('https://api.web3forms.com/submit', { method:'POST', body: fd }).then(function(r){ return r.json(); }),
+        fetch(LEAD_URL, { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify(smsPayload) })
+      ]).then(function(results){
+        var emailOk = results[0].status==='fulfilled' && results[0].value && results[0].value.success;
+        // A 500 from the worker still fulfils the fetch, so read the status: it
+        // answers 200, or 207 when the lead is in but his alert didn't send.
+        var smsOk   = results[1].status==='fulfilled' && results[1].value && results[1].value.ok;
+        if (emailOk || smsOk){
+          if (typeof gtag === 'function') gtag('event', 'qqc_submission', { source: 'qqc_form', value: S.total, currency: 'USD' });
+          showSuccess(name, phone);
+        } else { showSubmitError(); }
+      }).catch(function(){ showSubmitError(); });
+    }, false);
+    return true;
+  }
+
+  // The done screen's words as the page shipped them, for the phone form. A
+  // booking rewrites them, so a second car sent by text has to put them back.
+  var SUCCESS_HEAD = ($('qqSuccessHead') || {}).textContent || '', SUCCESS_TIME = ($('qqSuccessTime') || {}).textContent || '';
+  function showSuccess(name, phone){
+    CARS_DONE.push(carLine('quote by text'));
+    var sh = $('qqSuccessHead'); if (sh && SUCCESS_HEAD) sh.textContent = SUCCESS_HEAD;
+    var stm = $('qqSuccessTime'); if (stm && SUCCESS_TIME) stm.textContent = SUCCESS_TIME;
+    var box = $('qqSuccessQuote');
+    if (box){
+      var svcs = Object.keys(S.services);
+      var extras = Object.keys(S.addons);
+      var line = (svcs.length ? svcs : ['Your detail']).concat(extras).join(' + ');
+      if (S.vehicle && S.vehicle.label) line += ' · ' + S.vehicle.label;
+      box.innerHTML = '<span class="sq-amt">$' + S.total + '</span><span class="sq-svc">' + escapeHtml(line) + '</span>';
+    }
+    goStep(6);
+  }
+
+  // Back to the car question for the next car. Name, phone, town and street
+  // stay where they were typed (steps 5 and 8 read them), the car, the
+  // service, the condition and the notes start clean, and the openings are
+  // asked for again because the time just held is no longer open.
+  function anotherCar(){
+    S.vehicle = null; S.condition = null; S.services = {}; S.addons = {}; S.notes = ''; S.total = 0; S.items = [];
+    deselect('step1', '.choice'); deselect('services', '[data-role="service"]'); deselect('step3', '.choice');
+    ['qqYmm', 'qqNotes', 'qqAddonNote'].forEach(function(id){ var e = $(id); if (e) e.value = ''; });
+    var n3 = $('qqNext3'); if (n3) n3.disabled = true;
+    refreshNudge(); refreshContinue();
+    BK.key = ''; BK.opens = null; BK.pick = null; BK.pending = null;
+    var st5 = $('step5'); if (st5) st5.classList.remove('show-form');
+    var bb = $('qqBookBtn'); if (bb) bb.disabled = false;
+    var sb = $('qqSubmitBtn'); if (sb) sb.disabled = false;
+    if (typeof window.MDTrack === 'function') window.MDTrack('Added another car', 'car ' + (CARS_DONE.length + 1));
+    goStep(1);
+  }
+  var another = $('qqAnotherCar'); if (another) another.addEventListener('click', anotherCar, false);
+
+  // ===== Public hook: let the Services section prefill the quote and jump to the final step =====
+  // window.MikeyQQC.book({ service:'full'|'interior'|'exterior', vehicle:'sedan'|'suv'|'van', condition:'clean'|'work'|'rough', note:'...' })
+  window.MikeyQQC = {
+    // Picks Full Detail and opens the
+    // calculator at the car, not at the price: book() would skip the size
+    // question and quote a van at the sedan's $369.
+    startFull: function () {
+      deselect('services', '.hero'); deselect('services', '.svc-card');
+      S.services = { 'Full Detail': PRICE['Full Detail'] };
+      var hf = $('qqHeroFull'); if (hf){ hf.classList.add('sel'); hf.setAttribute('aria-pressed', 'true'); }
+      refreshNudge(); refreshContinue();
+      if (typeof gtag === 'function') gtag('event', 'qqc_prefill', { service: 'Full Detail', source: 'rain_ready' });
+      goStep(S.vehicle ? 2 : 1);
+    },
+    // A service page's "pick your size" buttons land here (2026-11-16):
+    // /?quote=interior&size=suv#booking. The service and the size are already
+    // chosen on that page, so the calculator opens at the next question it
+    // still needs (condition), never at a price: condition and extras change
+    // the number, and the price screen is the only place a price is worked out.
+    start: function (o) {
+      o = o || {};
+      var svcMap = { full: 'Full Detail', interior: 'Interior Detail', exterior: 'Exterior Detail' };
+      var name = svcMap[o.service];
+      if (!name || !PRICE[name]) return;
+      deselect('services', '.hero'); deselect('services', '.svc-card');
+      S.services = {}; S.services[name] = PRICE[name];
+      var node = name === 'Full Detail' ? $('qqHeroFull') : document.querySelector('#services [data-name="' + name + '"]');
+      if (node){ node.classList.add('sel'); node.setAttribute('aria-pressed', 'true'); }
+      var vMap = { sedan: 0, suv: 40, van: 80 };
+      if (o.vehicle in vMap){
+        var vn = document.querySelector('#step1 .choice[data-value="' + vMap[o.vehicle] + '"]');
+        if (vn){
+          deselect('step1', '.choice'); vn.classList.add('sel'); vn.setAttribute('aria-pressed', 'true');
+          S.vehicle = { value: vMap[o.vehicle], label: vn.getAttribute('data-label') };
+        }
+      }
+      refreshNudge(); refreshContinue(); refreshTicker();
+      if (typeof gtag === 'function') gtag('event', 'qqc_prefill', { service: name, source: o.source || 'service_page' });
+      goStep(S.vehicle ? 3 : 1);
+    },
+    book: function (o) {
+      o = o || {};
+      var svcMap = { full: 'Full Detail', interior: 'Interior Detail', exterior: 'Exterior Detail' };
+      var name = svcMap[o.service] || o.service;
+      if (!PRICE[name]) return;
+
+      // reset + select the service
+      deselect('services', '.hero'); deselect('services', '.svc-card');
+      S.services = {}; S.services[name] = PRICE[name];
+      var svcNode = document.querySelector('#services [data-name="' + name + '"]');
+      if (svcNode){ svcNode.classList.add('sel'); svcNode.setAttribute('aria-pressed', 'true'); }
+
+      // vehicle (optional)
+      var vMap = { sedan: { v: 0, l: 'Sedan / Compact' }, suv: { v: 40, l: 'SUV / Truck' }, van: { v: 80, l: 'Van / XL SUV' } };
+      if (o.vehicle && vMap[o.vehicle]){
+        var vm = vMap[o.vehicle]; S.vehicle = { value: vm.v, label: vm.l };
+        deselect('step1', '.choice');
+        var vn = document.querySelector('#step1 .choice[data-value="' + vm.v + '"]');
+        if (vn){ vn.classList.add('sel'); vn.setAttribute('aria-pressed', 'true'); }
+      }
+
+      // condition (optional)
+      var cMap = { clean: { v: 0, l: 'Pretty Clean' }, work: { v: 30, l: 'Needs Work' }, rough: { v: 60, l: 'War Zone' } };
+      if (o.condition && cMap[o.condition]){
+        var cm = cMap[o.condition]; S.condition = { value: cm.v, label: cm.l };
+        deselect('step3', '.choice');
+        var cn = document.querySelector('#step3 .choice[data-value="' + cm.v + '"]');
+        if (cn){ cn.classList.add('sel'); cn.setAttribute('aria-pressed', 'true'); }
+        var n3 = $('qqNext3'); if (n3) n3.disabled = false;
+      }
+
+      // note (optional)
+      if (o.note){ var nt = $('qqNotes'); if (nt) nt.value = o.note; }
+
+      refreshNudge(); refreshContinue(); refreshTicker();
+      if (typeof gtag === 'function') gtag('event', 'qqc_prefill', { service: name, source: 'services_section' });
+      calcQuote(); // computes total + shows step 5 (quote + name/phone)
+    }
+  };
+
+  if (!attach()){
+    var delays = [100,300,600,1000,2000], di = 0;
+    (function retry(){ if (di>=delays.length) return; setTimeout(function(){ if(!attach()){ di++; retry(); } }, delays[di]); })();
+  }
+
+  // ?quote=interior|exterior|full (&size=sedan|suv|van): see MikeyQQC.start.
+  try {
+    var qp = new URLSearchParams(location.search), qs = qp.get('quote');
+    if (qs) setTimeout(function(){ window.MikeyQQC.start({ service: qs, vehicle: qp.get('size') || '' }); }, 350);
+  } catch (e) {}
+})();
+</script>
+</section>
+<script>
+// The starter's buttons. A vehicle is picked by tapping the calculator's own
+// card, so it runs exactly what a visitor's tap would.
+window.QQCPick = function (v) {
+  var n = { sedan: 0, suv: 40, van: 80 }[v];
+  if (n === undefined) return;
+  var c = document.querySelector('#step1 .choice[data-value="' + n + '"]');
+  if (c && !c.classList.contains('sel')) c.click();
+};
+</script>
+</body>
+</html>

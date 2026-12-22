@@ -615,6 +615,31 @@ for rel, text in copies.items():
         if m_:
             fails.append(f"{rel}: \"{text[max(0, m_.start() - 30):m_.end() + 30].strip()}\" is {why_}")
 
+# 2026-12-21, the copy rewrite (Mikey: the pages read "too AI unnatural"). The
+# homepage was left out of that job, so it's skipped here until he says to
+# change it, and /reviews/ is customers' own words.
+REWRITE = [
+    (re.compile(r"\bno crew\b|subcontractor|rotating (?:crew|staff)|\bjust me\b|\bone-(?:man|person)\b|same hands|start to finish by me", re.I),
+     "more than Mikey claims: say \"I detail every car\" and stop there"),
+    (re.compile(r"\b0 refunds|ever asked for a refund", re.I),
+     "a refund tally that isn't backed: say what the guarantee does"),
+    (re.compile(r"regular week|(?:in|there|them|Arlington) most weeks", re.I),
+     "template copy: say \"I come to you in <town>\""),
+    # The eleven town pages, rewritten 2026-12-21.
+    (re.compile(r"booked in under|hand over a dollar|core service (?:area|cit)|earn their dirt|ready for a reset", re.I),
+     "template copy that came off the town pages: say what happens"),
+    (re.compile(r"\bi drive an? \w+|in a (?:regular )?pickup, not|passenger-vehicle setup", re.I),
+     "what Mikey drives: he doesn't want it on a page (2026-12-21)"),
+]
+# (/qqc-embed/ is the homepage's calculator, copied, so it's skipped with it.)
+for rel, text in copies.items():
+    if rel in ("index.html", "qqc-embed/index.html", "reviews/index.html") or rel.startswith(NOT_MIKEY):
+        continue
+    for rx_, why_ in REWRITE:
+        m_ = rx_.search(text)
+        if m_:
+            fails.append(f"{rel}: \"{text[max(0, m_.start() - 30):m_.end() + 30].strip()}\" is {why_}")
+
 # Meta descriptions over 155 characters get cut by Google.
 for p in pages:
     m = re.search(r'<meta name="description" content="([^"]*)"', p.read_text(encoding="utf-8"))
@@ -725,6 +750,16 @@ for p in pages:
     for a_ in sorted(set(re.findall(r'href="/#([^"]+)"', p.read_text(encoding="utf-8")))):
         if a_ not in _home_ids:
             fails.append(f"{p.relative_to(ROOT)}: links to /#{a_}, which isn't an id on the homepage")
+
+# --- the embedded quote calculator ------------------------------------------------
+# Added 2026-12-21: /qqc-embed/ is made from the homepage's calculator, and the
+# "What are you driving?" starter from one template. A calculator change that
+# isn't rerun would leave a town page quoting a different price than the homepage.
+_spec = _ilu.spec_from_file_location("qqc_embed", ROOT / "tools" / "qqc-embed.py")
+qqc_embed = _ilu.module_from_spec(_spec); _spec.loader.exec_module(qqc_embed)
+for p, want in qqc_embed.wanted().items():
+    if not p.exists() or p.read_text(encoding="utf-8") != want:
+        fails.append(f"{p.relative_to(ROOT)}: quote calculator embed is out of date, run tools/qqc-embed.py --apply")
 
 # --- report -----------------------------------------------------------------
 print("=" * 72)

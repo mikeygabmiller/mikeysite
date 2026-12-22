@@ -39,7 +39,7 @@ pages disagreeing is a promise he can't keep on one of them.
 | Capacity | **no weekly number** | "12 cars a week" was retired 2026-09-29 (his real week holds about 7). Scarcity is the live "Next opening" line instead |
 | Payment | after the work, never a deposit. **Cash, check, Venmo or Zelle; no cards or Apple Pay** | a Clean Club card is saved with Stripe, not charged. Methods checked 2026-11-03 against his texts and the dashboard (no card link set); the site had said "Card, Apple Pay" |
 | **Customer provides** | **outdoor water spigot + power outlet** | using theirs is how he keeps prices low. He can bring water and power if there's truly none, "if absolutely necessary" (Mikey, 2026-10-05): copy may say so as the exception, always with that reason, never as the default and never with a price |
-| His car | **a 2005 Honda Accord** | `print/car-decal/README.md` (2026-10-05). Copy never gives him a truck, van or trailer: Mill Creek promised a "low-profile truck" and near-me "same truck" until 2026-11-30 |
+| His car | **a 2005 Honda Accord** | `print/car-decal/README.md` (2026-10-05). Copy never gives him a truck, van or trailer: Mill Creek promised a "low-profile truck" and near-me "same truck" until 2026-11-30. **And never say he drives an Accord, or anything else about his car, on a page, post, ad or text** (Mikey, 2026-12-21) |
 | Licensed / insured | **neither** | Mikey, 2026-10-05. Never claim or hint at either. `outreach/FLEET-EMAILS.md`: no dealership emails until he is |
 | Old or wrong phone numbers | **(425) 232-1355**, **360-799-9312** and **(360) 797-5831** | 232-1355 is still on Yelp and Yahoo (`outreach/DIRECTORIES.md`); 360-799-9312 was on his 2024 Hometown Values ad; 797-5831 isn't his at all, yet it was on Yellow Pages, Nextdoor, his GBP's additional phone and a Google Ads call asset (that one fixed 2026-10-16). Never use any of them |
 
@@ -108,6 +108,23 @@ Rules that follow from that:
   book, a 1 to 1.5 hour exterior, "pet hair included" at $249, and a car he
   doesn't own. A line goes up only if the facts table, the price book or
   Mikey backs it. `UNBACKED` in `check-site.py` fails each of those patterns.
+- **Write it like his texts** (Mikey, 2026-12-21: the pages were "too ai
+  unnatural"). Plain sentences, one thing each: "I'll get it as clean as it
+  will go", "I can't guarantee how much will come up". Say what he can't
+  promise. No slogan headings, no "No X. No Y." pairs, no invented scenes, and
+  no section that repeats another. `/lake-stevens/` and `/services/` were
+  rewritten first and are the model for the rest; the homepage wasn't part of
+  that job. The service pages followed the same day (interior, exterior, paint
+  correction, ceramic and its two town pages, pet hair, trucks, cost, how
+  long, vs car wash, near me). The other eleven town pages followed the same day. Next: the blog,
+  About and maintenance. `REWRITE` in `check-site.py` fails the phrases that came out.
+- **"I detail every car" is the whole claim** (Mikey, 2026-12-21). Never "no
+  crew", "no subcontractors", "just me" or "one-man", and nothing about who
+  else is there.
+- **Free touch-up within 3 weeks** is for every customer (Mikey, 2026-12-21).
+  The terms page still says 48 hours: ask him before changing it.
+- **Boats, paint gauges and ladders** came off the pages on 2026-12-21 because
+  nothing backed them. Ask him before putting one back.
 - **Never an em dash.** Not `&mdash;`, not the character, not in visible copy,
   meta tags, alt text, JSON-LD, code comments or JS strings. Mikey's call: a
   dash used as punctuation is the clearest tell that a machine wrote the
@@ -159,7 +176,7 @@ top the same way. Never shorten one into words they didn't say, add a town
 they didn't name, or put a quote under "Google review" that isn't on Google
 (the FTC's 2024 fake-review rule covers all of that). The one punctuation
 change allowed is the house em dash rule. "Matt K." (homepage, maintenance,
-seven city pages) is a real customer who told Mikey directly, not a Google
+Bothell) is a real customer who told Mikey directly, not a Google
 review (Mikey, 2026-11-29). So it's signed "Matt K., a customer": no stars,
 never under a Google label, never in the JSON-LD review data, one wording.
 On 2026-11-03 five more turned up: a "Real Review" box on the Lake Stevens,
@@ -217,6 +234,33 @@ exactly as before.
   opening" lines say why the date jumps. It all hides once the dates pass.
   Next year's breaks are his call: add them there.
 - Anything on his Google Calendar blocks a time. That's his off switch.
+
+## The quote starter and the embedded calculator
+
+Mikey, 2026-12-21: the quote calculator should be the main thing on every
+selling page, high up, as an embed, **but the homepage is never an embed**. It
+keeps its own calculator built in and is the master copy.
+
+- **How it works.** A page carries "What are you driving?" with three vehicle
+  buttons near the top (`id="booking"`). A tap opens the calculator over that
+  page (`/qqc-starter.js`) with the car picked; every other link ending
+  `#booking` on the page opens it too. The calculator is `/qqc-embed/`: noindex,
+  loaded on the first tap, not in the sitemap or `llms.txt`.
+- **After any change to the calculator in `index.html`, run
+  `python3 tools/qqc-embed.py --apply`.** It rewrites the embed and every
+  page's starter; `check-site.py` fails until you do. Never edit
+  `qqc-embed/index.html` or a stamped starter by hand (templates:
+  `tools/qqc-embed/`).
+- **Test it:** `NODE_PATH=$(npm root -g) node tools/qqc-embed-test.cjs /everett/`.
+  It fakes the calendar and the lead form, so it never books anything.
+- **Tracking runs through the page, not the frame,** so a lead from Everett says
+  Everett and nothing counts twice. `Opened the quote calculator` in the
+  Journey and `qqc_open` in GA4 count the opens.
+- **Live on all twelve town pages** (Everett first, the other eleven the same day
+  at Mikey's word). Next, if he says so:
+  Services, near-me, cost, pet hair, and Interior and Exterior. Not on paint
+  correction, headlights, maintenance or ceramic (the calculator doesn't
+  price those) or the legal pages. To add one, see the top of `tools/qqc-embed.py`.
 
 ## The call page (`/onbored/`)
 
@@ -628,7 +672,9 @@ same rule as the headlight hero. **Image tools:** Canva AI spends Mikey's
 credits (they ran out 2026-12-09), so ask before using it. The Zapier
 ChatGPT image edit is switched on but needs his OpenAI API key; until then
 he runs the prompt in ChatGPT himself and sends the result. Swap in real dirty-console shots when he has them. The card words come from how customers describe their cars in his
-texts; pet hair stays out of them because it's priced on its own.
+texts; pet hair stays out of them because it's priced on its own. The line
+above the cards doesn't mention it either (Mikey, 2026-12-21: too specific,
+most people don't have any); the notes box's example text does.
 
 ## The headlight page (`/headlights/`)
 

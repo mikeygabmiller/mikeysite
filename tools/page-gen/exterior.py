@@ -39,7 +39,7 @@ incl = [
  ('Door jambs', 'The dirty edge you see every time the door opens.'),
  ('Spray sealant on the paint', 'About 2 to 3 months of water beading and easier washing.'),
 ]
-s = head2("What's in it", "Same Checklist, <em>Every Car</em>", "Everything below is in the price. Nothing gets added halfway through the job.")
+s = head2("What's in it", "What I Do <em>Outside</em>", "All of this is in the price.")
 s += '\n    <ul class="incl">\n' + ''.join('      <li>%s<span><b>%s</b><span>%s</span></span></li>\n' % (CHECK, a, b) for a, b in incl) + '    </ul>\n'
 s += ('    <div class="extras">\n      <h3>Extras, only if you want them</h3>\n      <ul>\n'
       '        <li><span>Exterior polish<small>Done by hand, for paint that has gone dull because it\'s been a while.</small></span><b>$30</b></li>\n'
@@ -50,7 +50,7 @@ M += sec(s)
 
 M += sizepicker('exterior', (199, 239, 279), 'Your price', 'Pick Your Size. <em>See Your Price.</em>',
   "Tap your vehicle. The calculator opens with the Exterior Detail already picked, asks what shape the car is in, and shows your exact price.",
-  "A car that <b>needs work</b> adds $30 and a <b>war zone</b> adds $60. No judgment at all, I've seen everything. After the price you can pick a time online or have me text you the quote. "
+  "A car that <b>needs work</b> adds $30 and a <b>war zone</b> adds $60. No judgment, I've seen it all. After the price you can pick a time online or have me text you the quote. "
   "Inside needs it too? A <a href=\"/services/\">Full Detail</a> is $369 to $449. On a sedan that's $79 less than booking the two separately.")
 
 M += sec('''    <div class="wash">
@@ -85,7 +85,7 @@ t += '''
     <p class="cc-fine"><a href="/how-long-does-car-detailing-take/" style="color:#ddd">How long every kind of detail takes</a></p>'''
 M += sec(t)
 
-d = head2('The day of', 'How It <em>Goes</em>', "No shop, no drop-off, no waiting room.")
+d = head2('The day of', 'How It <em>Goes</em>', "You don't have to drive it anywhere.")
 d += '\n' + steps([
  ('tag', '60 seconds', 'Get your price', 'Pick your size above and answer two questions. You see one price for your car, not a range.'),
  ('cal', 'Online', 'Pick a time', 'The calculator shows my real openings: weekday afternoons and Saturdays. Or have me text you the quote.'),
@@ -124,7 +124,7 @@ M += faq([
  ('Do I need to be home during the service?', "No. As long as I have access to the car and a place to park, you can be at work or running errands. I'll text when I'm done."),
  ('Do you detail trucks?', 'Yes. A pickup is $239 for the outside. The <a href="/snohomish/truck-detailing.html"' + R + '>truck page</a> has the rest.'),
  ('When and how do I pay?', "You pay when I'm done and you're happy with it, not before. I take cash, check, Venmo or Zelle. No cards right now."),
- ("What if I'm not happy with the result?", "We do a walkthrough together when I'm done. Anything off gets fixed on the spot. Notice something later? I come back free. Still not 100%? Full refund."),
+ ("What if I'm not happy with the result?", "We walk around it together when I'm done, and I fix anything you point at. If something comes up in the next 3 weeks, I come back and touch it up free. Still not right? Full refund."),
 ], related=[
  ('/services/', 'Full Detail, inside and out'), ('/services/interior.html', 'Interior Detail'), ('/ceramic-coating-snohomish-county/', 'Ceramic coating'),
  ('/paint-correction-snohomish-county/', 'Paint correction'), ('/car-detailing-cost-snohomish-county/', 'What detailing costs here'), ('/reviews/', 'All my reviews'),
