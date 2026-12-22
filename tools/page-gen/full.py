@@ -30,11 +30,11 @@ def pair(a, b, la, lb, cap, cls=''):
             '        <figcaption>%s</figcaption>\n      </figure>\n' % (cls, a, la, b, lb, cap))
 
 H = hero(
-  h1='Full Detail, Snohomish County',
+  h1='Full Car Detailing, Snohomish County',
   headline='Full Car Detailing <span>in Your Driveway</span>',
-  lede="The whole car, inside and out, in one visit. It takes me 3 to 5 hours and you don't have to go anywhere.",
+  lede="The whole car, inside and out, in one visit. It takes me 3 to 5 hours and you don't have to go anywhere. <strong>You don't pay until you love it.</strong>",
   cta='Get My Exact Price', cta_href='#booking',
-  note='Pick your size, answer two questions, and the calculator shows your price in 60 seconds. You pay after the work, never a deposit.',
+  note='Pick your size, answer two questions, and the calculator shows your price in 60 seconds.',
   pills=[('Sedan', '$369'), ('SUV or pickup', '$409'), ('Van or 3-row', '$449')], pills_label='Full Detail prices',
   img640='/images/job-lexus-suv-640.webp', img1200='/images/job-lexus-suv-1200.webp', w=1200, h=900,
   alt="White Lexus SUV on a driveway with the driver's door open and Mikey's cord on the ground",
