@@ -27,9 +27,8 @@ where the post already talks about that, and never gets dressed up.
 
 | Earliest | Post | Feeds | Why now |
 |---|---|---|---|
-| Mon Nov 24 | `detailing-a-car-before-selling-it` (queue #5) | `/services/` (Full Detail) | Marissa J.'s review; no promised dollar figure |
-| Mon Dec 1 | `how-to-get-vomit-smell-out-of-car` (queue #4) | `/services/interior.html` | Teresa H.'s review; high-intent search; no new price |
-| Mon Dec 8 | `wax-vs-sealant-vs-ceramic-coating` (queue #10) | ceramic page | rainy season; only the ceramic page's own tiers and years; read the ceramic page's Search Console numbers before adding the link back |
+| Mon Dec 28 | `how-to-get-vomit-smell-out-of-car` (queue #4) | `/services/interior.html` | Teresa H.'s review; high-intent search; no new price |
+| Mon Jan 4 | `wax-vs-sealant-vs-ceramic-coating` (queue #10) | ceramic page | rainy season; only the ceramic page's own tiers and years; read the ceramic page's Search Console numbers before adding the link back |
 
 ## Publishing one (about two minutes, once Mikey has said yes)
 
@@ -55,18 +54,12 @@ Replace `SLUG` with the folder name, then:
 6. Cross it off in section 6 of `reports/2026-10-27-seo-research.md`.
 7. Merge, wait for it to serve, then `python3 tools/indexnow.py /blog/SLUG/ /blog/`.
 
-The RV post went live 2026-11-10, how to pick a detailer 2026-11-16.
-
-### detailing-a-car-before-selling-it
-
-- `blog/index.html`: `<li><a href="/blog/detailing-a-car-before-selling-it/">Detailing a Car Before You Sell It</a><p>When it pays (private sale), when to skip it (trade-in), and what a buyer notices first.</p></li>`
-- `llms.txt`: `- [Detailing a car before you sell it](https://mikeysdetailing.com/blog/detailing-a-car-before-selling-it/): worth it for a private sale, usually not for a trade-in, what buyers notice, Full Detail $369 to $449.`
-- `sitemap.xml`: same shape as above.
-- Link back: from the Full Detail part of `/services/`: `<a href="/blog/detailing-a-car-before-selling-it/">Selling the car? Read this first.</a>`
-- Questions for Mikey: (1) When you've detailed a car someone was about to
-  sell, what did you spend the most time on, and did they tell you how the
-  sale went? (2) What's the one thing a seller should do themselves before you
-  show up?
+The RV post went live 2026-11-10, how to pick a detailer 2026-11-16. Detailing before
+you sell went live 2026-12-21: Mikey said yes to it without its picture (the
+car in `images/23-before-selling.webp` has no grille) and hasn't answered its
+two questions. Add his answers in his words if he gives them: (1) what he spent
+the most time on for someone about to sell, and how the sale went; (2) the one
+thing a seller should do before he shows up.
 
 ### how-to-get-vomit-smell-out-of-car
 

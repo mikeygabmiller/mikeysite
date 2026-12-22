@@ -507,9 +507,8 @@ competes with the first in search.
   check-site). `drafts/README.md` has the publish order (one a week), the
   steps and the exact lines for the index, `llms.txt`, the sitemap and the
   link back. The RV post went live 2026-11-10, how to pick a detailer
-  2026-11-16. Waiting for Mikey's read and his answers: detailing before you
-  sell (it missed its Nov 24 slot for that reason), vomit smell, wax vs
-  sealant vs ceramic.
+  2026-11-16, detailing before you sell 2026-12-21. Waiting for Mikey's read
+  and his answers: vomit smell, wax vs sealant vs ceramic.
 - **Fixed 2026-10-08 (Mikey's yes):** `blog.mikeysdetailing.com` now 301s
   every old post to its new home (deployed to `mikeysqqc` through the Netlify
   connector), `mikeysquote.netlify.app` 301s to `/#booking`, and MyQqc's
