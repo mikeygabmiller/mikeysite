@@ -251,6 +251,12 @@ keeps its own calculator built in and is the master copy.
   page's starter; `check-site.py` fails until you do. Never edit
   `qqc-embed/index.html` or a stamped starter by hand (templates:
   `tools/qqc-embed/`).
+- **It remembers a quote** (2026-12-22). Once someone has seen a price, their
+  choices, car and notes stay on their own device for 30 days (`QUOTE_KEY` in
+  the calculator), and the first two screens offer "Your quote's still here".
+  Never a name, number, street or the price itself: it's worked out again from
+  today's `PRICE`. Sending or booking clears it. The Journey shows `Came back
+  to their quote`. Test: `node tools/quote-memory-test.cjs`.
 - **Test it:** `NODE_PATH=$(npm root -g) node tools/qqc-embed-test.cjs /everett/`.
   It fakes the calendar and the lead form, so it never books anything.
 - **Tracking runs through the page, not the frame,** so a lead from Everett says
@@ -410,6 +416,8 @@ honored at the price it says. A new deal is Mikey's call.
 free 30-point inspection with an oil change booked into a Friday-through-Monday
 slot. Mikey kept it on 2026-10-05. It names its window, which is the rule
 below, and since he never works Sunday there are no Sunday slots to take.
+Its button is a text on a phone and a short form on a computer (2026-12-22),
+sent like the gift card form: no total, `smsConsent:false`, he texts them.
 
 **The Hometown Values ad has its own offer** (Lake Stevens holiday issue,
 Mikey 2026-10-21): $69 off a Full Detail, $300 sedan, booked by Dec 31, 2026,
