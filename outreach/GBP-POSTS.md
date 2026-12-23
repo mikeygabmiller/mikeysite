@@ -1267,3 +1267,98 @@ That's part of the Interior Detail: $249 for a sedan, $289 for an SUV or pickup,
 
 Tap Book to see your exact price in 60 seconds.
 ```
+
+---
+
+## 48. Week of Dec 27 · Update · Rock chips from the sanded roads
+
+**Goes up:** 2026-12-30
+**Photo:** `social/photos/grand-cherokee-black.jpg` (a black Grand Cherokee on a driveway after the detail, hood and front end in the sun, plate blurred)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+After a few weeks of sanded roads, look at the front of your car up close: the hood edge, the front bumper and under the mirrors. Those tiny white or dark dots are rock chips.
+
+Polishing won't fix a chip. It's missing paint, so it takes touch-up paint. Leave it bare and the metal underneath can start to rust in a wet winter.
+
+1. Wash and dry the spot first. Paint won't stick to road film.
+2. Get touch-up paint in your car's color code. It's on a sticker in the driver's door jamb.
+3. Dab it in with a toothpick, not the brush in the cap. Fill the chip, don't paint around it.
+4. Let it cure for a day before you wash the car again.
+
+A clean, sealed front end makes chips easy to spot. The Exterior Detail is a hand wash and dry, wheels, glass and a spray sealant: $199 for a sedan, $239 for an SUV or pickup, $279 for a van or 3-row. Same price in Monroe, Snohomish or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
+
+---
+
+## 49. Week of Jan 1 · Update · A ten minute monthly reset
+
+**Goes up:** 2027-01-01
+**Photo:** `social/photos/prius-interior.jpg` (a Prius dash and front seats after the detail)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+Happy New Year. If keeping the car clean is on the list, here's the version that actually sticks: ten minutes, once a month, same order every time.
+
+1. Everything out. Trash, cups, receipts, the stuff in the door pockets.
+2. Mats out and shaken, then back in.
+3. A quick vacuum of the front seats and floors.
+4. Wipe the steering wheel, the shifter and the door handles with a damp microfiber.
+5. Clean the inside of the windshield. It fogs less in the rain when it's clean.
+
+Put it on your calendar for the first weekend of the month. A car that gets ten minutes a month never gets to the point of needing a whole Saturday.
+
+If it's already past that point, start the year with a Full Detail, inside and out: $369 for a sedan, $409 for an SUV or pickup, $449 for a van or 3-row. Same price in Lake Stevens, Marysville or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
+
+---
+
+## 50. Week of Jan 3 · Update · Stains on the headliner
+
+**Goes up:** 2027-01-03
+**Photo:** `social/photos/ram-interior.jpg` (a Ram truck dash and front seats after the detail)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+Look up. The headliner is the one part of the car most people never clean, and it's the easiest one to ruin.
+
+The fabric up there is glued to a board. Soak it and the glue lets go, and then it sags for good. So the rule is: as little water as possible.
+
+1. Dust it first with a soft brush or a dry microfiber.
+2. For a spot, spray an interior cleaner onto a microfiber, never onto the headliner.
+3. Dab the spot. Don't rub in circles, that fuzzes the fabric.
+4. Blot it dry with a clean towel, and leave the windows cracked so it dries fast.
+
+A gray haze up there from vaping or smoking is the same film that's on the inside of your glass. It comes off the same careful way.
+
+If the rest of the inside needs it too, the Interior Detail is $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Bothell, Mill Creek or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
+
+---
+
+## 51. Week of Jan 3 · Update · Why the car smells worse with the heat on
+
+**Goes up:** 2027-01-04
+**Photo:** `social/photos/lexus-suv-white.jpg` (a white Lexus SUV on a driveway with the driver's door open, plate blurred)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+Car smells musty the minute you turn the heat on? The heat isn't the problem. It's warming up whatever is already damp.
+
+1. Check the cabin air filter. In a wet winter it collects leaves and moisture, and the fan blows that smell straight at you. Your owner's manual says where it is, often behind the glovebox.
+2. Feel the carpet under the floor mats, front and back. Damp carpet is the most common cause.
+3. Run the AC with the heat for a few minutes. It pulls moisture out of the air and the vents.
+4. Clear the leaves out of the cowl under the windshield wipers, so rain drains where it should.
+
+An air freshener covers it for a day. Drying out the source is what gets rid of it.
+
+If the carpet is already soaked through, that takes an extractor. That's part of the Interior Detail: $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Everett, Woodinville or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
