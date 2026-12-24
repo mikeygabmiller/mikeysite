@@ -13,20 +13,337 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Full Car Detailing Snohomish County | Mikey's Mobile Detailing</title>
 <meta name="description" content="Full mobile car detailing in Snohomish County, WA. Interior and exterior in your driveway, from $369. 44+ five-star Google reviews.">
-<meta name="robots" content="index,follow">
 <link rel="canonical" href="https://mikeysdetailing.com/services/">
-
-<meta property="og:type" content="website">
 <meta property="og:title" content="Full Car Detailing Snohomish County | Mikey's Mobile Detailing">
-<meta property="og:description" content="The complete interior + exterior package, in your driveway. From $369.">
+<meta property="og:description" content="The complete interior and exterior in one visit, in your driveway. Sedan $369, SUV or pickup $409, van or 3-row $449.">
 <meta property="og:url" content="https://mikeysdetailing.com/services/">
 <meta property="og:image" content="https://mikeysdetailing.com/images/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Mikey's Mobile Detailing logo: a red 4x4 in soap foam beside MIKEY'S, MOBILE DETAILING.">
 <meta name="twitter:card" content="summary_large_image">
+<meta property="og:type" content="website">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap" media="print" onload="this.media='all';this.onload=null">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700;900&display=swap"></noscript>
 
-  <!-- Google Analytics (GA4) -->
+<style>
+/* Full Detail page, rebuilt 2026-12-21 the same way as the interior and exterior pages. Written by tools/page-gen/full.py */
+/* Arial sized to Outfit's width and line height, so text doesn't jump when the web font arrives */
+@font-face{font-family:'Outfit Fallback';src:local('Arial'),local('ArialMT'),local('Liberation Sans');size-adjust:97.5%;ascent-override:102.56%;descent-override:26.67%;line-gap-override:0%}
+:root{--red:#C8102E;--red2:#A00C24;--glow:rgba(200,16,46,.42);--gold:#C9A24B;--gold2:#E4CD8B;
+  --bg:#111;--s1:#171717;--s2:#1d1d1d;--line:rgba(255,255,255,.08);--muted:#a9a9a9}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Outfit','Outfit Fallback',sans-serif;background:var(--bg);color:#fff;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.cc-wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.cc-sec{padding:76px 0}
+.cc-sec.alt{background:linear-gradient(180deg,#141414,#101010);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.cc-center{text-align:center}
+.cc-eyebrow{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border-radius:999px;border:1px solid rgba(200,16,46,.35);
+  background:rgba(200,16,46,.08);color:var(--red);font-size:.72rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase}
+.cc-eyebrow::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--red);box-shadow:0 0 10px var(--red)}
+.cc-h2{font-size:clamp(2rem,5vw,3.3rem);font-weight:900;line-height:1.02;letter-spacing:-1.2px;text-transform:uppercase;margin:16px 0 14px}
+.cc-h2 em.nw{white-space:nowrap}
+.cc-h2 em{font-style:italic;color:var(--red);text-shadow:0 0 34px var(--glow)}
+.cc-sub{color:var(--muted);font-size:clamp(1rem,1.6vw,1.15rem);max-width:640px;line-height:1.65}
+.cc-center .cc-sub{margin:0 auto}
+.cc-sub strong{color:#fff}
+
+/* buttons */
+.cc-btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:15px 30px;border-radius:12px;
+  font-weight:800;font-size:.98rem;letter-spacing:.06em;text-transform:uppercase;text-decoration:none;transition:transform .15s,background .2s,border-color .2s,box-shadow .2s}
+.cc-btn svg{width:19px;height:19px;flex:none}
+.cc-btn-red{background:var(--red);color:#fff;box-shadow:0 10px 28px -8px var(--glow)}
+.cc-btn-red:hover{background:var(--red2);transform:translateY(-2px)}
+.cc-btn-line{border:2px solid rgba(255,255,255,.8);color:#fff;letter-spacing:.02em}
+.cc-btn-line:hover{background:#fff;color:#141414}
+.cc-btn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+
+/* hero */
+.cc-hero{position:relative;padding:56px 0 64px;overflow:hidden;
+  background:radial-gradient(900px 480px at 85% 10%,rgba(200,16,46,.16),transparent 60%),radial-gradient(700px 420px at 0% 100%,rgba(201,162,75,.08),transparent 60%),#0f0f0f;
+  border-bottom:1px solid var(--line)}
+.cc-hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center}
+.cc-seo-h1{font-size:.8rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--red);margin-bottom:14px}
+.cc-proof{display:flex;flex-wrap:wrap;align-items:center;gap:6px 10px;color:#cfcfcf;font-size:.92rem;margin-bottom:18px}
+.cc-proof b{color:#fff;font-weight:800}
+.cc-proof .st{color:var(--gold);letter-spacing:2px}
+.cc-proof .dot{width:4px;height:4px;border-radius:50%;background:#555}
+.cc-headline{font-size:clamp(2.2rem,5.2vw,3.9rem);font-weight:900;line-height:.98;letter-spacing:-2px;text-transform:uppercase}
+.cc-headline span{display:block;color:var(--red);text-shadow:0 0 40px var(--glow)}
+.cc-lede{color:#d2d2d2;font-size:clamp(1.02rem,1.6vw,1.18rem);line-height:1.65;margin:20px 0 26px;max-width:560px}
+.cc-ctas{display:flex;flex-wrap:wrap;gap:12px}
+.cc-note{color:#9a9a9a;font-size:.9rem;margin-top:14px;max-width:520px}
+.cc-pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.cc-pill{display:flex;align-items:baseline;gap:8px;padding:9px 16px;border-radius:999px;border:1px solid #2c2c2c;background:rgba(255,255,255,.03)}
+.cc-pill span{font-size:.7rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#9a9a9a}
+.cc-pill b{font-size:1.05rem;font-weight:900}
+.cc-pill b i{font-style:normal;font-size:.7rem;font-weight:600;color:#9a9a9a;margin-right:3px}
+.cc-photo{position:relative;margin:0;border-radius:22px;overflow:hidden;border:1px solid #2a2a2a;box-shadow:0 30px 70px -30px rgba(0,0,0,.9),0 0 0 1px rgba(201,162,75,.12)}
+.cc-photo img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover}
+.cc-photo figcaption{position:absolute;left:12px;right:12px;bottom:12px;padding:10px 14px;border-radius:12px;background:rgba(10,10,10,.78);
+  -webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);font-size:.86rem;color:#e6e6e6;border:1px solid rgba(255,255,255,.08)}
+.cc-photo figcaption b{color:var(--gold2)}
+
+/* answer box */
+.answer-first{max-width:860px;margin:0 auto;background:linear-gradient(180deg,#1a1a1a,#141414);border:1px solid #2a2a2a;border-left:4px solid var(--red);
+  border-radius:0 18px 18px 0;padding:26px 30px}
+.answer-first h2{font-size:1.2rem;line-height:1.35;margin:0 0 10px}
+.answer-first p{font-size:1.06rem;line-height:1.7;color:#e2e2e2}
+.answer-first p strong{color:#fff}
+
+/* why here */
+.cc-why{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.cc-card{position:relative;background:linear-gradient(180deg,#1b1b1b,#121212);border:1.5px solid #262626;border-radius:20px;padding:24px 22px;
+  transition:transform .3s,border-color .3s,box-shadow .3s;overflow:hidden}
+.cc-card:hover{transform:translateY(-5px);border-color:rgba(200,16,46,.55);box-shadow:0 24px 46px -20px var(--glow)}
+.cc-icon{width:52px;height:52px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(150deg,#e01a36,var(--red2));
+  box-shadow:0 10px 22px -6px var(--glow);transform:rotate(-5deg);margin-bottom:16px;color:#fff}
+.cc-icon svg{width:26px;height:26px}
+.cc-card h3{font-size:1.12rem;font-weight:800;margin-bottom:6px}
+.cc-card p{color:var(--muted);font-size:.95rem;line-height:1.6}
+
+/* tiers */
+.cc-tiers{display:grid;grid-template-columns:1fr 1.08fr 1fr;gap:16px;margin-top:40px;align-items:stretch}
+.cc-tier{position:relative;display:flex;flex-direction:column;background:linear-gradient(180deg,#1c1c1c,#131313);border:1.5px solid #282828;border-radius:22px;padding:28px 24px 24px}
+.cc-tier.mid{border-color:rgba(201,162,75,.55);box-shadow:0 30px 60px -30px rgba(201,162,75,.35)}
+.cc-tier-name{font-size:.8rem;font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--red)}
+.cc-tier.mid .cc-tier-name{color:var(--gold)}
+.cc-tier-chip{align-self:flex-start;margin-top:10px;padding:4px 11px;border-radius:999px;font-size:.72rem;font-weight:700;color:#cfcfcf;background:rgba(255,255,255,.05);border:1px solid #2e2e2e}
+.cc-tier-price{font-size:2.6rem;font-weight:900;letter-spacing:-1px;line-height:1;margin-top:18px}
+.cc-tier-price small{font-size:.9rem;font-weight:600;color:#9a9a9a;margin-right:5px;letter-spacing:0}
+.cc-tier-years{color:var(--gold2);font-size:.85rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin-top:8px}
+.cc-tier ul{list-style:none;margin:20px 0 22px;padding:18px 0 0;border-top:1px solid #2a2a2a;display:grid;gap:10px;flex:1}
+.cc-tier li{display:flex;gap:10px;align-items:flex-start;color:#dedede;font-size:.96rem;line-height:1.45}
+.cc-tier li svg{flex:none;width:18px;height:18px;margin-top:2px;color:var(--gold)}
+.cc-tier .cc-btn{width:100%;min-height:50px;font-size:.88rem}
+.cc-fine{color:#8d8d8d;font-size:.88rem;text-align:center;margin-top:20px}
+
+/* does / doesn't */
+.cc-honest{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px}
+.cc-list{background:linear-gradient(180deg,#1b1b1b,#131313);border:1.5px solid #262626;border-radius:22px;padding:28px}
+.cc-list h3{display:flex;align-items:center;gap:10px;font-size:1.15rem;font-weight:800;margin-bottom:16px}
+.cc-list ul{list-style:none;display:grid;gap:12px}
+.cc-list li{display:flex;gap:12px;color:#d6d6d6;line-height:1.5}
+.cc-list li svg{flex:none;width:20px;height:20px;margin-top:2px}
+.cc-list.yes li svg{color:#4ade80}
+.cc-list.no li svg{color:var(--red)}
+.cc-list li b{color:#fff}
+
+/* gallery */
+.cc-gallery{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:auto auto;gap:14px;margin-top:36px}
+.cc-gallery figure{position:relative;margin:0;border-radius:18px;overflow:hidden;border:1px solid #262626;background:#1a1a1a}
+.cc-gallery figure:first-child{grid-row:span 2}
+.cc-gallery img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.cc-gallery figure:first-child img{aspect-ratio:auto;min-height:100%}
+.cc-gallery figcaption{position:absolute;left:10px;bottom:10px;padding:6px 11px;border-radius:999px;background:rgba(10,10,10,.75);font-size:.8rem;font-weight:600;color:#eee}
+
+/* process */
+.cc-steps{display:grid;grid-template-columns:repeat(5,1fr);gap:14px;margin-top:40px;counter-reset:s}
+.cc-step{position:relative;background:linear-gradient(180deg,#1b1b1b,#121212);border:1.5px solid #262626;border-radius:20px;padding:26px 20px 22px;overflow:hidden}
+.cc-step .num{position:absolute;top:-18px;right:-4px;font-size:112px;font-weight:900;font-style:italic;color:rgba(255,255,255,.035);line-height:1;pointer-events:none}
+.cc-step .cc-icon{width:48px;height:48px;margin-bottom:14px}
+.cc-step .cc-icon svg{width:24px;height:24px}
+.cc-step .node{position:absolute;top:18px;left:56px;width:24px;height:24px;border-radius:50%;background:#0c0c0c;border:1.5px solid var(--gold);color:var(--gold2);
+  font-size:11px;font-weight:900;display:grid;place-items:center}
+.cc-step .chip{display:inline-block;font-size:.66rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--red);background:rgba(200,16,46,.1);
+  border:1px solid rgba(200,16,46,.28);border-radius:6px;padding:3px 8px;margin-bottom:10px}
+.cc-step h3{font-size:1.05rem;font-weight:800;margin-bottom:6px;line-height:1.25}
+.cc-step p{color:var(--muted);font-size:.9rem;line-height:1.55}
+
+/* reviews */
+.cc-reviews{display:grid;grid-template-columns:.8fr 1fr 1fr;gap:16px;margin-top:36px;align-items:stretch}
+.cc-gcard{background:#fff;color:#1f1f1f;border-radius:20px;padding:26px;display:flex;flex-direction:column;justify-content:center;text-align:center}
+.cc-gcard .g{display:flex;align-items:center;justify-content:center;gap:8px;font-weight:700;color:#444;font-size:.95rem}
+.cc-gcard .big{font-size:3.2rem;font-weight:900;line-height:1;margin:12px 0 4px;color:#111}
+.cc-gcard .st{color:#FBBC05;font-size:1.3rem;letter-spacing:3px}
+.cc-gcard .ct{color:#666;font-size:.9rem;margin-top:4px}
+.cc-gcard a{margin-top:14px;color:#1a73e8;font-weight:700;text-decoration:none;font-size:.92rem}
+.review{margin:0;position:relative;background:linear-gradient(180deg,#1b1b1b,#141414);border:1.5px solid #282828;border-left:3px solid var(--red);border-radius:20px;padding:26px}
+.review .stars{color:var(--gold);letter-spacing:3px;margin-bottom:10px}
+.review p{font-size:1.04rem;line-height:1.6;color:#eee}
+.review figcaption{display:flex;align-items:center;gap:10px;margin-top:16px;padding-top:14px;border-top:1px solid #2a2a2a;font-weight:700;font-size:.92rem}
+.review figcaption .av{width:32px;height:32px;border-radius:50%;background:var(--red);display:grid;place-items:center;font-weight:900}
+.review figcaption small{color:#8f8f8f;font-weight:600;margin-left:auto;letter-spacing:.08em;text-transform:uppercase;font-size:.7rem}
+.cc-rnote{color:#8d8d8d;font-size:.88rem;text-align:center;margin-top:18px}
+.cc-rnote a{color:#ddd}
+
+/* area */
+.cc-area{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:center}
+.cc-towns{display:flex;flex-wrap:wrap;gap:10px}
+.cc-towns a{padding:10px 16px;border-radius:999px;border:1px solid #2e2e2e;background:#181818;text-decoration:none;font-weight:600;font-size:.95rem;transition:border-color .2s,color .2s}
+.cc-towns a:hover{border-color:var(--red);color:#fff}
+.cc-area-facts{list-style:none;display:grid;gap:10px;margin-top:22px}
+.cc-area-facts li{display:flex;gap:10px;color:#d6d6d6}
+.cc-area-facts svg{width:20px;height:20px;color:#4ade80;flex:none;margin-top:2px}
+.cc-area-facts a{color:#fff}
+
+/* faq */
+.cc-faq{max-width:860px;margin:36px auto 0;display:grid;gap:12px}
+.faq2-item{background:#181818;border:1.5px solid #262626;border-radius:16px;overflow:hidden;transition:border-color .2s}
+.faq2-item[open]{border-color:rgba(200,16,46,.5)}
+.faq2-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px 22px;font-weight:800;font-size:1.05rem}
+.faq2-item summary::-webkit-details-marker{display:none}
+.faq2-item summary::after{content:"+";flex:none;width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:rgba(200,16,46,.12);color:var(--red);font-size:1.3rem;font-weight:700;transition:transform .25s}
+.faq2-item[open] summary::after{transform:rotate(45deg)}
+.faq2-item p{padding:0 22px 20px;color:#cfcfcf;line-height:1.7}
+.faq2-item summary:focus-visible{outline:2px solid var(--gold);outline-offset:-2px}
+
+/* related */
+.cc-related{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:30px}
+.cc-related a{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:18px 20px;border-radius:16px;background:#181818;border:1.5px solid #262626;
+  text-decoration:none;font-weight:700;transition:border-color .2s,transform .2s}
+.cc-related a:hover{border-color:var(--red);transform:translateY(-2px)}
+.cc-related a span{color:var(--red)}
+
+/* final cta */
+.cc-final{position:relative;max-width:900px;margin:0 auto;text-align:center;padding:48px 32px;border-radius:26px;overflow:hidden;
+  background:radial-gradient(600px 300px at 50% 0%,rgba(200,16,46,.22),transparent 70%),linear-gradient(180deg,#1c1c1c,#121212);border:1.5px solid #2c2c2c}
+.cc-final::before{content:"";position:absolute;top:0;left:15%;right:15%;height:2px;background:linear-gradient(90deg,transparent,var(--red),transparent)}
+.cc-final .cc-ctas{justify-content:center;margin-top:26px}
+.cc-checks{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:24px;list-style:none}
+.cc-checks li{display:flex;align-items:center;gap:8px;padding:8px 14px;border-radius:999px;background:rgba(255,255,255,.04);border:1px solid #2c2c2c;font-size:.88rem;font-weight:600;color:#dcdcdc}
+.cc-checks svg{width:16px;height:16px;color:#4ade80}
+
+/* footer */
+footer{background:#0a0a0a;padding:40px 20px 30px;text-align:center;color:#8a8a8a;font-size:.9rem;border-top:2px solid var(--red)}
+footer a{color:var(--red);text-decoration:none}
+footer .ft-name{color:#ddd;font-weight:700;margin-bottom:6px}
+
+/* sticky bar on phones, after the hero */
+.cc-sticky{position:fixed;left:0;right:0;bottom:0;z-index:9998;display:none;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));
+  background:rgba(12,12,14,.96);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-top:1px solid var(--line);box-shadow:0 -8px 28px rgba(0,0,0,.5);
+  transform:translateY(140%);transition:transform .35s cubic-bezier(.16,.84,.44,1)}
+.cc-sticky.on{transform:none}
+.cc-sticky a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:12px;font-weight:800;text-decoration:none;font-size:.95rem}
+.cc-sticky .call{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.16);white-space:nowrap}
+.cc-sticky .call svg{width:18px;height:18px;color:var(--red)}
+.cc-sticky .text{background:var(--red);text-transform:uppercase;letter-spacing:.04em;box-shadow:0 6px 18px var(--glow)}
+
+@media (max-width:1020px){
+  .cc-why{grid-template-columns:repeat(2,1fr)}
+  .cc-steps{grid-template-columns:repeat(2,1fr)}
+  .cc-steps .cc-step:last-child{grid-column:span 2}
+  .cc-reviews{grid-template-columns:1fr 1fr}
+  .cc-reviews .cc-gcard{grid-column:span 2}
+}
+@media (max-width:860px){
+  .cc-sec{padding:56px 0}
+  .cc-hero{padding:34px 0 46px}
+  .cc-hero-grid{grid-template-columns:1fr;gap:30px}
+  .cc-tiers,.cc-honest,.cc-area,.cc-related{grid-template-columns:1fr}
+  .cc-gallery{grid-template-columns:1fr 1fr}
+  .cc-gallery figure:first-child{grid-column:span 2;grid-row:auto}
+  .cc-gallery figure:first-child img{aspect-ratio:4/3}
+  .cc-sticky{display:flex}
+  body{padding-bottom:84px}
+}
+@media (max-width:560px){
+  .cc-wrap{padding:0 16px}
+  .cc-ctas .cc-btn{width:100%}
+  .cc-why,.cc-steps,.cc-reviews{grid-template-columns:1fr}
+  .cc-steps .cc-step:last-child,.cc-reviews .cc-gcard{grid-column:auto}
+  .cc-headline{letter-spacing:-1.2px}
+  .answer-first{padding:20px}
+  .answer-first p{font-size:1rem}
+  .cc-final{padding:36px 20px}
+  .cc-list{padding:22px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+
+/* size picker: the page's way into the quote calculator. Each card is a link
+   that opens the homepage calculator with the service and size already picked
+   (MikeyQQC.start in index.html). The prices here are the price book's, in
+   plain text, so check-site.py reads them like any other copy. */
+#booking{scroll-margin-top:72px}
+.sp{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;max-width:860px;margin:30px auto 0}
+.sp a{position:relative;display:flex;flex-direction:column;align-items:center;gap:4px;padding:26px 16px 22px;border-radius:20px;text-decoration:none;text-align:center;
+  background:linear-gradient(180deg,#1c1c1c,#131313);border:1.5px solid #2c2c2c;transition:transform .2s,border-color .2s,box-shadow .2s}
+.sp a:hover{transform:translateY(-4px);border-color:var(--red);box-shadow:0 24px 46px -20px var(--glow)}
+.sp a:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.sp .sz{font-size:.78rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--red)}
+.sp .eg{color:#9a9a9a;font-size:.86rem}
+.sp .pr{font-size:2.7rem;font-weight:900;letter-spacing:-1px;line-height:1.1;margin:8px 0 10px}
+.sp .go{display:inline-flex;align-items:center;justify-content:center;min-height:46px;width:100%;border-radius:11px;background:var(--red);color:#fff;font-weight:800;font-size:.86rem;letter-spacing:.06em;text-transform:uppercase}
+.sp-fine{max-width:700px;margin:20px auto 0;color:#a9a9a9;font-size:.95rem;line-height:1.65;text-align:center}
+.sp-fine b{color:#fff}
+.sp-fine a{color:#fff}
+/* what's included */
+.incl{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px;text-align:left}
+.incl li{list-style:none;display:flex;gap:12px;padding:16px 18px;border-radius:16px;background:linear-gradient(180deg,#1b1b1b,#131313);border:1.5px solid #262626;line-height:1.45}
+.incl svg{flex:none;width:20px;height:20px;margin-top:3px;color:#4ade80}
+.incl b{display:block;color:#fff;font-weight:800}
+.incl span span{color:var(--muted);font-size:.93rem}
+.extras{max-width:860px;margin:26px auto 0;text-align:left;border:1.5px solid #262626;border-radius:18px;overflow:hidden}
+.extras h3{padding:16px 20px;font-size:1rem;font-weight:800;background:#181818;border-bottom:1px solid #262626}
+.extras li{list-style:none;display:flex;justify-content:space-between;gap:16px;padding:14px 20px;border-bottom:1px solid #222;color:#d6d6d6}
+.extras li:last-child{border-bottom:0}
+.extras li b{color:var(--gold2);white-space:nowrap}
+.extras li small{display:block;color:#8f8f8f;font-size:.86rem}
+.extras a{color:#fff}
+/* before and after pairs */
+.ba{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:36px;align-items:start}
+.ba figure{margin:0;border-radius:18px;overflow:hidden;border:1px solid #262626;background:#151515}
+.ba .pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#000}
+.ba .pair div{position:relative}
+.ba .pair img,.ba .one img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4}
+.ba .one img{aspect-ratio:auto;height:auto}
+.ba .pair span{position:absolute;left:8px;top:8px;padding:4px 10px;border-radius:999px;font-size:.68rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;background:rgba(10,10,10,.8);color:#fff}
+.ba .pair div+div span{background:var(--red)}
+.ba figcaption{padding:12px 16px;font-size:.92rem;color:#d6d6d6;text-align:left}
+.ba figcaption b{color:#fff}
+/* time cards */
+.times{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;max-width:860px;margin:34px auto 0;text-align:left}
+.times div{padding:22px;border-radius:18px;background:linear-gradient(180deg,#1b1b1b,#131313);border:1.5px solid #262626}
+.times span{font-size:.72rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
+.times b{display:block;font-size:1.7rem;font-weight:900;margin:6px 0 4px}
+.times p{color:var(--muted);font-size:.93rem;line-height:1.55}
+/* plain table */
+.tbl{width:100%;max-width:860px;margin:30px auto 0;border-collapse:collapse;text-align:left;font-size:.98rem}
+.tbl th,.tbl td{padding:14px 16px;border-bottom:1px solid #262626}
+.tbl thead th{font-size:.72rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--red);border-bottom:2px solid #333}
+.tbl td b{color:#fff}
+.tbl td.n{font-weight:900;color:var(--gold2);white-space:nowrap}
+.tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.prose{max-width:760px;margin:0 auto;text-align:left}
+.prose p{color:#d2d2d2;font-size:1.05rem;line-height:1.75;margin-top:16px}
+.prose p a,.cc-sub a,.cc-card a,.incl a,.times a{color:#fff}
+.prose h3{font-size:1.25rem;font-weight:800;margin-top:30px}
+.cc-steps.four{grid-template-columns:repeat(4,1fr)}
+.cc-why.three{grid-template-columns:repeat(3,1fr)}
+.cc-card a.more{display:inline-block;margin-top:10px;color:var(--red);font-weight:700;text-decoration:none;font-size:.92rem}
+.upd{color:#8d8d8d;font-size:.86rem;margin-top:14px}
+@media (max-width:1020px){.cc-steps.four{grid-template-columns:repeat(2,1fr)}.cc-steps.four .cc-step:last-child{grid-column:auto}.cc-why.three{grid-template-columns:1fr 1fr}}
+@media (max-width:860px){.ba{grid-template-columns:1fr}}
+@media (max-width:560px){
+  .sp{grid-template-columns:1fr}
+  .sp a{flex-direction:row;flex-wrap:wrap;justify-content:space-between;align-items:center;text-align:left;padding:18px}
+  .sp .sz{flex:1 1 60%}.sp .eg{order:3;flex:1 1 60%}.sp .pr{order:2;margin:0;font-size:2.1rem}.sp .go{order:4;margin-top:12px}
+  .incl{grid-template-columns:1fr}
+  .cc-steps.four,.cc-why.three{grid-template-columns:1fr}
+  .extras li{flex-direction:row}
+  .tbl th,.tbl td{padding:12px 10px}
+}
+/* full detail page only */
+.both{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:34px;text-align:left}
+.both>div{border-radius:18px;background:linear-gradient(180deg,#1b1b1b,#131313);border:1.5px solid #262626;padding:22px 24px}
+.both h3{font-size:1.25rem;font-weight:900;margin-bottom:8px}
+.both h3 span{color:var(--red)}
+.both li{list-style:none;display:flex;gap:12px;padding:10px 0;border-top:1px solid #242424;color:#d6d6d6;line-height:1.45}
+.both li svg{flex:none;width:19px;height:19px;margin-top:2px;color:#4ade80}
+.both+.cc-fine{margin-top:18px}
+.ba .wide{grid-column:1/-1}
+.ba .pair.land img{aspect-ratio:4/3}
+.ba.io .pair div+div span{background:rgba(10,10,10,.8)}
+.cc-card a.more{display:block}
+@media (max-width:860px){.both{grid-template-columns:1fr}}
+@media (max-width:560px){.tbl{font-size:.9rem}.tbl th,.tbl td{padding:12px 7px}.tbl thead th{letter-spacing:.04em}}
+</style>
+  <script src="/site-stats.js" defer></script>
+<!-- Google Analytics (GA4) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-G9WMXW2MF5"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
@@ -34,115 +351,6 @@
   gtag('js', new Date());
   gtag('config', 'G-G9WMXW2MF5');
 </script>
-
-
-
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap" media="print" onload="this.media='all';this.onload=null">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800;900&display=swap"></noscript>
-
-<style>
-/* Arial sized to Outfit's width and line height, so text doesn't jump when the web font arrives */
-@font-face{font-family:'Outfit Fallback';src:local('Arial'),local('ArialMT'),local('Liberation Sans');size-adjust:97.5%;ascent-override:102.56%;descent-override:26.67%;line-gap-override:0%}
-:root{--bg:#141414;--bg-card:#1a1a1a;--red:#C8102E;--red-glow:rgba(200,16,46,.4);--gold:#C9A24B;--text:#fff;--text-muted:#a3a3a3;--border:#2a2a2a}
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:'Outfit','Outfit Fallback',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}img{max-width:100%;display:block}
-.container{max-width:1100px;margin:0 auto;padding:0 24px}
-header{padding:20px 0;border-bottom:2px solid var(--border);position:sticky;top:0;background:rgba(20,20,20,.95);backdrop-filter:blur(8px);z-index:100}
-.nav{display:flex;justify-content:space-between;align-items:center}
-.logo{font-weight:900;font-size:22px;letter-spacing:-.5px}.logo span{color:var(--red)}
-.nav-links{display:flex;gap:28px;font-weight:600;font-size:15px}.nav-links a:hover{color:var(--red)}
-@media(max-width:700px){.nav-links{display:none}}
-.hero{padding:80px 0 60px;text-align:center}
-.eyebrow{display:inline-flex;gap:16px;align-items:center;font-size:14px;font-weight:600;color:var(--text-muted);margin-bottom:28px}
-.eyebrow .stars{color:var(--gold);letter-spacing:2px}.eyebrow strong{color:var(--text)}
-h1{font-size:clamp(36px,6vw,64px);font-weight:900;line-height:1.05;letter-spacing:-1.5px;margin-bottom:24px}
-h1 .red{color:var(--red)}
-.hero-sub{font-size:18px;color:var(--text-muted);max-width:560px;margin:0 auto 36px}.hero-sub strong{color:var(--text)}
-.price-pills{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
-.pill{background:var(--bg-card);border:2px solid var(--border);padding:12px 20px;border-radius:10px;font-size:14px;font-weight:700;letter-spacing:.5px;text-transform:uppercase}
-.pill .price{color:var(--red);margin-left:8px}
-/* Answer-first block, same as the guides: the page's core answer, self-contained
-   so search and AI assistants can quote it without the rest of the page. */
-.answer-first{background:#141414;border:1px solid #2a2a2a;border-left:4px solid #C8102E;border-radius:0 12px 12px 0;padding:24px 28px;margin:0 auto;max-width:900px;text-align:left}
-.answer-first h2{font-size:1.15rem;line-height:1.35;margin:0 0 12px;color:#fff;text-transform:none;letter-spacing:0}
-.answer-first p{margin:0;font-size:1.08rem;line-height:1.65;color:#e4e4e4}
-.answer-first p strong{color:#fff}
-@media (max-width:600px){.answer-first{padding:20px}.answer-first p{font-size:1rem}}
-.pill.highlight{background:var(--red);border-color:var(--red);box-shadow:0 0 24px var(--red-glow)}
-.pill.highlight .price{color:white}
-.cta-row{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-bottom:40px}
-.btn{font-family:inherit;font-weight:800;font-size:16px;text-transform:uppercase;letter-spacing:1px;padding:18px 32px;border-radius:12px;border:2px solid;cursor:pointer;transition:transform .15s,box-shadow .15s;display:inline-block}
-.btn-primary{background:var(--red);border-color:var(--red);color:white;box-shadow:0 0 30px var(--red-glow)}
-.btn-primary:hover{transform:translateY(-2px);box-shadow:0 0 40px var(--red-glow)}
-.btn-secondary{background:transparent;border-color:var(--text);color:var(--text)}
-.btn-secondary:hover{background:var(--text);color:var(--bg)}
-section{padding:70px 0;border-top:2px solid var(--border)}
-.section-eyebrow{text-align:center;font-size:12px;font-weight:700;color:var(--red);text-transform:uppercase;letter-spacing:3px;margin-bottom:14px}
-h2{font-size:clamp(28px,4.5vw,44px);font-weight:900;text-align:center;letter-spacing:-1px;margin-bottom:18px;line-height:1.1}
-h2 .red{color:var(--red)}
-.section-sub{text-align:center;color:var(--text-muted);max-width:620px;margin:0 auto 50px;font-size:17px}
-.intro-prose{max-width:760px;margin:0 auto;font-size:17px;color:var(--text-muted);line-height:1.75}
-.intro-prose p{margin-bottom:18px}.intro-prose strong{color:var(--text)}
-
-.includes{display:grid;grid-template-columns:1fr 1fr;gap:24px;max-width:900px;margin:0 auto}
-.includes-col{background:var(--bg-card);border:2px solid var(--border);border-radius:14px;padding:32px}
-.includes-col h3{font-size:22px;font-weight:900;margin-bottom:18px;color:var(--red)}
-.includes-col ul{list-style:none}
-.includes-col li{padding:10px 0;border-bottom:1px solid var(--border);display:flex;align-items:flex-start;gap:12px;font-size:15px}
-.includes-col li:last-child{border-bottom:none}
-.includes-col li::before{content:"✓";color:var(--gold);font-weight:900;font-size:18px;flex-shrink:0}
-@media(max-width:700px){.includes{grid-template-columns:1fr}}
-
-.process{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;counter-reset:step}
-.step{background:var(--bg-card);border:2px solid var(--border);border-radius:12px;padding:28px 22px;position:relative;counter-increment:step}
-.step::before{content:counter(step);position:absolute;top:-16px;left:22px;background:var(--red);color:white;width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:18px;box-shadow:0 0 20px var(--red-glow)}
-.step h3{font-size:17px;font-weight:800;margin:12px 0 8px}.step p{color:var(--text-muted);font-size:14px}
-
-.areas{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;max-width:900px;margin:0 auto}
-.area-link{background:var(--bg-card);border:2px solid var(--border);border-radius:12px;padding:24px;text-align:center;transition:all .2s}
-.area-link:hover{border-color:var(--red);transform:translateY(-4px)}
-.area-link h3{font-size:18px;font-weight:800;margin-bottom:6px}
-.area-link p{color:var(--text-muted);font-size:13px}
-
-.testimonial{background:var(--bg-card);border:2px solid var(--border);border-left:4px solid var(--red);border-radius:14px;padding:36px 32px;max-width:720px;margin:0 auto}
-.testimonial p{font-size:19px;font-style:italic;color:var(--text);margin-bottom:20px;line-height:1.6}
-.testimonial .author{display:flex;justify-content:space-between;align-items:center;font-size:14px}
-.author-name{font-weight:700}.testimonial .stars{color:var(--gold);letter-spacing:2px}
-
-.faq{max-width:800px;margin:0 auto}
-.faq-item{background:var(--bg-card);border:2px solid var(--border);border-radius:12px;margin-bottom:14px;overflow:hidden}
-.faq-q{padding:20px 24px;font-weight:800;font-size:17px;cursor:pointer;display:flex;justify-content:space-between;align-items:center;user-select:none}
-.faq-q::after{content:"+";color:var(--red);font-size:24px;font-weight:900;transition:transform .2s}
-.faq-item.open .faq-q::after{transform:rotate(45deg)}
-.faq-a{max-height:0;overflow:hidden;transition:max-height .3s,padding .3s;padding:0 24px;color:var(--text-muted)}
-.faq-item.open .faq-a{max-height:400px;padding:0 24px 22px}
-
-.cta-block{background:linear-gradient(135deg,var(--red) 0%,#A00C24 100%);border-radius:18px;padding:50px 30px;text-align:center;margin:40px 0;position:relative;overflow:hidden}
-.cta-block::before{content:"";position:absolute;inset:0;background-image:repeating-linear-gradient(45deg,transparent,transparent 20px,rgba(0,0,0,.06) 20px,rgba(0,0,0,.06) 40px)}
-.cta-block *{position:relative;z-index:1}
-.cta-block h2{color:white;margin-bottom:16px}
-.cta-block p{color:rgba(255,255,255,.9);margin-bottom:28px;font-size:18px}
-.cta-block .btn-primary{background:white;color:var(--red);border-color:white;box-shadow:0 8px 24px rgba(0,0,0,.3)}
-
-.gallery-strip{overflow:hidden;position:relative;padding:0}
-.gallery-strip::before,.gallery-strip::after{content:"";position:absolute;top:0;bottom:0;width:80px;z-index:2;pointer-events:none}
-.gallery-strip::before{left:0;background:linear-gradient(to right,var(--bg),transparent)}
-.gallery-strip::after{right:0;background:linear-gradient(to left,var(--bg),transparent)}
-.gallery-track{display:flex;gap:12px;width:max-content;animation:scroll-gallery 40s linear infinite}
-.gallery-track:hover{animation-play-state:paused}
-@keyframes scroll-gallery{0%{transform:translateX(0)}100%{transform:translateX(-50%)}}
-.gallery-img{width:260px;height:190px;object-fit:cover;border-radius:10px;border:2px solid var(--border);flex-shrink:0;display:block;background:var(--bg-card)}
-@media(max-width:700px){.gallery-img{width:200px;height:148px}}
-
-footer{border-top:2px solid var(--border);padding:40px 0 30px;text-align:center;color:var(--text-muted);font-size:14px}
-.footer-links{display:flex;gap:24px;justify-content:center;flex-wrap:wrap;margin-bottom:18px}
-.footer-links a:hover{color:var(--red)}
-</style>
-  <script src="/site-stats.js" defer></script>
 <style>.skip-nav{position:absolute;top:-100px;left:16px;background:#c8102e;color:#fff;padding:8px 16px;font-size:14px;font-weight:700;border-radius:4px;z-index:99999;text-decoration:none}.skip-nav:focus{top:8px;outline:3px solid #fff;outline-offset:2px}</style>
 <!-- Schema: one linked entity graph, see GROWTH-PLAN.md -->
 <script type="application/ld+json">
@@ -690,7 +898,7 @@ footer{border-top:2px solid var(--border);padding:40px 0 30px;text-align:center;
       <a href="/blog/">Blog</a>
       <a href="/about/">About</a>
       <a class="sh-tel" href="tel:+14256007897">(425) 600-7897</a>
-      <a class="sh-book" href="/#booking">Book Now</a>
+      <a class="sh-book" href="#booking">Book Now</a>
     </nav>
     <div class="sh-right">
       <a class="sh-call" href="tel:+14256007897" aria-label="Call or text Mikey at (425) 600-7897"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></a>
@@ -704,7 +912,7 @@ footer{border-top:2px solid var(--border);padding:40px 0 30px;text-align:center;
       <li><a href="/about/">About</a></li>
       <li><a href="/#qanda">FAQ</a></li>
       <li><a class="sh-tel" href="tel:+14256007897">Call or text (425) 600-7897</a></li>
-      <li><a class="sh-book" href="/#booking">Book Now</a></li>
+      <li><a class="sh-book" href="#booking">Book Now</a></li>
     </ul>
   </div>
 </header>
@@ -720,251 +928,356 @@ footer{border-top:2px solid var(--border);padding:40px 0 30px;text-align:center;
 })();
 </script>
 <!-- /site-header -->
-<main id="main-content">
 
-<section class="hero" style="border-top:none;padding-top:60px;">
-  <div class="container">
-    <div class="eyebrow">
-      <span class="stars">★★★★★</span><span><strong>5.0</strong></span><span>•</span>
-      <span><strong>44+</strong> Reviews</span><span>•</span><span><strong>300+</strong> Cars</span>
+<section class="cc-hero" aria-labelledby="main-content">
+  <div class="cc-wrap cc-hero-grid">
+    <div>
+      <h1 class="cc-seo-h1" id="main-content">Full Car Detailing, Snohomish County</h1>
+      <div class="cc-proof" role="list" aria-label="Google rating">
+        <span role="listitem"><span class="st" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span> <b data-md-rating>5.0</b> on Google</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span role="listitem"><b data-md-reviews="{n}">44</b> reviews</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span role="listitem"><b>300+</b> cars detailed</span>
+      </div>
+      <div class="cc-headline">Full Car Detailing <span>in Your Driveway</span></div>
+      <p class="cc-lede">The whole car, inside and out, in one visit. It takes me 3 to 5 hours and you don't have to go anywhere. <strong>You don't pay until you love it.</strong></p>
+      <div class="cc-ctas">
+        <a class="cc-btn cc-btn-red" href="#booking">Get My Exact Price &rarr;</a>
+        <a class="cc-btn cc-btn-line" href="tel:+14256007897">(425) 600-7897</a>
+      </div>
+      <p class="cc-note">Pick your size, answer two questions, and the calculator shows your price in 60 seconds.</p>
+      <div class="cc-pills" aria-label="Full Detail prices">
+        <div class="cc-pill"><span>Sedan</span><b>$369</b></div>
+        <div class="cc-pill"><span>SUV or pickup</span><b>$409</b></div>
+        <div class="cc-pill"><span>Van or 3-row</span><b>$449</b></div>
+      </div>
     </div>
-    <h1>Full Car Detailing<br>in <span class="red">Your Driveway</span></h1>
-    <p class="hero-sub">The whole car, inside and out, in one visit. It takes me 3 to 5 hours and you don't have to go anywhere.
-      <strong>You don't pay until you love it.</strong></p>
-    <div class="price-pills">
-      <div class="pill highlight">Full Detail <span class="price">$369-$449</span></div>
-      <div class="pill">Sedan <span class="price">$369</span></div>
-      <div class="pill">SUV / Pickup <span class="price">$409</span></div>
-      <div class="pill">Van / 3-Row <span class="price">$449</span></div>
-    </div>
-    <div class="cta-row">
-      <a href="/#booking" class="btn btn-primary">Get My Instant Quote →</a>
-      <a href="#includes" class="btn btn-secondary">See What's Included</a>
-    </div>
+    <figure class="cc-photo">
+      <picture>
+        <source media="(max-width:640px)" srcset="/images/job-lexus-suv-640.webp">
+        <img src="/images/job-lexus-suv-1200.webp" width="1200" height="900" alt="White Lexus SUV on a driveway with the driver's door open and Mikey's cord on the ground" fetchpriority="high" decoding="async">
+      </picture>
+      <figcaption><b>This Lexus is one of my jobs.</b></figcaption>
+    </figure>
   </div>
 </section>
 
-<section style="padding-top:0;">
-  <div class="container">
+<main>
+
+<section class="cc-sec" style="padding-bottom:0">
+  <div class="cc-wrap">
     <div class="answer-first">
       <h2>What's included in a full detail?</h2>
       <p>A full detail at Mikey's Mobile Detailing in Snohomish, WA is the <strong>whole interior and the whole exterior in one visit</strong>, in your driveway. Inside: a deep vacuum of the seats, carpets and trunk, steam cleaning on the seats and carpets, leather cleaned, the dash, console, door panels, vents and cup holders wiped down, and the floor mats pulled and cleaned. Outside: a hand wash with a fresh microfiber towel for each panel, wheels and tires, a spray sealant, the glass and the door jambs. It takes <strong>3 to 5 hours</strong> and costs <strong>$369 for a sedan, $409 for an SUV or pickup, $449 for a van or 3-row</strong>, plus $30 or $60 if it's really rough. You pay after we walk around it together.</p>
     </div>
   </div>
 </section>
-
-<section>
-  <div class="container">
-    <div class="section-eyebrow">What it is</div>
-    <h2>How It's Different <span class="red">From a Wash</span></h2>
-    <div class="intro-prose">
-      <p>
-        A wash does the outside. A full detail is the outside plus the seats, the carpets, the dash and
-        the vents. I do it in your driveway and it takes me 3 to 5 hours.
-      </p>
-      <p>
-        People usually call me when something finally pushed them over the edge: a coffee that went
-        everywhere, two years of dog hair, or they're about to sell it. Or it's never been done.
-        All of that is fine. No judgment, I've seen it all.
-      </p>
-      <p>
-        I won't tell you every stain comes out, because some don't. I'll get it as clean as it will go, and
-        you will definitely see a difference.
-      </p>
-      <p>Still comparing detailers? <a href="/blog/how-to-pick-a-mobile-detailer/" style="color:var(--red);text-decoration:underline;">Here's what I'd ask</a>, and ask me too.</p>
-      <p><a href="/blog/detailing-a-car-before-selling-it/" style="color:var(--red);text-decoration:underline;">Selling the car? Read this first.</a></p>
+<section class="cc-sec">
+  <div class="cc-wrap cc-center">
+    <span class="cc-eyebrow">What it is</span>
+    <h2 class="cc-h2">How It's Different <em>From a Wash</em></h2>
+    <div class="prose">
+      <p>A wash does the outside. A full detail is the outside plus the seats, the carpets, the dash and the vents. I do it in your driveway and it takes me 3 to 5 hours.</p>
+      <p>People usually call me when something finally pushed them over the edge: a coffee that went everywhere, two years of dog hair, or they're about to sell it. Or it's never been done. All of that is fine. No judgment, I've seen it all.</p>
+      <p>I won't tell you every stain comes out, because some don't. I'll get it as clean as it will go, and you will definitely see a difference.</p>
+      <p>Still comparing detailers? <a href="/blog/how-to-pick-a-mobile-detailer/">Here's what I'd ask</a>, and ask me too.</p>
+      <p><a href="/blog/detailing-a-car-before-selling-it/">Selling the car? Read this first.</a></p>
     </div>
   </div>
 </section>
-
-<section id="includes">
-  <div class="container">
-    <div class="section-eyebrow">What's Included</div>
-    <h2>What I Do <span class="red">to the Car</span></h2>
-    <p class="section-sub">All of this is in the price.</p>
-
-    <div class="includes">
-      <div class="includes-col">
-        <h3>Interior</h3>
-        <ul>
-          <li>Vacuum the seats, carpets and trunk, and down in the cracks</li>
-          <li>Steam clean the seats and carpets</li>
-          <li>Clean the leather, if you have it</li>
-          <li>Wipe down the dash, console and door panels</li>
-          <li>Clean out the vents, cup holders and door pockets</li>
-          <li>Pull the floor mats, clean them and put them back</li>
-          <li>Inside of the windows and the mirrors</li>
-          <li>Door jambs</li>
-        </ul>
+<section class="cc-sec">
+  <div class="cc-wrap cc-center">
+    <span class="cc-eyebrow">What's included</span>
+    <h2 class="cc-h2">What I Do <em>to the Car</em></h2>
+    <p class="cc-sub">All of this is in the price.</p>
+    <div class="both">
+      <div><h3>Interior</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Vacuum the seats, carpets and trunk, and down in the cracks</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Steam clean the seats and carpets</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Clean the leather, if you have it</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Wipe down the dash, console and door panels</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Clean out the vents, cup holders and door pockets</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Pull the floor mats, clean them and put them back</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Inside of the windows and the mirrors</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Door jambs</span></li></ul></div>
+      <div><h3>Exterior</h3><ul><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Hand wash, with a fresh microfiber towel for each panel</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Wheels and tires, brake dust included</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Outside of the windows and the mirrors</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Spray sealant, so water beads up for 2 to 3 months</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Wipe down the headlights (restoring cloudy ones is separate)</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Then we walk around it together</span></li></ul></div>
+    </div>
+    <p class="cc-fine">More on each half: <a href="/services/interior.html" style="color:#ddd">the interior</a> and <a href="/services/exterior.html" style="color:#ddd">the exterior</a>.</p>
+    <div class="extras">
+      <h3>Extras, only if you want them</h3>
+      <ul>
+        <li><span>Carpet shampoo</span><b>$20</b></li>
+        <li><span>Exterior polish, by hand</span><b>$30</b></li>
+        <li><span>Ceramic wax</span><b>$20</b></li>
+        <li><span>RainX on the outside glass</span><b>$10</b></li>
+        <li><span>RainX Anti-Fog on the inside glass</span><b>$30</b></li>
+        <li><span><a href="/pet-hair-removal-car-detailing/">Heavy pet hair removal</a></span><b>$50 to $80</b></li>
+      </ul>
+    </div>
+  </div>
+</section>
+<section class="cc-sec alt" id="booking">
+  <div class="cc-wrap cc-center">
+    <span class="cc-eyebrow">Your price</span>
+    <h2 class="cc-h2">Pick Your Size. <em>See Your Price.</em></h2>
+    <p class="cc-sub">Tap your vehicle. The calculator opens with the Full Detail already picked, asks what shape the car is in, and shows your exact price.</p>
+    <div class="sp">
+      <a href="/?quote=full&amp;size=sedan#booking"><span class="sz">Sedan</span><span class="eg">Compact or coupe</span><span class="pr">$369</span><span class="go">Get My Exact Price &rarr;</span></a>
+      <a href="/?quote=full&amp;size=suv#booking"><span class="sz">SUV or pickup</span><span class="eg">Crossover or truck</span><span class="pr">$409</span><span class="go">Get My Exact Price &rarr;</span></a>
+      <a href="/?quote=full&amp;size=van#booking"><span class="sz">Van or 3-row</span><span class="eg">Minivan or XL SUV</span><span class="pr">$449</span><span class="go">Get My Exact Price &rarr;</span></a>
+    </div>
+    <p class="sp-fine">A car that <b>needs work</b> adds $30 and a <b>war zone</b> adds $60. After the price you can pick a time online or have me text you the quote.</p>
+  </div>
+</section>
+<section class="cc-sec">
+  <div class="cc-wrap cc-center">
+    <span class="cc-eyebrow">The work</span>
+    <h2 class="cc-h2">Cars <em>I've Done</em></h2>
+    <p class="cc-sub">My own photos.</p>
+    <div class="ba io">
+      <figure>
+        <div class="pair land">
+          <div><img src="/images/job-escalade-640.webp" width="640" height="480" alt="White Cadillac Escalade on a driveway after a detail" loading="lazy" decoding="async"><span>Outside</span></div>
+          <div><img src="/images/job-escalade-interior-640.webp" width="640" height="480" alt="Cadillac Escalade steering wheel, curved dash screen and tan quilted leather" loading="lazy" decoding="async"><span>Inside</span></div>
+        </div>
+        <figcaption><b>Cadillac Escalade</b></figcaption>
+      </figure>
+      <figure>
+        <div class="pair land">
+          <div><img src="/images/mach-e-black-640.webp" width="640" height="436" alt="Black Ford Mustang Mach-E with trees reflected in the hood" loading="lazy" decoding="async"><span>Outside</span></div>
+          <div><img src="/images/job-mach-e-interior-640.webp" width="640" height="480" alt="Mustang Mach-E dash, center screen and black quilted seats" loading="lazy" decoding="async"><span>Inside</span></div>
+        </div>
+        <figcaption><b>Mustang Mach-E</b></figcaption>
+      </figure>
+      <figure>
+        <div class="pair land">
+          <div><img src="/images/job-corolla-640.webp" width="640" height="480" alt="Dark gray Toyota Corolla on a gravel driveway with a red hose in front" loading="lazy" decoding="async"><span>Outside</span></div>
+          <div><img src="/images/job-corolla-interior-640.webp" width="640" height="480" alt="Toyota Corolla dash and front seats with red and black seat covers" loading="lazy" decoding="async"><span>Inside</span></div>
+        </div>
+        <figcaption><b>Toyota Corolla</b></figcaption>
+      </figure>
+      <figure>
+        <div class="pair land">
+          <div><img src="/images/job-wrangler-red-640.webp" width="640" height="480" alt="Red Jeep Wrangler on a driveway with both doors open" loading="lazy" decoding="async"><span>Outside</span></div>
+          <div><img src="/images/job-wrangler-interior-640.webp" width="640" height="480" alt="Jeep Wrangler steering wheel, dash and rubber floor mat" loading="lazy" decoding="async"><span>Inside</span></div>
+        </div>
+        <figcaption><b>Jeep Wrangler</b></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="cc-sec alt">
+  <div class="cc-wrap cc-center">
+    <span class="cc-eyebrow">One visit or two</span>
+    <h2 class="cc-h2">If You <em>Split It Up</em></h2>
+    <p class="cc-sub">You can do the inside and the outside on different days, but it costs more.</p>
+    <div class="tblwrap"><table class="tbl">
+      <thead><tr><th>Size</th><th>Two visits</th><th>Full Detail</th><th>You save</th></tr></thead>
+      <tbody>
+        <tr><td><b>Sedan</b></td><td>$249 + $199</td><td class="n">$369</td><td>$79</td></tr>
+        <tr><td><b>SUV or pickup</b></td><td>$289 + $239</td><td class="n">$409</td><td>$119</td></tr>
+        <tr><td><b>Van or 3-row</b></td><td>$329 + $279</td><td class="n">$449</td><td>$159</td></tr>
+      </tbody>
+    </table></div>
+    <p class="cc-fine">Prices before condition and extras. <a href="/car-detailing-cost-snohomish-county/" style="color:#ddd">Everything I charge, in one place</a></p>
+  </div>
+</section>
+<section class="cc-sec">
+  <div class="cc-wrap cc-center">
+    <span class="cc-eyebrow">The work</span>
+    <h2 class="cc-h2">Before <em>and After</em></h2>
+    <p class="cc-sub">My own photos, before I started and after I finished.</p>
+    <div class="ba">
+      <figure class="wide">
+        <div class="pair land">
+          <div><img src="/images/job-wrangler-cargo-before-640.webp" width="640" height="480" alt="Jeep cargo area before cleaning, with leaves, twigs and dirt across the mat" loading="lazy" decoding="async"><span>Before</span></div>
+          <div><img src="/images/job-wrangler-cargo-after-640.webp" width="640" height="480" alt="The same Jeep cargo area after cleaning, bare mat and clean carpet edge" loading="lazy" decoding="async"><span>After</span></div>
+        </div>
+        <figcaption><b>Jeep cargo area.</b> Leaves and twigs out of the mat, the carpet edge and the latch.</figcaption>
+      </figure>
+      <figure class="one">
+        <img src="/images/job-floor-mat-before-after-640.webp" srcset="/images/job-floor-mat-before-after-640.webp 640w, /images/job-floor-mat-before-after-1200.webp 1200w" sizes="(max-width:860px) 100vw, 540px" width="1200" height="758" alt="Rubber floor mat side by side: toys, wrappers and crumbs on the left, clean on the right" loading="lazy" decoding="async">
+        <figcaption><b>Back seat floor.</b> Toys, wrappers and crumbs on the left, the same mat on the right.</figcaption>
+      </figure>
+      <figure class="one">
+        <img src="/images/job-console-before-after-640.webp" srcset="/images/job-console-before-after-640.webp 640w, /images/job-console-before-after-1200.webp 1200w" sizes="(max-width:860px) 100vw, 540px" width="1200" height="758" alt="Console side by side: dirty cup holders, cords and dusty pink mats on the left, clean on the right" loading="lazy" decoding="async">
+        <figcaption><b>Console and mats.</b> Left is how I found it, right is how I left it.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+<section class="cc-sec alt">
+  <div class="cc-wrap cc-center">
+    <span class="cc-eyebrow">Other services</span>
+    <h2 class="cc-h2">Not After a <em>Full Detail?</em></h2>
+    <p class="cc-sub">If only one side of the car needs it, just do that side.</p>
+    <div class="cc-why" style="text-align:left">
+      <article class="cc-card">
+        <div class="cc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="6" r="3"/><path d="M6 21v-3a6 6 0 0 1 12 0v3"/></svg></div>
+        <h3>Only the inside</h3>
+        <p>Crumbs, stains or dog hair, and the outside is fine. <a class="more" href="/services/interior.html">Interior Detail, $249 to $329 &rarr;</a></p>
+      </article>
+      <article class="cc-card">
+        <div class="cc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.7s6 6.1 6 11a6 6 0 0 1-12 0c0-4.9 6-11 6-11z"/></svg></div>
+        <h3>Only the outside</h3>
+        <p>The inside is fine and the paint is dirty. <a class="more" href="/services/exterior.html">Exterior Detail, $199 to $279 &rarr;</a></p>
+      </article>
+      <article class="cc-card">
+        <div class="cc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></div>
+        <h3>Swirls in the paint</h3>
+        <p>That's a separate job. Text me a photo and I'll quote it. <a class="more" href="/paint-correction-snohomish-county/">Paint correction, from $400 &rarr;</a></p>
+      </article>
+      <article class="cc-card">
+        <div class="cc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 13c0 5-3.5 7.5-7.7 9a1 1 0 0 1-.6 0C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.2-2.7a1.2 1.2 0 0 1 1.6 0C14.5 3.8 17 5 19 5a1 1 0 0 1 1 1z"/></svg></div>
+        <h3>Protection that lasts years</h3>
+        <p>Also separate, and quoted from a photo of the paint. <a class="more" href="/ceramic-coating-snohomish-county/">Ceramic coating, from $500 &rarr;</a></p>
+      </article>
+    </div>
+  </div>
+</section>
+<section class="cc-sec">
+  <div class="cc-wrap cc-center">
+    <span class="cc-eyebrow">How it works</span>
+    <h2 class="cc-h2">Price First, <em>Then Pick a Time</em></h2>
+    <p class="cc-sub">You can do it all from your phone.</p>
+    <div class="cc-steps four" style="text-align:left">
+      <article class="cc-step"><div class="num" aria-hidden="true">01</div>
+        <div class="cc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.5"/></svg></div><span class="node" aria-hidden="true">1</span>
+        <span class="chip">60 seconds</span><h3>Get your price</h3>
+        <p>Tell the quote tool what you drive and how bad it is. It takes about 60 seconds and you'll see the exact price.</p></article>
+      <article class="cc-step"><div class="num" aria-hidden="true">02</div>
+        <div class="cc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></svg></div><span class="node" aria-hidden="true">2</span>
+        <span class="chip">Online</span><h3>Pick a time</h3>
+        <p>It shows my real openings, weekday afternoons and Saturdays. Pick one, or have me text you instead.</p></article>
+      <article class="cc-step"><div class="num" aria-hidden="true">03</div>
+        <div class="cc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v6M15 2v6M6 8h12v4a6 6 0 0 1-12 0z"/><path d="M12 18v4"/></svg></div><span class="node" aria-hidden="true">3</span>
+        <span class="chip">At your place</span><h3>I come to you</h3>
+        <p>I need a water spigot and a power outlet. You can hang out inside or leave me the keys and go.</p></article>
+      <article class="cc-step"><div class="num" aria-hidden="true">04</div>
+        <div class="cc-icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="2" width="8" height="4" rx="1"/><path d="M16 4h2a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h2"/><path d="m9 14 2 2 4-4"/></svg></div><span class="node" aria-hidden="true">4</span>
+        <span class="chip">After the work</span><h3>We look it over</h3>
+        <p>If I missed something, point at it and I'll get it. If something comes up in the next 3 weeks, I'll come back and touch it up free.</p></article>
+    </div>
+  </div>
+</section>
+<section class="cc-sec">
+  <div class="cc-wrap cc-center">
+    <span class="cc-eyebrow">Reviews</span>
+    <h2 class="cc-h2">From My <em>Google Reviews</em></h2>
+    <div class="cc-reviews" style="text-align:left">
+      <div class="cc-gcard">
+        <div class="g"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="#4285F4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92a5.06 5.06 0 0 1-2.2 3.32v2.77h3.57c2.08-1.92 3.27-4.74 3.27-8.1z"/><path fill="#34A853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84A11 11 0 0 0 12 23z"/><path fill="#FBBC05" d="M5.84 14.1a6.6 6.6 0 0 1 0-4.2V7.06H2.18a11 11 0 0 0 0 9.88l3.66-2.84z"/><path fill="#EA4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.46 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.06l3.66 2.84C6.71 7.31 9.14 5.38 12 5.38z"/></svg>Google Reviews</div>
+        <div class="big" data-md-rating>5.0</div>
+        <div class="st" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <div class="ct"><span data-md-reviews="{n}">44</span> reviews</div>
+        <a href="/reviews/">Read every one &rarr;</a>
       </div>
-      <div class="includes-col">
-        <h3>Exterior</h3>
-        <ul>
-          <li>Hand wash, with a fresh microfiber towel for each panel</li>
-          <li>Wheels and tires, brake dust included</li>
-          <li>Outside of the windows and the mirrors</li>
-          <li>Spray sealant, so water beads up for 2 to 3 months</li>
-          <li>Wipe down the headlights (restoring cloudy ones is separate)</li>
-          <li>RainX on the glass is $10 if you want it</li>
-          <li>Then we walk around it together</li>
-        </ul>
-      </div>
+      <figure class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Mikey was great to work with. My car looks better than ever. I got an interior and exterior detail. And it was the best! My favorite mobile detailer in snohomish for sure. (I've tried a lot) I definitely will be hiring Mikey again.&rdquo;</p>
+        <figcaption><span class="av" aria-hidden="true">M</span>Mary M.<small>Google review</small></figcaption></figure>
+      <figure class="review"><div class="stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>&ldquo;Mikey gave my car a flawless shine for an amazingly good price. He was super professional, on time, and made the whole process easy. I love how my car looks and feels fresh inside and out. Definitely my go-to for monthly detailing!&rdquo;</p>
+        <figcaption><span class="av" aria-hidden="true">R</span>Rosie R.<small>Google review</small></figcaption></figure>
     </div>
+    <p class="cc-rnote">Copied word for word from my Google profile. <a href="/reviews/">Read all <span data-md-reviews="{n}">44</span></a>.</p>
   </div>
 </section>
-
-<section>
-  <div class="container">
-    <div class="section-eyebrow">How It Works</div>
-    <h2>Price First, <span class="red">Then Pick a Time</span></h2>
-    <p class="section-sub">You can do it all from your phone.</p>
-    <div class="process">
-      <div class="step"><h3>Get Your Price</h3><p>Tell the quote tool what you drive and how bad it is. It takes about 60 seconds and you'll see the exact price.</p></div>
-      <div class="step"><h3>Pick a Time</h3><p>It shows my real openings, weekday afternoons and Saturdays. Pick one, or have me text you instead.</p></div>
-      <div class="step"><h3>I Come to You</h3><p>I need a water spigot and a power outlet. You can hang out inside or leave me the keys and go.</p></div>
-      <div class="step"><h3>We Look It Over</h3><p>If I missed something, point at it and I'll get it. If something comes up in the next 3 weeks, I'll come back and touch it up free.</p></div>
+<section class="cc-sec">
+  <div class="cc-wrap cc-area">
+    <div>
+      <span class="cc-eyebrow">Service areas</span>
+      <h2 class="cc-h2">Full Detail in <em>Your City</em></h2>
+      <p class="cc-sub">Same price in all twelve, and no travel fee.</p>
+      <ul class="cc-area-facts">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>I come to your driveway, or to where you work.</span></li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Somewhere close by that isn't on the list? Text me and ask.</span></li>
+      </ul>
     </div>
+    <nav class="cc-towns" aria-label="Towns I serve">
+      <a href="/snohomish/">Snohomish</a>
+      <a href="/lake-stevens/">Lake Stevens</a>
+      <a href="/everett/">Everett</a>
+      <a href="/monroe/">Monroe</a>
+      <a href="/mill-creek/">Mill Creek</a>
+      <a href="/marysville/">Marysville</a>
+      <a href="/bothell/">Bothell</a>
+      <a href="/duvall/">Duvall</a>
+      <a href="/mukilteo/">Mukilteo</a>
+      <a href="/woodinville/">Woodinville</a>
+      <a href="/granite-falls/">Granite Falls</a>
+      <a href="/arlington/">Arlington</a>
+    </nav>
   </div>
 </section>
-
-<section>
-  <div class="container">
-    <div class="section-eyebrow">Service Areas</div>
-    <h2>Full Detail in <span class="red">Your City</span></h2>
-    <p class="section-sub">Same price in all twelve, and no travel fee.</p>
-    <div class="areas">
-      <a href="/snohomish/" class="area-link"><h3>Snohomish</h3><p>First Street to Dutch Hill</p></a>
-      <a href="/lake-stevens/" class="area-link"><h3>Lake Stevens</h3><p>Frontier Village to the lake</p></a>
-      <a href="/everett/" class="area-link"><h3>Everett</h3><p>Bayside to Silver Lake</p></a>
-      <a href="/monroe/" class="area-link"><h3>Monroe</h3><p>Downtown to the fairgrounds</p></a>
-      <a href="/mill-creek/" class="area-link"><h3>Mill Creek</h3><p>Town Center to North Creek</p></a>
-      <a href="/marysville/" class="area-link"><h3>Marysville</h3><p>State Avenue to Smokey Point</p></a>
-      <a href="/bothell/" class="area-link"><h3>Bothell</h3><p>Canyon Park to North Creek</p></a>
-      <a href="/duvall/" class="area-link"><h3>Duvall</h3><p>Main Street to the valley</p></a>
-      <a href="/mukilteo/" class="area-link"><h3>Mukilteo</h3><p>Old Town to Harbour Pointe</p></a>
-      <a href="/woodinville/" class="area-link"><h3>Woodinville</h3><p>Hollywood District to Cottage Lake</p></a>
-      <a href="/arlington/" class="area-link"><h3>Arlington</h3><p>Old Town to Kent Prairie</p></a>
-      <a href="/granite-falls/" class="area-link"><h3>Granite Falls</h3><p>Downtown to Lake Bosworth</p></a>
+<section class="cc-sec alt" id="faq">
+  <div class="cc-wrap cc-center">
+    <span class="cc-eyebrow">Common questions</span>
+    <h2 class="cc-h2">Before You <em>Book</em></h2>
+    <div class="cc-faq" style="text-align:left">
+      <details class="faq2-item">
+        <summary>What's the difference between a full detail and a wash?</summary>
+        <p>A wash only does the outside. With a full detail I also vacuum and steam the seats and carpets, clean the dash, vents and cup holders, and do the inside of the windows.</p>
+      </details>
+      <details class="faq2-item">
+        <summary>Do I need a full detail or just an interior?</summary>
+        <p>If the outside is fine and it's just crumbs, stains or dog hair, get the interior and save the money. If both sides need it, the full detail costs less than booking them separately.</p>
+      </details>
+      <details class="faq2-item">
+        <summary>How long does a full detail take?</summary>
+        <p>3 to 5 hours. The longer ones are bigger cars, or cars that haven't been done in a long time.</p>
+      </details>
+      <details class="faq2-item">
+        <summary>How much does a full detail cost?</summary>
+        <p>$369 for a sedan, $409 for an SUV or pickup, $449 for a van or 3-row. It's $30 or $60 more if it's really rough, and a lot of dog hair is extra. The quote tool gives you the exact number in 60 seconds.</p>
+      </details>
+      <details class="faq2-item">
+        <summary>Can I do interior + exterior on different days?</summary>
+        <p>Yes, but it costs more. On a sedan it's $448 as two visits and $369 as one.</p>
+      </details>
+      <details class="faq2-item">
+        <summary>Will every stain come out?</summary>
+        <p>I can't guarantee that. Old coffee and anything that's been baked in the sun can leave a mark. Text me a photo first and I'll tell you what I think.</p>
+      </details>
+      <details class="faq2-item">
+        <summary>Do you do paint correction or ceramic coating?</summary>
+        <p>Yes, but they're separate jobs. <a href="/paint-correction-snohomish-county/" style="color:var(--red);">Paint correction</a> takes out swirls and starts at $400. <a href="/ceramic-coating-snohomish-county/" style="color:var(--red);">Ceramic coating</a> starts at $500. Text me a photo of the paint and I'll quote it.</p>
+      </details>
+      <details class="faq2-item">
+        <summary>How often should I get a full detail?</summary>
+        <p><a href="/blog/how-often-should-you-detail-your-car/" style="color:var(--red);">Every 4 to 6 months</a> is about right for most cars. If you'd rather it never got that bad, ask me about the <a href="/car-detailing-cost-snohomish-county/" style="color:var(--red);">Clean Club</a>. I come every 4 or 8 weeks and keep it up.</p>
+      </details>
     </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="section-eyebrow">Other Services</div>
-    <h2>Not After a <span class="red">Full Detail?</span></h2>
-    <p class="section-sub">If only one side of the car needs it, just do that side.</p>
-    <div class="areas">
-      <a href="/services/interior.html" class="area-link"><h3>Interior Detail</h3><p>$249&ndash;$329</p></a>
-      <a href="/services/exterior.html" class="area-link"><h3>Exterior Detail</h3><p>$199&ndash;$279</p></a>
-      <a href="/paint-correction-snohomish-county/" class="area-link"><h3>Paint Correction</h3><p>From $400, quoted</p></a>
-      <a href="/ceramic-coating-snohomish-county/" class="area-link"><h3>Ceramic Coating</h3><p>From $500, quoted</p></a>
-      <a href="/pet-hair-removal-car-detailing/" class="area-link"><h3>Pet Hair Removal</h3><p>Add-on or on its own</p></a>
-      <a href="/snohomish/truck-detailing.html" class="area-link"><h3>Truck Detailing</h3><p>Lifted, work and farm trucks</p></a>
-    </div>
-    <p class="section-sub" style="margin-top:28px;margin-bottom:0;">Ceramic coating by town:
-      <a href="/mill-creek/ceramic-coating.html" style="text-decoration:underline;">Mill Creek</a> &middot;
-      <a href="/monroe/ceramic-coating.html" style="text-decoration:underline;">Monroe</a>
-    </p>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="section-eyebrow">Google review</div>
-    <h2>From Someone Who <span class="red">Got Both</span></h2>
-      <div class="testimonial">
-        <p>"Mikey was great to work with. My car looks better than ever. I got an interior and exterior detail. And it was the best!"</p>
-        <div class="author"><span class="author-name">Mary M.</span><span class="stars">★★★★★</span></div>
-      </div>
-  </div>
-</section>
-
-<section class="gallery-strip" style="padding:50px 0;border-top:2px solid var(--border);">
-  <div class="container" style="margin-bottom:28px;text-align:center;">
-    <div class="section-eyebrow">The Work</div>
-    <h2>Cars <span class="red">I've Done</span></h2>
-  </div>
-  <div class="gallery-track" aria-label="Photo gallery of Mikey's Mobile Detailing results">
-    <img width="540" height="769" class="gallery-img" src="/images/ba_1-540.jpg" alt="Clean black leather back seats after an interior detail" loading="lazy">
-    <img width="540" height="769" class="gallery-img" src="/images/ba_2-540.jpg" alt="Back seats covered in crumbs, wrappers and spilled food before an interior detail" loading="lazy">
-    <img width="540" height="422" class="gallery-img" src="/images/ba_3-540.jpg" alt="Clean, empty cargo area after an interior detail" loading="lazy">
-    <img width="540" height="422" class="gallery-img" src="/images/ba_4-540.jpg" alt="Cluttered cargo area before an interior detail" loading="lazy">
-    <img width="680" height="510" class="gallery-img" src="/images/jeep-wrangler-driveway.webp" alt="Red Jeep Wrangler in a gravel driveway with its doors open for a detail" loading="lazy">
-    <img width="680" height="510" class="gallery-img" src="/images/cadillac-escalade-interior.webp" alt="Cadillac Escalade dash, console and tan leather seats after an interior detail" loading="lazy">
-    <img width="680" height="510" class="gallery-img" src="/images/lexus-ux-gravel-front.webp" alt="Black Lexus UX on a gravel driveway after a detail" loading="lazy">
-    <img width="680" height="510" class="gallery-img" src="/images/subaru-crosstrek-driveway.webp" alt="Blue Subaru Crosstrek in a driveway, doors and hood open partway through a detail" loading="lazy">
-    <img width="680" height="510" class="gallery-img" src="/images/honda-pilot-garage.webp" alt="Gray Honda Pilot with its hood open, detailed in the owner's own garage" loading="lazy">
-    <img width="680" height="510" class="gallery-img" src="/images/audi-etron-interior.webp" alt="Audi e-tron cabin after an interior detail: dash, console and cream front seats" loading="lazy">
-    <img width="680" height="510" class="gallery-img" src="/images/toyota-highlander-driveway.webp" alt="Black Toyota Highlander in its driveway after a full detail, cords still out" loading="lazy">
-    <img width="680" height="510" class="gallery-img" src="/images/lexus-ux-gravel-side.webp" alt="Black Lexus UX on a gravel driveway in the trees after a detail" loading="lazy">
-    <img width="680" height="510" class="gallery-img" src="/images/volvo-driveway.webp" alt="Red Volvo XC40 partway through an exterior detail on a wet driveway, wash bucket and products beside it" loading="lazy">
-    <img width="382" height="510" class="gallery-img" src="/images/mazda-cx5-woods.webp" alt="Blue Mazda CX-5 on a dirt driveway in the trees after a detail" loading="lazy">
-    <img width="680" height="510" class="gallery-img" src="/images/audi-r8-driveway.webp" alt="Green Audi R8 with bronze wheels on a gravel driveway after a full detail" loading="lazy">
-    <img width="680" height="510" class="gallery-img" src="/images/honda-odyssey-dash.webp" alt="Honda Odyssey dashboard, steering wheel and console after an interior detail" loading="lazy">
-    <!-- duplicate set for seamless loop -->
-    <img width="540" height="769" class="gallery-img" src="/images/ba_1-540.jpg" alt="Clean black leather back seats after an interior detail" loading="lazy" aria-hidden="true">
-    <img width="540" height="769" class="gallery-img" src="/images/ba_2-540.jpg" alt="Back seats covered in crumbs, wrappers and spilled food before an interior detail" loading="lazy" aria-hidden="true">
-    <img width="540" height="422" class="gallery-img" src="/images/ba_3-540.jpg" alt="Clean, empty cargo area after an interior detail" loading="lazy" aria-hidden="true">
-    <img width="540" height="422" class="gallery-img" src="/images/ba_4-540.jpg" alt="Cluttered cargo area before an interior detail" loading="lazy" aria-hidden="true">
-    <img width="680" height="510" class="gallery-img" src="/images/jeep-wrangler-driveway.webp" alt="Red Jeep Wrangler in a gravel driveway with its doors open for a detail" loading="lazy" aria-hidden="true">
-    <img width="680" height="510" class="gallery-img" src="/images/cadillac-escalade-interior.webp" alt="Cadillac Escalade dash, console and tan leather seats after an interior detail" loading="lazy" aria-hidden="true">
-    <img width="680" height="510" class="gallery-img" src="/images/lexus-ux-gravel-front.webp" alt="Black Lexus UX on a gravel driveway after a detail" loading="lazy" aria-hidden="true">
-    <img width="680" height="510" class="gallery-img" src="/images/subaru-crosstrek-driveway.webp" alt="Blue Subaru Crosstrek in a driveway, doors and hood open partway through a detail" loading="lazy" aria-hidden="true">
-    <img width="680" height="510" class="gallery-img" src="/images/honda-pilot-garage.webp" alt="Gray Honda Pilot with its hood open, detailed in the owner's own garage" loading="lazy" aria-hidden="true">
-    <img width="680" height="510" class="gallery-img" src="/images/audi-etron-interior.webp" alt="Audi e-tron cabin after an interior detail: dash, console and cream front seats" loading="lazy" aria-hidden="true">
-    <img width="680" height="510" class="gallery-img" src="/images/toyota-highlander-driveway.webp" alt="Black Toyota Highlander in its driveway after a full detail, cords still out" loading="lazy" aria-hidden="true">
-    <img width="680" height="510" class="gallery-img" src="/images/lexus-ux-gravel-side.webp" alt="Black Lexus UX on a gravel driveway in the trees after a detail" loading="lazy" aria-hidden="true">
-    <img width="680" height="510" class="gallery-img" src="/images/volvo-driveway.webp" alt="Red Volvo XC40 partway through an exterior detail on a wet driveway, wash bucket and products beside it" loading="lazy" aria-hidden="true">
-    <img width="382" height="510" class="gallery-img" src="/images/mazda-cx5-woods.webp" alt="Blue Mazda CX-5 on a dirt driveway in the trees after a detail" loading="lazy" aria-hidden="true">
-    <img width="680" height="510" class="gallery-img" src="/images/audi-r8-driveway.webp" alt="Green Audi R8 with bronze wheels on a gravel driveway after a full detail" loading="lazy" aria-hidden="true">
-    <img width="680" height="510" class="gallery-img" src="/images/honda-odyssey-dash.webp" alt="Honda Odyssey dashboard, steering wheel and console after an interior detail" loading="lazy" aria-hidden="true">
-  </div>
-</section>
-
-<section style="border-top:none;">
-  <div class="container">
-    <div class="cta-block">
-      <h2>See What Yours Costs</h2>
-      <p>It takes about 60 seconds.</p>
-      <a href="/#booking" class="btn btn-primary">Get My Quote Now →</a>
-    </div>
-  </div>
-</section>
-
-<section>
-  <div class="container">
-    <div class="section-eyebrow">Common Questions</div>
-    <h2>Full Detail <span class="red">FAQ</span></h2>
-    <div class="faq">
-      <div class="faq-item"><div class="faq-q">What's the difference between a full detail and a wash?</div><div class="faq-a"><p>A wash only does the outside. With a full detail I also vacuum and steam the seats and carpets, clean the dash, vents and cup holders, and do the inside of the windows.</p></div></div>
-      <div class="faq-item"><div class="faq-q">Do I need a full detail or just an interior?</div><div class="faq-a"><p>If the outside is fine and it's just crumbs, stains or dog hair, get the interior and save the money. If both sides need it, the full detail costs less than booking them separately.</p></div></div>
-      <div class="faq-item"><div class="faq-q">How long does a full detail take?</div><div class="faq-a"><p>3 to 5 hours. The longer ones are bigger cars, or cars that haven't been done in a long time.</p></div></div>
-      <div class="faq-item"><div class="faq-q">How much does a full detail cost?</div><div class="faq-a"><p>$369 for a sedan, $409 for an SUV or pickup, $449 for a van or 3-row. It's $30 or $60 more if it's really rough, and a lot of dog hair is extra. The quote tool gives you the exact number in 60 seconds.</p></div></div>
-      <div class="faq-item"><div class="faq-q">Can I do interior + exterior on different days?</div><div class="faq-a"><p>Yes, but it costs more. On a sedan it's $448 as two visits and $369 as one.</p></div></div>
-      <div class="faq-item"><div class="faq-q">Will every stain come out?</div><div class="faq-a"><p>I can't guarantee that. Old coffee and anything that's been baked in the sun can leave a mark. Text me a photo first and I'll tell you what I think.</p></div></div>
-      <div class="faq-item"><div class="faq-q">Do you do paint correction or ceramic coating?</div><div class="faq-a"><p>Yes, but they're separate jobs. <a href="/paint-correction-snohomish-county/" style="color:var(--red);text-decoration:underline;">Paint correction</a> takes out swirls and starts at $400. <a href="/ceramic-coating-snohomish-county/" style="color:var(--red);text-decoration:underline;">Ceramic coating</a> starts at $500. Text me a photo of the paint and I'll quote it.</p></div></div>
-      <div class="faq-item"><div class="faq-q">How often should I get a full detail?</div><div class="faq-a"><p><a href="https://mikeysdetailing.com/blog/how-often-should-you-detail-your-car/">Every 4 to 6 months</a> is about right for most cars. If you'd rather it never got that bad, ask me about the <a href="/car-detailing-cost-snohomish-county/" style="color:var(--red);text-decoration:underline;">Clean Club</a>. I come every 4 or 8 weeks and keep it up.</p></div></div>
+    <div class="cc-related" style="text-align:left">
+      <a href="/services/interior.html">Interior Detail <span>&rarr;</span></a>
+      <a href="/services/exterior.html">Exterior Detail <span>&rarr;</span></a>
+      <a href="/snohomish/truck-detailing.html">Truck detailing <span>&rarr;</span></a>
+      <a href="/paint-correction-snohomish-county/">Paint correction <span>&rarr;</span></a>
+      <a href="/ceramic-coating-snohomish-county/">Ceramic coating <span>&rarr;</span></a>
+      <a href="/pet-hair-removal-car-detailing/">Pet hair removal <span>&rarr;</span></a>
+      <a href="/mill-creek/ceramic-coating.html">Ceramic coating in Mill Creek <span>&rarr;</span></a>
+      <a href="/monroe/ceramic-coating.html">Ceramic coating in Monroe <span>&rarr;</span></a>
+      <a href="/blog/how-to-pick-a-mobile-detailer/">How to pick a detailer <span>&rarr;</span></a>
     </div>
   </div>
 </section>
 
 </main>
 
-<footer>
-  <div class="container">
-    <div class="footer-links">
-      <a href="/">Home</a>
-      <a href="/about/">About Mikey</a>
-      <a href="/mobile-auto-maintenance/">Auto Maintenance</a>
-      <a href="/lake-stevens/">Lake Stevens</a>
-      <a href="/mill-creek/">Mill Creek</a>
-      <a href="/duvall/">Duvall</a>
-      <a href="/monroe/">Monroe</a>
-      <a href="/services/">Full Detail</a>
-      <a href="/blog/">Blog</a>
+<section class="cc-sec">
+  <div class="cc-wrap">
+    <div class="cc-final">
+      <span class="cc-eyebrow">Full Detail</span>
+      <h2 class="cc-h2">See What <em>Yours Costs</em></h2>
+      <p class="cc-sub" style="margin:0 auto">It takes about 60 seconds.</p>
+      <div class="cc-ctas">
+        <a class="cc-btn cc-btn-red" href="#booking">Get My Exact Price &rarr;</a>
+        <a class="cc-btn cc-btn-line" href="tel:+14256007897">(425) 600-7897</a>
+      </div>
+      <ul class="cc-checks">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Pay after the work</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>No deposit</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Your driveway</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Same detailer every time</li>
+      </ul>
     </div>
-    <!-- SOCIAL: same row on every page; tools/check-site.py checks it -->
+  </div>
+</section>
+<footer>
+  <p class="ft-name">Mikey's Mobile Detailing</p>
+  <p>Full, interior and exterior detailing in twelve towns, Arlington down to Bothell. Based in Snohomish, WA.</p>
+  <p style="margin-top:8px;"><a href="/">Back to home</a></p>
+  <!-- SOCIAL: same row on every page; tools/check-site.py checks it -->
   <p class="footer-social" style="margin:20px auto 6px;text-align:center;font-size:13.5px;line-height:2.2;">Find me on
     <a href="https://g.page/r/CRCuKQ982VIZEBE" target="_blank" rel="noopener me" style="display:inline-block;margin:0 9px;white-space:nowrap;"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" style="vertical-align:-3px;margin-right:5px;" fill="currentColor"><path d="M12 2l3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1z"/></svg>Google</a>
     <a href="https://www.yelp.com/biz/mikeys-mobile-detailing-snohomish-4" target="_blank" rel="noopener me" style="display:inline-block;margin:0 9px;white-space:nowrap;"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" style="vertical-align:-3px;margin-right:5px;" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 4h16v12H9l-5 4z"/></svg>Yelp</a>
@@ -973,14 +1286,19 @@ footer{border-top:2px solid var(--border);padding:40px 0 30px;text-align:center;
     <a href="https://www.youtube.com/@MikeysDetailing" target="_blank" rel="noopener me" style="display:inline-block;margin:0 9px;white-space:nowrap;"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" style="vertical-align:-3px;margin-right:5px;" fill="currentColor"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8C5.8 19 12 19 12 19s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15V9l5.2 3z"/></svg>YouTube</a>
     <a href="https://nextdoor.com/pages/mikeys-mobile-detailing-snohomish-snohomish-wa/" target="_blank" rel="noopener me" style="display:inline-block;margin:0 9px;white-space:nowrap;"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" style="vertical-align:-3px;margin-right:5px;" fill="currentColor"><path d="M12 3 2 11h3v10h5v-6h4v6h5V11h3z"/></svg>Nextdoor</a>
   </p>
-  <p>© 2026 Mikey's Mobile Detailing • Snohomish County, WA</p>
-  </div>
 </footer>
 
+<div class="cc-sticky" id="ccSticky" aria-label="Call or text Mikey">
+  <a class="call" href="tel:+14256007897"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(425) 600-7897</a>
+  <a class="text" href="#booking">Get My Price</a>
+</div>
 <script>
-document.querySelectorAll('.faq-item').forEach(item=>{
-  item.querySelector('.faq-q').addEventListener('click',()=>item.classList.toggle('open'));
-});
+(function(){
+  var bar=document.getElementById('ccSticky'), hero=document.querySelector('.cc-hero');
+  if(!bar||!hero||!('IntersectionObserver' in window)) return;
+  new IntersectionObserver(function(e){ bar.classList.toggle('on', !e[0].isIntersecting); }).observe(hero);
+})();
 </script>
+
 </body>
 </html>
