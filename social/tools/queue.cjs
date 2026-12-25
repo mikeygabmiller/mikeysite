@@ -19,6 +19,7 @@
 
 const fs = require('fs');
 const path = require('path');
+const { REELS } = require('./reel.cjs');
 
 const SOCIAL = path.join(__dirname, '..');
 const RAW = 'https://raw.githubusercontent.com/mikeygabmiller/mikeysite/main/social/posts/';
@@ -65,6 +66,15 @@ const GBP_BANNED = [
   /\bdeposit (is )?required\b/i, /12 cars/i, /limited spots/i, /\bclean club\b/i,
   /\b(seamless|elevate|unlock|transform|jaw-dropping)\b/i,
 ];
+
+// Videos (tools/reel.cjs makes them into social/videos/). Each goes to YouTube
+// Shorts, an Instagram reel and a Facebook reel. Every one waits for Mikey's yes.
+const VIDEO_RAW = RAW.replace('/posts/', '/videos/');
+const VIDEO_SCHEDULE = [
+  // ['YYYY-MM-DD', 'R01'],
+];
+const VIDEO_APPROVED = new Set([]);
+const VIDEO_TAGS = '#mobiledetailing #cardetailing #snohomishcounty';
 
 // These sell something, so they need his yes even after the first month.
 const NEEDS_YES = new Set(['W06']);
@@ -171,6 +181,29 @@ for (const n of GBP_APPROVED) {
   if (!gbp.some(e => e.id === `GBP${n}`)) errors.push(`GBP ${n}: approved but not in GBP-POSTS.md`);
 }
 
+const videos = VIDEO_SCHEDULE.map(([date, id], i) => {
+  const r = REELS.find(x => x.id === id);
+  if (!r) { errors.push(`${id}: not in reel.cjs`); return null; }
+  if (VIDEO_SCHEDULE.findIndex(v => v[1] === id) !== i) errors.push(`${id}: scheduled twice`);
+  if (out.some(e => e.date === date)) errors.push(`${id}: ${date} already has an Instagram/Facebook post`);
+  const file = path.join(SOCIAL, 'videos', id + '.mp4');
+  if (!fs.existsSync(file)) errors.push(`${id}: missing video, run reel.cjs`);
+  else if (fs.statSync(file).size > 5e6) errors.push(`${id}: over 5 MB, Make's free plan can't carry it`);
+  const words = [r.title, r.caption, r.hook, r.reveal, r.close].join(' ');
+  if (/\u2014/.test(words)) errors.push(`${id}: em dash`);
+  if (/[<>]/.test(r.title + r.caption)) errors.push(`${id}: YouTube refuses < and >`);
+  if (r.title.length > 100) errors.push(`${id}: title over YouTube's 100 characters`);
+  for (const re of GBP_BANNED) if (re.test(words)) errors.push(`${id}: "${words.match(re)[0]}" can't go in a post`);
+  return {
+    kind: 'video', date, id, title: r.title, needs_yes: true, approved: VIDEO_APPROVED.has(id),
+    video_url: VIDEO_RAW + id + '.mp4', video_file: id + '.mp4',
+    ig_caption: `${r.caption}\n\nSee your exact price in 60 seconds, link in bio.\n\n${VIDEO_TAGS}`,
+    fb_caption: `${r.caption}\n\nSee your exact price in 60 seconds: https://mikeysdetailing.com/#booking`,
+    yt_description: `${r.caption}\n\nI come to you. Based in Snohomish, WA.\nSee your exact price in 60 seconds: https://mikeysdetailing.com/#booking\n\n${VIDEO_TAGS}`,
+  };
+}).filter(Boolean);
+for (const id of VIDEO_APPROVED) if (!VIDEO_SCHEDULE.some(v => v[1] === id)) errors.push(`${id}: approved but not scheduled`);
+
 // Today in Pacific time, as YYYY-MM-DD.
 const todayIso = new Intl.DateTimeFormat('en-CA', { timeZone: 'America/Los_Angeles' }).format(new Date());
 
@@ -189,7 +222,7 @@ if (errors.length) {
   process.exit(1);
 }
 
-const all = out.concat(gbp).sort((a, b) => a.date.localeCompare(b.date));
+const all = out.concat(gbp, videos).sort((a, b) => a.date.localeCompare(b.date));
 fs.writeFileSync(path.join(SOCIAL, 'queue.json'), JSON.stringify(all, null, 2) + '\n');
 const approved = out.filter(e => e.approved).length;
 console.log(`queue.json: ${out.length} Instagram/Facebook posts (${approved} approved), ${gbp.length} Google posts (${gbp.filter(e => e.approved).length} will post)`);
@@ -216,3 +249,5 @@ const socialWaiting = ahead.filter(e => !e.approved).map(e => `${e.id} (${e.date
 if (socialWaiting.length) console.log(`Instagram/Facebook posts waiting for Mikey's yes: ${socialWaiting.join(', ')}`);
 const lastYes = ahead.filter(e => e.approved).pop();
 console.log(lastYes ? `Instagram/Facebook: approved through ${lastYes.date}` : 'Instagram/Facebook: NOTHING approved from today on, so nothing will post');
+const vWait = videos.filter(e => !e.approved && e.date >= todayIso).map(e => `${e.id} (${e.date})`);
+console.log(`Videos: ${videos.length} scheduled${vWait.length ? `, waiting for Mikey's yes: ${vWait.join(', ')}` : ''}`);

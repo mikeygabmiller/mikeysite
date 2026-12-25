@@ -616,6 +616,10 @@ rhythm, the caption shape, the photo privacy rules and the Rain-Ready offer.
   ones run out. The Facebook sign-ins need renewing (asked 2026-12-21, see
   `social/AUTOPOST-PLAN.md`). Nextdoor
   has no API for a small business, so it stays a paste.
+- **Videos post through the same scenario** to YouTube Shorts, Instagram and
+  Facebook reels (2026-12-24). Every one waits for Mikey's yes
+  (`VIDEO_APPROVED` in `queue.cjs`). Never AI-made footage of cars.
+  `social/AUTOPOST-PLAN.md` has the steps.
 - **No offer is in the posts now** (the Rain-Ready one, B07, was deleted
   2026-12-21). Don't add one without Mikey saying so.
 
