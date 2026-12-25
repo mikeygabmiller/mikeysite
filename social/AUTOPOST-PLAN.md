@@ -52,8 +52,24 @@ their own, as cheap as possible, with Mikey's only regular job being photos.
   `APPROVED`, and an unapproved post is skipped without a word. All 13
   approved posts went out on both platforms. `npm run queue` now prints which
   posts are waiting for his yes and how far ahead the approved ones run.
+- **Videos (built 2026-12-24, at Mikey's ask).** `social/tools/reel.cjs` turns a
+  cleared before/after pair into a 10 second silent vertical video in
+  `social/videos/`. Put its id in `VIDEO_SCHEDULE` and, once he's said yes to
+  that video, `VIDEO_APPROVED` in `queue.cjs`, on a day with no photo post
+  (Mon, Wed, Fri or Sat). The publisher sends `kind: video` to an Instagram
+  reel (module 18), a Facebook reel (19) and YouTube (20 downloads, 21
+  uploads as public), each with its own failure email. YouTube connection
+  `13014751`, channel `@MikeysDetailing`. Tested with a private YouTube upload,
+  since deleted. The two reel routes have never run: check the first one.
+  Keep each file under 5 MB (Make's free plan). Only real job footage, never
+  AI-made. Real clips beat photo videos, so use his when he films some.
+- **The free Make plan's two active scenarios are both used** (this publisher
+  and "Freeze alert"), so anything new goes in as a route here.
+- **Meta sign-ins on 2026-12-24:** request `f0d2de50-b1f3-4180-983b-94f2577a9d4d`
+  came back with only YouTube finished. When Instagram and Facebook are done,
+  point modules 4, 5, 18 (Instagram) and 6, 19 (Facebook) at the new ids.
 - **Not built yet:** the weekly Instagram/Facebook writer and approvals check-in,
-  the Nextdoor text, YouTube.
+  the Nextdoor text.
 
 The rest of this file is the plan as written before the build. `PLAYBOOK.md` is still the
 source for what a post says; this file is only about how posts get made and
