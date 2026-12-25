@@ -60,7 +60,7 @@ their own, as cheap as possible, with Mikey's only regular job being photos.
   reel (module 18), a Facebook reel (19) and YouTube (20 downloads, 21
   uploads as public), each with its own failure email. YouTube connection
   `13014751`, channel `@MikeysDetailing`. Tested with a private YouTube upload,
-  since deleted. The two reel routes have never run: check the first one.
+  since deleted. All three ran for real on 2026-12-24 with R01.
   Keep each file under 5 MB (Make's free plan). Only real job footage, never
   AI-made. Real clips beat photo videos, so use his when he films some.
 - **The free Make plan's two active scenarios are both used** (this publisher
