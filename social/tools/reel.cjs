@@ -8,14 +8,17 @@
 // ffmpeg. Silent on purpose: there's no music here we have the rights to use.
 // Only before/after pairs of the SAME car, shot from the same spot. The words
 // follow CLAUDE.md: facts table, his voice, no em dashes, no AI pictures.
-const { chromium } = require('playwright');
 const { spawn } = require('child_process');
 const fs = require('fs');
 const path = require('path');
 
 const REELS = [
   { id: 'R01', before: 'backseat-before.jpg', after: 'backseat-after.jpg', posB: '40% 50%', posA: '40% 50%',
-    hook: 'This is how the back seat came in.', reveal: 'Same back seat when I was done.', close: "No judgment. I've seen everything." },
+    hook: 'This is how the back seat came in.', reveal: 'Same back seat when I was done.', close: "No judgment. I've seen everything.",
+    title: 'Back seat before and after | Mobile detailing Snohomish, WA',
+    caption: `Same back seat, before and after.
+
+Crumbs in every seam, sticks and wrappers on the floor. If yours looks like the before, no judgment. I've seen everything.` },
 ];
 
 const SOCIAL = path.join(__dirname, '..');
@@ -71,10 +74,11 @@ async function make(browser, r) {
     await page.close();
   }));
   // A silent audio track, because some apps reject a video with no audio at all.
+  // No B-frames and no edit list: Instagram's upload rules refuse edit lists.
   const ff = spawn('ffmpeg', ['-v', 'error', '-y', '-f', 'image2pipe', '-c:v', 'mjpeg', '-r', FPS, '-i', '-',
     '-f', 'lavfi', '-i', 'anullsrc=r=44100:cl=stereo', '-shortest', '-vf', 'scale=out_range=tv:out_color_matrix=bt709,format=yuv420p',
-    '-c:v', 'libx264', '-crf', '21', '-maxrate', '3500k', '-bufsize', '7000k', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
-    '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', out], { stdio: ['pipe', 'inherit', 'inherit'] });
+    '-c:v', 'libx264', '-bf', '0', '-crf', '21', '-maxrate', '3500k', '-bufsize', '7000k', '-colorspace', 'bt709', '-color_primaries', 'bt709', '-color_trc', 'bt709',
+    '-c:a', 'aac', '-b:a', '64k', '-movflags', '+faststart', '-use_editlist', '0', out], { stdio: ['pipe', 'inherit', 'inherit'] });
   const done = new Promise((ok, no) => ff.on('close', c => (c ? no(new Error('ffmpeg exit ' + c)) : ok())));
   for (const f of frames) if (!ff.stdin.write(f)) await new Promise(d => ff.stdin.once('drain', d));
   ff.stdin.end();
@@ -84,9 +88,11 @@ async function make(browser, r) {
   console.log(`${r.id}  ${TOTAL}s  ${mb.toFixed(1)} MB  ${out}`);
 }
 
-(async () => {
+module.exports = { REELS };
+if (require.main === module) (async () => {
   const only = process.argv.slice(2);
   fs.mkdirSync(path.join(SOCIAL, 'videos'), { recursive: true });
+  const { chromium } = require('playwright'); // here, so queue.cjs can read REELS without it
   const browser = await chromium.launch();
   for (const r of REELS) if (!only.length || only.includes(r.id)) await make(browser, r);
   await browser.close();
