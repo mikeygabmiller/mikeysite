@@ -71,9 +71,11 @@ const GBP_BANNED = [
 // Shorts, an Instagram reel and a Facebook reel. Every one waits for Mikey's yes.
 const VIDEO_RAW = RAW.replace('/posts/', '/videos/');
 const VIDEO_SCHEDULE = [
-  // ['YYYY-MM-DD', 'R01'],
+  ['2027-01-02', 'R01'],
 ];
-const VIDEO_APPROVED = new Set([]);
+const VIDEO_APPROVED = new Set([
+  'R01', // Mikey, 2026-12-24: "Post it Jan 2"
+]);
 const VIDEO_TAGS = '#mobiledetailing #cardetailing #snohomishcounty';
 
 // These sell something, so they need his yes even after the first month.
