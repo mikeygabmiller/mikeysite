@@ -545,13 +545,18 @@ window.MD_STATS = {
   //
   // GA4 is called first and its return value handed straight back, so the
   // existing reporting behaves exactly as it did before this wrapper existed.
+  //
+  // `headlight_lead` joined on 2026-12-26: the headlight page's form fired it to
+  // GA4 only, so a lead its Google campaign paid for could never show in Ads.
+  // It carries no dollar value, so none is sent.
+  var MIRROR = { qqc_submission: 1, headlight_lead: 1 };
   if (ADS_QUOTE) {
     var prev = window.gtag;
     if (typeof prev === 'function') {
       window.gtag = function () {
         var out = prev.apply(this, arguments);
         try {
-          if (arguments[0] === 'event' && arguments[1] === 'qqc_submission') {
+          if (arguments[0] === 'event' && MIRROR[arguments[1]] === 1) {
             var d = arguments[2] || {};
             adsConvert(ADS_QUOTE, Number(d.value) || 0);
           }

@@ -1,5 +1,80 @@
 # Headlight restoration: Google Ads search campaign (2026-12-10)
 
+## Check-in, 2026-12-26 (Dec 10 to 25)
+
+**144 impressions, 14 clicks, $47.10, no leads.** All 20 text threads with
+activity since Dec 9 and the dashboard's saved quotes were read: nobody
+mentions headlights and nothing is tagged "Headlight page (google)" (the only
+headlight entry is a test from Dec 7). A caller who never said so can't be
+ruled out. 14 clicks is too few to judge the page or the price. It's about $3
+short of the $50 checkpoint, which asks one thing: are the searches buyers?
+
+**Searches: mixed.** Google named the search for 5 of the 14 clicks:
+
+| Search | Clicks | Cost | Buyer? |
+|---|---|---|---|
+| headlight restoration | 1 | $2.85 | yes |
+| auto headlight restoration | 1 | $3.45 | yes |
+| headlight cleaner | 1 | $3.49 | no, a product |
+| q4 headlight cleaner | 1 | $3.50 | no, a product |
+| car headlight cleaners | 1 | $3.47 | no, a product |
+| (Google doesn't say) | 9 | $30.34 | unknown |
+
+Shown but not clicked, and worth having: "headlight restoration near me",
+"headlight restoration cost", "professional headlight restoration".
+
+**Negatives: 99 now, all read back from the account.** The 61 from launch,
+`acetone` (Dec 13), `cleaner`, `vapor`, `defogger`, `wet sanding` (Dec 20), and
+33 more by Dec 26, all phrase match:
+
+```
+cleaners, defoggers, vapors, vaporizer, vapour, ec 400, ec400, q4, steamer,
+chloroform, fluid, liquid, cleaning solution, restoration solution,
+polishing machine, restoration machine, homemade, home remedy, home remedies,
+ingredients, hack, hacks, rain x, rainx, meguiar's, mcguires, advance auto,
+ebay, costco, temu, instructions, products, product
+```
+
+A negative doesn't cover its own plural: `cleaner` was already on when "car
+headlight cleaners" cost $3.47 on Dec 23. Add both forms every time. The new
+33 were run against about 300 buyer searches (near me, each town, cost,
+service, repair, polishing) and block none. One from launch does: **`best`
+blocks "best headlight restoration near me"**. Left for Mikey.
+
+**What the visitors did** (dashboard Journey, which only goes back to Dec 23):
+
+- One read the page for 2 and a half minutes on the evening of Dec 22, came
+  back the next morning, got to the form, picked Everett and left. Closest to a
+  lead so far.
+- One left in 2 seconds.
+- One landed on the **homepage**, not this page (next point).
+
+**A paid click went to the wrong page.** The account-wide sitelink "instant
+quote" (`http://mikeysdetailing.com/#booking`, asset 296830722943) shows on
+this campaign and took a $3.47 click on Dec 23. That's the detailing
+calculator, which doesn't do headlights. Giving the campaign its own sitelinks
+didn't keep the account's off. Fixing it changes the ads: Mikey's call.
+
+**Page test** (iPhone 13, iPhone SE, Pixel 5, 360px and laptop, every send
+faked). It loads in about a second, nothing runs off the side, the form checks
+the number, still counts as sent if one of its two routes fails, and says so
+if both do. Three bugs, fixed 2026-12-26:
+
+1. **A form lead never reached Google Ads.** `site-stats.js` passed on only the
+   homepage calculator's event, so the 0 conversions was partly blind. A sent
+   form now counts under "Submit lead form". Call and text taps already
+   counted ("Site tap-to-call"): 0 of those came from this campaign.
+2. **"You're all set" was off the top of a phone screen** after sending, so
+   they saw the FAQ instead. It now scrolls to the middle.
+3. **The hidden spam trap was named `company`,** a box a phone's autofill may
+   fill in. If it did, the page said "all set" and sent nothing. Renamed. No
+   sign it ever happened.
+
+Also worth knowing: the page's "Next opening" read Sat, Jan 9 on Dec 25, two
+weeks out. That may cost some leads, and it's honest.
+
+## How it was built
+
 Mikey's call, 2026-12-10: run a Google search campaign for headlight
 restoration only, set up so it doesn't pay for do-it-yourselfers. Background:
 winter quarter classes until 2 PM Mon to Wed, and detailing is too draining
@@ -15,8 +90,8 @@ once (Mikey: "push play"), not on Jan 2.
   every click goes to the site. The call asset was removed from the campaign;
   the account has none of its own. Google's automated call assets can only be
   turned off in the Google Ads UI (Mikey's step).
-- **Its own sitelinks, callouts and snippet** so the account-wide ones don't
-  show on it: "Text Me a Photo" (the page's form, tagged google), "Read My
+- **Its own sitelinks, callouts and snippet**, meant to keep the account-wide
+  ones off it (they still show, see the check-in): "Text Me a Photo" (the page's form, tagged google), "Read My
   Google Reviews" (`/reviews/`), callouts "Pay After You See Them", "Done in
   Your Driveway", "No Travel Fee", "5.0 Stars on Google", and "Service
   catalog: Sanding, Polishing, UV Seal".
@@ -202,9 +277,9 @@ after, 5.0 on Google, no travel fee) or the headlight page. No em dashes.
 ## Tracking
 
 - The dashboard tags each lead `Headlight page (google)`.
-- The page fires a GA4 event `headlight_lead`. If GA4 is linked to Ads, import
-  it as a conversion (Goals → Conversions → Import → GA4). Optional: judge by
-  the dashboard anyway.
+- The page fires a GA4 event `headlight_lead`, and since 2026-12-26
+  `site-stats.js` sends it on to Ads as "Submit lead form". **Don't also import
+  the GA4 event into Ads:** every lead would count twice.
 - Keep one line per lead, same as the Meta plan: name, source, sent a photo,
   booked, done, price.
 
