@@ -502,13 +502,13 @@ footer.foot a{color:var(--muted)}
           </label>
         </div>
         <p class="hf-err" id="hfErr" role="alert" aria-live="assertive"></p>
-        <input type="text" id="hfHp" name="company" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
+        <input type="text" id="hfHp" name="hf_leave_blank" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0;">
         <p class="hf-consent" id="hfConsent">By tapping below you agree to receive text messages about your quote and appointment from Mikey&rsquo;s Mobile Detailing at the number above. Msg &amp; data rates may apply. Msg frequency varies. Reply STOP to opt out, HELP for help. <a href="/sms-opt-in/">SMS Terms</a> &middot; <a href="/privacy-policy/">Privacy Policy</a></p>
         <button type="submit" class="btn btn-main" id="hfSend">Restore My Headlights</button>
       </form>
       <div class="hf-done" id="hfDone" hidden>
         <div class="ok"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div>
-        <h3 id="hfDoneH">You're all set.</h3>
+        <h3 id="hfDoneH" tabindex="-1" style="outline:none">You're all set.</h3>
         <p>I'll text you from <b>(425) 600-7897</b> to set up a time. Want to speed it up? Text a photo of your headlights to that number.</p>
         <a class="btn btn-main on-touch" id="hfSms" href="sms:+14256007897?&amp;body=Hi%20Mikey%2C%20here%20are%20my%20headlights%3A%20">Send Mikey a Photo</a>
       </div>
@@ -594,7 +594,13 @@ footer.foot a{color:var(--muted)}
   $('hfForm').addEventListener('submit',function(e){
     e.preventDefault();
     var err=$('hfErr'); err.textContent='';
-    function done(){ $('hfForm').hidden=true; $('hfDone').hidden=false; }
+    /* The form is much taller than the thank-you, so on a phone hiding it left
+       them looking at the FAQ. Bring the thank-you to the middle of the screen. */
+    function done(){
+      $('hfForm').hidden=true; $('hfDone').hidden=false;
+      $('hfDoneH').focus({preventScroll:true});
+      $('hf').scrollIntoView({block:'center',behavior:'auto'});
+    }
     if($('hfHp').value){ done(); return; }
     var phone=$('hfPhone').value.trim(), d=phone.replace(/\D/g,'').slice(-10);
     if(d.length!==10){ err.textContent='Enter a valid cell number so I can text you.'; $('hfPhone').focus(); return; }

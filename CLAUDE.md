@@ -704,7 +704,9 @@ $3.50 click cap, the seven ad towns, phrase and exact keywords, 61 DIY and
 wrong-job negatives. **No call button on it** (Mikey: "I don't really want
 to be called"): every click goes to the site. Built through Windsor's
 Google Ads connection; settings, ids and the keep-or-stop rules are in
-`reports/2026-12-10-headlight-google-ads.md`.
+`reports/2026-12-10-headlight-google-ads.md`. A sent form counts in Ads through
+`site-stats.js` (`MIRROR`, 2026-12-26), so don't import `headlight_lead` from
+GA4 as well. Negatives don't cover plurals: add both forms.
 
 ## The ceramic coating page
 
