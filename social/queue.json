@@ -1628,6 +1628,19 @@
     "gbp": null
   },
   {
+    "kind": "gbp",
+    "date": "2027-01-06",
+    "id": "GBP52",
+    "title": "Snow on the car",
+    "approved": true,
+    "needs_yes": false,
+    "gbp": {
+      "summary": "If we get snow this week, here's how to clear the car without scratching it.\n\n1. Use a foam snow brush or a soft broom, not the ice scraper. A scraper on paint leaves scratches you'll see in the spring sun.\n2. Push the snow off, don't drag it. Snow picks up grit, and dragging it across the paint is like sanding it.\n3. Clear the roof too. It slides onto your windshield the first time you brake.\n4. Start the car and run the defrost before you scrape the glass. Never hot water on cold glass. A small chip can turn into a crack.\n5. Leave the last thin layer on the paint. It melts off on its own.\n\nClean paint with sealant on it lets snow and ice slide off easier. The Exterior Detail is a hand wash and dry, wheels and tires, outside glass, door jambs and a spray sealant: $199 for a sedan, $239 for an SUV or pickup, $279 for a van or 3-row. Same price in Granite Falls, Arlington or anywhere else I go.\n\nTap Book to see your exact price in 60 seconds.",
+      "photo": "https://raw.githubusercontent.com/mikeygabmiller/mikeysite/main/social/photos/ram-hd-white.jpg",
+      "url": "https://mikeysdetailing.com/#booking"
+    }
+  },
+  {
     "kind": "social",
     "date": "2027-01-07",
     "id": "N02",
@@ -1696,6 +1709,19 @@
     "gbp": null
   },
   {
+    "kind": "gbp",
+    "date": "2027-01-08",
+    "id": "GBP53",
+    "title": "How often to wash in winter",
+    "approved": true,
+    "needs_yes": false,
+    "gbp": {
+      "summary": "People ask me if it's worth washing the car in January when it's just going to get dirty again. Yes, and here's why.\n\nThe roads around here are wet and sanded all winter, and the de-icer and grit stick to the lower half of the car. Left on, it sits against the paint and the metal underneath for months.\n\n1. Every two weeks is a good rhythm in winter, more after a trip over the pass.\n2. If you can't do a full wash, at least rinse the lower doors, the wheel wells and underneath.\n3. Wash on a day above freezing, and dry the door seals so they don't freeze shut.\n4. A touchless wash is fine in between. Skip the brush washes, they leave swirls.\n\nA clean car in winter isn't about looks. It's about what's sitting on the paint.\n\nThe Exterior Detail is $199 for a sedan, $239 for an SUV or pickup, $279 for a van or 3-row. Same price in Monroe, Snohomish or anywhere else I go.\n\nTap Book to see your exact price in 60 seconds.",
+      "photo": "https://raw.githubusercontent.com/mikeygabmiller/mikeysite/main/social/photos/rav4-prime-silver.jpg",
+      "url": "https://mikeysdetailing.com/#booking"
+    }
+  },
+  {
     "kind": "social",
     "date": "2027-01-10",
     "id": "W04",
@@ -1762,6 +1788,32 @@
       }
     ],
     "gbp": null
+  },
+  {
+    "kind": "gbp",
+    "date": "2027-01-10",
+    "id": "GBP54",
+    "title": "What's under your front seats",
+    "approved": true,
+    "needs_yes": false,
+    "gbp": {
+      "summary": "Slide your front seats all the way forward and take a look. Most people find coins, fries, pens and at least one thing they gave up looking for.\n\n1. Slide each seat all the way forward, then all the way back, so you can reach both ends of the rails.\n2. Use a flashlight. The gap between the seat and the console is where most of it ends up.\n3. Pick out the big stuff by hand before you vacuum, so nothing gets stuck in the hose.\n4. Vacuum the rails and the carpet underneath with a crevice tool.\n5. Check for anything sticky or wet. A spilled drink under the seat is where a lot of car smells start.\n\nDo it once a season and it never gets bad.\n\nUnder the seats and between the seats get vacuumed on every Interior Detail I do: $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Lake Stevens, Marysville or anywhere else I go.\n\nTap Book to see your exact price in 60 seconds.",
+      "photo": "https://raw.githubusercontent.com/mikeygabmiller/mikeysite/main/social/photos/console-pink-mats-before-after.jpg",
+      "url": "https://mikeysdetailing.com/#booking"
+    }
+  },
+  {
+    "kind": "gbp",
+    "date": "2027-01-11",
+    "id": "GBP55",
+    "title": "Bird droppings in winter",
+    "approved": true,
+    "needs_yes": false,
+    "gbp": {
+      "summary": "Parked under the trees all winter? Get bird droppings off the paint the same day you see them.\n\nThey're acidic. Left on for a few days, they can etch a dull mark into the clear coat that won't wash off.\n\n1. Don't wipe it dry. That drags grit across the paint.\n2. Soak it first. Lay a wet microfiber over it for a minute or two so it softens.\n3. Lift it off gently with the wet towel, then rinse the spot.\n4. Keep a spray bottle of water and a microfiber in the car for this.\n\nIf there's already a dull spot after it's clean, that's etching in the clear coat. A polish can often take a light one out, and that's paint correction, from $400 for a one-step. I quote it for your exact car once I've seen the paint.\n\nFor the regular stuff, the Exterior Detail is $199 for a sedan, $239 for an SUV or pickup, $279 for a van or 3-row, in Woodinville, Duvall or anywhere else I go.\n\nTap Book to see your exact price in 60 seconds.",
+      "photo": "https://raw.githubusercontent.com/mikeygabmiller/mikeysite/main/social/photos/ram-white-side.jpg",
+      "url": "https://mikeysdetailing.com/#booking"
+    }
   },
   {
     "kind": "social",
