@@ -1362,3 +1362,99 @@ If the carpet is already soaked through, that takes an extractor. That's part of
 
 Tap Book to see your exact price in 60 seconds.
 ```
+
+---
+
+## 52. Week of Jan 3 · Update · Snow on the car
+
+**Goes up:** 2027-01-06
+**Photo:** `social/photos/ram-hd-white.jpg` (a white Ram heavy duty pickup on a driveway after the detail, plate blurred)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+If we get snow this week, here's how to clear the car without scratching it.
+
+1. Use a foam snow brush or a soft broom, not the ice scraper. A scraper on paint leaves scratches you'll see in the spring sun.
+2. Push the snow off, don't drag it. Snow picks up grit, and dragging it across the paint is like sanding it.
+3. Clear the roof too. It slides onto your windshield the first time you brake.
+4. Start the car and run the defrost before you scrape the glass. Never hot water on cold glass. A small chip can turn into a crack.
+5. Leave the last thin layer on the paint. It melts off on its own.
+
+Clean paint with sealant on it lets snow and ice slide off easier. The Exterior Detail is a hand wash and dry, wheels and tires, outside glass, door jambs and a spray sealant: $199 for a sedan, $239 for an SUV or pickup, $279 for a van or 3-row. Same price in Granite Falls, Arlington or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
+
+---
+
+## 53. Week of Jan 3 · Update · How often to wash in winter
+
+**Goes up:** 2027-01-08
+**Photo:** `social/photos/rav4-prime-silver.jpg` (a silver RAV4 Prime after the detail)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+People ask me if it's worth washing the car in January when it's just going to get dirty again. Yes, and here's why.
+
+The roads around here are wet and sanded all winter, and the de-icer and grit stick to the lower half of the car. Left on, it sits against the paint and the metal underneath for months.
+
+1. Every two weeks is a good rhythm in winter, more after a trip over the pass.
+2. If you can't do a full wash, at least rinse the lower doors, the wheel wells and underneath.
+3. Wash on a day above freezing, and dry the door seals so they don't freeze shut.
+4. A touchless wash is fine in between. Skip the brush washes, they leave swirls.
+
+A clean car in winter isn't about looks. It's about what's sitting on the paint.
+
+The Exterior Detail is $199 for a sedan, $239 for an SUV or pickup, $279 for a van or 3-row. Same price in Monroe, Snohomish or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
+
+---
+
+## 54. Week of Jan 10 · Update · What's under your front seats
+
+**Goes up:** 2027-01-10
+**Photo:** `social/photos/console-pink-mats-before-after.jpg` (a car's center console and floor mats before and after the detail, side by side)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+Slide your front seats all the way forward and take a look. Most people find coins, fries, pens and at least one thing they gave up looking for.
+
+1. Slide each seat all the way forward, then all the way back, so you can reach both ends of the rails.
+2. Use a flashlight. The gap between the seat and the console is where most of it ends up.
+3. Pick out the big stuff by hand before you vacuum, so nothing gets stuck in the hose.
+4. Vacuum the rails and the carpet underneath with a crevice tool.
+5. Check for anything sticky or wet. A spilled drink under the seat is where a lot of car smells start.
+
+Do it once a season and it never gets bad.
+
+Under the seats and between the seats get vacuumed on every Interior Detail I do: $249 for a sedan, $289 for an SUV or pickup, $329 for a van or 3-row. Same price in Lake Stevens, Marysville or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
+
+---
+
+## 55. Week of Jan 10 · Update · Bird droppings in winter
+
+**Goes up:** 2027-01-11
+**Photo:** `social/photos/ram-white-side.jpg` (a white Ram pickup on a driveway after the detail, seen from the side)
+**Button:** Book → `https://mikeysdetailing.com/#booking`
+
+```
+Parked under the trees all winter? Get bird droppings off the paint the same day you see them.
+
+They're acidic. Left on for a few days, they can etch a dull mark into the clear coat that won't wash off.
+
+1. Don't wipe it dry. That drags grit across the paint.
+2. Soak it first. Lay a wet microfiber over it for a minute or two so it softens.
+3. Lift it off gently with the wet towel, then rinse the spot.
+4. Keep a spray bottle of water and a microfiber in the car for this.
+
+If there's already a dull spot after it's clean, that's etching in the clear coat. A polish can often take a light one out, and that's paint correction, from $400 for a one-step. I quote it for your exact car once I've seen the paint.
+
+For the regular stuff, the Exterior Detail is $199 for a sedan, $239 for an SUV or pickup, $279 for a van or 3-row, in Woodinville, Duvall or anywhere else I go.
+
+Tap Book to see your exact price in 60 seconds.
+```
